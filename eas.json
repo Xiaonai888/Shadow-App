@@ -4,13 +4,18 @@
   },
   "build": {
     "preview": {
-      "distribution": "internal",
-      "android": { "buildType": "apk" }
+      "distribution": "store",
+      "autoIncrement": true,
+      "android": {
+        "buildType": "app-bundle"
+      }
     },
     "production": {
       "distribution": "store",
       "autoIncrement": true,
-      "android": { "buildType": "app-bundle" }
+      "android": {
+        "buildType": "app-bundle"
+      }
     }
   },
   "submit": {
