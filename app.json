@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Shadow",
+    "slug": "shadow-app",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.xiaonai888.shadow",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.xiaonai888.shadow",
+      "versionCode": 1
+    }
+  }
+}
