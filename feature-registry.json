@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "1A",
+  "stage": "2A",
   "release": "0.1.0",
   "asOf": "2026-12-21",
-  "scope": "Native installation/read-only smoke test. No production data writes. Real authentication, episode reading and author account are explicitly pending.",
+  "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes.",
   "baseline": {
     "web": {
       "repository": "Xiaonai888/Web-React-2",
@@ -62,6 +62,11 @@
       "id": "later",
       "goal": "Map every baseline feature, one batch at a time; retain Web functions and explicit deferrals",
       "status": "pending"
+    },
+    {
+      "id": "2A",
+      "goal": "Native Web-derived UI shell, header/footer, Light/Dark semantic theme and local development translation controls",
+      "status": "source_prepared_device_test_pending"
     }
   ],
   "features": [
@@ -171,6 +176,70 @@
         "src/routes/stories.routes.js"
       ],
       "reason": "Verify authorization and author account shape before implementing."
+    },
+    {
+      "id": "UI-CHROME",
+      "name": "Web-derived native header, footer and theme foundation",
+      "status": "source_prepared",
+      "web": [
+        "src/components/common/StoriesHeader.jsx",
+        "src/components/Footer.jsx",
+        "src/components/common/PagePrimitives.jsx",
+        "src/index.css",
+        "src/i18n/resources.js",
+        "src/pages/ForYou.jsx",
+        "public/assets/Icons/Logo Shadow 2.webp",
+        "public/assets/Icons/Logo Shadow 4.webp",
+        "public/assets/Icons/Stories.svg",
+        "public/assets/Icons/Stories-active.svg",
+        "public/assets/Icons/Manga.svg",
+        "public/assets/Icons/Manga-active.svg"
+      ],
+      "webRevision": "a1e1eb256ea51f8121a0c41446a7d1eb57c9cc94",
+      "webSourceBlobs": {
+        "src/components/common/StoriesHeader.jsx": "07d3ba24b027079622eb776f1724742dc68bf314",
+        "src/components/Footer.jsx": "10d78c0c26870c36debf0530cfa681dc37c58926",
+        "src/components/common/PagePrimitives.jsx": "c89618a4510c17453893007b13b4272662c57eba",
+        "src/index.css": "a03ba95670b4def2c59ae5a8e2585888163f1e57",
+        "src/pages/ForYou.jsx": "2f2ff111286f16a5c5dbe4f21f518181cdeab6ac",
+        "src/App.jsx": "cda2d0f767802bb5bc9fcc84aaa4fceebb5cc49e",
+        "src/i18n/resources.js": "a5abbf3013580be753132d0ef4b778c0d8039298"
+      },
+      "files": [
+        "App.tsx",
+        "src/ui/theme.ts",
+        "src/ui/ShadowChrome.tsx",
+        "src/ui/brandAssets.ts"
+      ],
+      "tests": {
+        "android": "pending",
+        "ios": "pending"
+      },
+      "parity": {
+        "matched": [
+          "actual light/dark brand artwork, resized offline",
+          "Web semantic palette",
+          "footer route order and 5-language Web labels",
+          "header action ordering and back indicator",
+          "safe-area adaptation"
+        ],
+        "pending": [
+          "actual routes: Genres, Search, Notifications, Manga, Chat Story, Reels, Discover, Mine",
+          "home content and existing account flow",
+          "font and pixel parity on real devices; Chat/Reels/Bell raster approximation",
+          "app-wide saved theme, locale/country preference and official app icon/splash",
+          "footer libraryMode and Web active-state variants when relevant routes migrate",
+          "reference vs device screenshots, Android/iOS/tablet testing"
+        ]
+      },
+      "reason": "Development-only preview controls remain accessible; unfinished Web routes are visibly listed as unavailable and disabled. Do not expose this as the final reader experience.",
+      "backendReference": {
+        "route": "src/routes/publicStories.routes.js",
+        "routeBlob": "3783bdab579bebad64056092b29ee265c2fa9af8",
+        "controller": "src/controllers/publicStories.controller.js",
+        "controllerBlob": "8aad856540d2e285b420e7d34db447fbef06917c",
+        "review": "Existing /stories GET middleware and normalizeLimit contract inspected; unchanged by this batch."
+      }
     }
   ],
   "routeInventory": [
@@ -2552,6 +2621,41 @@
       "check": "Native release packaging / Store signing",
       "status": "pending",
       "evidence": "Requires owner Expo project, signing credentials, device testing and store accounts."
+    },
+    {
+      "check": "Stage 2A prior governance",
+      "status": "passed",
+      "evidence": "GitHub Shadow Repository Guard succeeded on main 28de322491e51d450ff1d56073db7d385370a769; all three protected paths match delivered bytes. Ruleset enforcement remains unverified."
+    },
+    {
+      "check": "Stage 2A API isolation",
+      "status": "source_reviewed",
+      "evidence": "Existing Stage 1A request contract, limit 5, GET only, timeout and 60s cooldown retained; no new requests. No live production API test."
+    },
+    {
+      "check": "Stage 2A type check",
+      "status": "passed",
+      "evidence": "npm run check:types"
+    },
+    {
+      "check": "Stage 2A Android and iOS JS export",
+      "status": "passed",
+      "evidence": "Expo Metro exports for both platforms; inspected new UI strings and local image data in each Hermes binary. Not native signing or physical-device verification."
+    },
+    {
+      "check": "Stage 2A baseline and request preservation",
+      "status": "passed",
+      "evidence": "Exact API constants/parser block preserved; read-only request, five-item bound, age filter, timeout/cooldown and sample reader retained. All original inventories and feature entries unchanged."
+    },
+    {
+      "check": "Stage 2A static artwork",
+      "status": "passed",
+      "evidence": "Original Web logo binary and Stories/Manga source SVG blob hashes verified; decoded all 13 derived local PNGs. Device screenshot parity pending."
+    },
+    {
+      "check": "Stage 2A repository guard",
+      "status": "passed",
+      "evidence": "Local candidate self-test, index and history checks passed; remote check only after owner commits."
     }
   ],
   "webSourceFileHashes": {
@@ -4026,5 +4130,26 @@
     "Working name Shadow. Proposed app identifier com.xiaonai888.shadow; owner must confirm availability before signing. Stage 1A uses a temporary text wordmark and platform-default app icon. Actual logo and Web UI parity require assets/layout review and are pending.",
     "This is a smoke-test app source package, not an installable binary. The real login, author account and real episode reading are not implemented yet. Catalogue endpoint contract was inspected in GitHub source, not tested against live production.",
     "After npm install, commit package-lock.json to GitHub in the next batch for reproducible builds. Do not commit node_modules, local credentials, .expo or build outputs."
+  ],
+  "sourceDriftReview": [
+    {
+      "stage": "2A",
+      "webRevision": "a1e1eb256ea51f8121a0c41446a7d1eb57c9cc94",
+      "treeSha": "a6a60ab8c6860cd355270975ba14b4e37ba3617d",
+      "changed": [
+        {
+          "path": "src/components/MangaFeedSections.jsx",
+          "sha": "4655196fc77b00e261f05ce2768f4efe9cca7766"
+        },
+        {
+          "path": "src/pages/ChatStoryHomePage.jsx",
+          "sha": "b5b979d394432eb38521486d1fcb9b0bac2e78aa"
+        }
+      ],
+      "removed": [],
+      "added": [],
+      "routeDeclarationSource": "unchanged",
+      "status": "pending migration review for changed Manga and Chat Story files; no changed source used by the UI chrome checkpoint. Baseline inventory retained."
+    }
   ]
 }
