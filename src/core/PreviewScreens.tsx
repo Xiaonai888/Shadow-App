@@ -3,7 +3,7 @@ import {ActivityIndicator, StatusBar, Pressable, ScrollView, Text, View} from 'r
 import registry from '../../feature-registry.json';
 import {languages, previewStyles} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
-import {TrendingShelf} from '../home/TrendingShelf';
+import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
 import {SafeAreaView} from 'react-native-safe-area-context';
@@ -75,7 +75,7 @@ export function PreviewScreens() {
               <Text style={styles.muted}>{t.sampleText}</Text>
               <Action styles={styles} label={t.start} onPress={() => open('sample')} />
             </View>
-            <TrendingShelf />
+            <HomeShelves />
             <Text style={styles.heading}>{t.catalogue}</Text>
             <Text style={styles.muted}>{t.catalogueDescription}</Text>
             <View style={styles.controls}>{languages.map(lang=><PreviewControl key={lang} styles={styles} label={lang.toUpperCase()} selected={storyLanguage===lang} onPress={()=>{changeStoryLanguage(lang);}} />)}</View>
