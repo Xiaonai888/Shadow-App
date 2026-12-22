@@ -3,6 +3,7 @@ import {ActivityIndicator, StatusBar, Pressable, ScrollView, Text, View} from 'r
 import registry from '../../feature-registry.json';
 import {languages, previewStyles} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
+import {StoryDetailScreen} from '../story/StoryDetailScreen';
 import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
@@ -34,7 +35,7 @@ function PreviewControl({ label, selected, onPress, styles }: {
 }
 
 export function PreviewScreens() {
-  const {route, open, openAuthor} = useNavigation();
+  const {route, open, openAuthor, openStory} = useNavigation();
   const reading = route.name === 'sample';
   const tab = route.name === 'author' ? 'author' : route.name === 'progress' ? 'progress' : 'read';
   const selected = route.name === 'author' ? route.novel : null;
@@ -83,7 +84,7 @@ export function PreviewScreens() {
               disabled={catalogue === 'loading'} onPress={loadCatalogue} />
             {catalogue === 'loading' ? <ActivityIndicator color={theme.icon} /> : null}
             {noticeText ? <Text accessibilityLiveRegion="polite" style={[styles.muted, notice?.kind==='error' && {color:theme.danger}]}>{noticeText}</Text> : null}
-            <StoryGrid items={novels} theme={theme} labels={t} onSelect={novel=>{openAuthor(novel);}} />
+            <StoryGrid items={novels} theme={theme} labels={t} onSelect={novel=>{openStory(novel.id);}} />
           </>}
           {tab === 'author' && <>
             <Text style={styles.heading}>{t.author}</Text>
@@ -123,7 +124,10 @@ export function ShadowShell(){
   return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
     <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
     {root?<StoriesHeader theme={theme} labels={t} isDark={isDark}/>:<PageHeader theme={theme} title={routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
-    <PreviewScreens/>
+    <View style={{flex:1,display:route.name==='story'?'none':'flex'}}>
+      <PreviewScreens/>
+    </View>
+    {route.name==='story'&&<StoryDetailScreen storyId={route.storyId}/>}
     {root?<ShadowFooter theme={theme} labels={t} active="/" enabled={enabledFooter} onNavigate={navigateFooter}/>:null}
   </SafeAreaView>;
 }
