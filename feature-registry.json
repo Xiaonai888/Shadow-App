@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "4C",
+  "stage": "4E",
   "release": "0.1.0",
   "asOf": "2026-12-23",
   "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes. Stage 2B partial: language-scoped latest novel grid, manual load and 15-minute in-memory cache; other Home shelves remain pending.",
@@ -91,6 +91,11 @@
     {
       "id": "4C",
       "goal": "Connect public story detail from nine Home shelves and catalogue; retain Home scroll on return",
+      "status": "source_prepared_device_test_pending"
+    },
+    {
+      "id": "4E",
+      "goal": "Connect native story search to header and story detail; preserve search state on detail back",
       "status": "source_prepared_device_test_pending"
     }
   ],
@@ -409,6 +414,27 @@
       },
       "gaps": [
         "Episode content and unlock not connected; full build and live API pending."
+      ]
+    },
+    {
+      "id": "APP-STORY-SEARCH",
+      "name": "Native public story search and verified correction",
+      "status": "source_prepared",
+      "files": [
+        "src/search/searchTypes.ts",
+        "src/search/searchParser.ts",
+        "src/search/searchApi.ts",
+        "src/search/useStorySearch.ts",
+        "src/search/SearchScreen.tsx",
+        "src/core/Navigation.tsx",
+        "src/core/PreviewScreens.tsx"
+      ],
+      "tests": {
+        "android": "pending",
+        "ios": "pending"
+      },
+      "gaps": [
+        "Recent history memory only; Shadow AI fallback and full build pending."
       ]
     }
   ],
@@ -4303,7 +4329,8 @@
     "Stage 2B: latest catalogue only; other Home shelves and full source drift audit pending. Cache is memory-only; manual refresh respects TTL.",
     "Stage 3A refactors existing Stage 2B preview only; source rollback App.tsx blob a28b0f98390302ad9c0bc42777b6ed12fc8b8888 and registry blob e146ca15eef89942ab655e80b59683384a9a6609. Web/backend contracts unchanged.",
     "Stage 3H integrates previously delivered 3C–3F shelves in development preview; 3G reading progress source prepared only. No release or device verification.",
-    "4C: Stage 4B build workflow present but result not verified. Story detail uses existing public metadata only; no view writes."
+    "4C: Stage 4B build workflow present but result not verified. Story detail uses existing public metadata only; no view writes.",
+    "Stage 4E connects search icon and results; search screen remains mounted while story detail is open. No live API or device verification."
   ],
   "sourceDriftReview": [
     {
