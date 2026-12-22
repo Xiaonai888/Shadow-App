@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "2B",
+  "stage": "3A",
   "release": "0.1.0",
   "asOf": "2026-12-22",
   "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes. Stage 2B partial: language-scoped latest novel grid, manual load and 15-minute in-memory cache; other Home shelves remain pending.",
@@ -71,6 +71,11 @@
     {
       "id": "2B",
       "goal": "Partial Home catalogue grid and bounded cache",
+      "status": "source_prepared_device_test_pending"
+    },
+    {
+      "id": "3A",
+      "goal": "Separate preview state, navigation and screens from composition root; preserve existing preview behavior",
       "status": "source_prepared_device_test_pending"
     }
   ],
@@ -250,6 +255,22 @@
         "controllerBlob": "8aad856540d2e285b420e7d34db447fbef06917c",
         "review": "Existing /stories GET middleware and normalizeLimit contract inspected; unchanged by this batch."
       }
+    },
+    {
+      "id": "APP-CORE-ARCHITECTURE",
+      "name": "Native preview state and navigation separation",
+      "status": "source_prepared",
+      "files": [
+        "App.tsx",
+        "src/core/AppState.tsx",
+        "src/core/Navigation.tsx",
+        "src/core/PreviewScreens.tsx"
+      ],
+      "tests": {
+        "android": "pending",
+        "ios": "pending"
+      },
+      "reason": "No new live routes, authentication or production UI parity claimed. Existing preview controls and catalogue retained. Future screen registration still requires navigation and shell integration."
     }
   ],
   "routeInventory": [
@@ -4140,7 +4161,8 @@
     "Working name Shadow. Proposed app identifier com.xiaonai888.shadow; owner must confirm availability before signing. Stage 1A uses a temporary text wordmark and platform-default app icon. Actual logo and Web UI parity require assets/layout review and are pending.",
     "This is a smoke-test app source package, not an installable binary. The real login, author account and real episode reading are not implemented yet. Catalogue endpoint contract was inspected in GitHub source, not tested against live production.",
     "After npm install, commit package-lock.json to GitHub in the next batch for reproducible builds. Do not commit node_modules, local credentials, .expo or build outputs.",
-    "Stage 2B: latest catalogue only; other Home shelves and full source drift audit pending. Cache is memory-only; manual refresh respects TTL."
+    "Stage 2B: latest catalogue only; other Home shelves and full source drift audit pending. Cache is memory-only; manual refresh respects TTL.",
+    "Stage 3A refactors existing Stage 2B preview only; source rollback App.tsx blob a28b0f98390302ad9c0bc42777b6ed12fc8b8888 and registry blob e146ca15eef89942ab655e80b59683384a9a6609. Web/backend contracts unchanged."
   ],
   "sourceDriftReview": [
     {
