@@ -8,40 +8,10 @@ import registry from './feature-registry.json';
 import { StoriesHeader, PageHeader, ShadowFooter } from './src/ui/ShadowChrome';
 import { light, dark, labels, languages, previewStyles, type Language } from './src/ui/theme';
 
-// Fixed existing HTTPS endpoint verified in Web-React-2/src/config/api.js.
-// Stage 1A is deliberately anonymous and read-only. No token, login or unlock.
-const API = 'https://shadow-backend-kucw.onrender.com';
-const CATALOGUE_PATH = '/api/public/stories?story_type=novel&limit=5&sort=latest';
-const FETCH_INTERVAL = 60_000;
+import {loadStories, FETCH_INTERVAL, type Novel, type StoryLanguage} from './src/home/catalogue';
+import {StoryGrid} from './src/home/StoryGrid';
 type Tab = 'read' | 'author' | 'progress';
-type Novel = { id: string; title: string; cover: string | null; author: string };
 type CatalogueState = 'idle' | 'loading' | 'ready' | 'error';
-
-function httpsImage(value: unknown): string | null {
-  if (typeof value !== 'string') return null;
-  try {
-    const url = new URL(value);
-    return url.protocol === 'https:' && !url.username && !url.password ? url.href : null;
-  } catch { return null; }
-}
-
-function parseCatalogue(data: unknown): Novel[] {
-  if (!data || typeof data !== 'object') throw new Error('INVALID_RESPONSE');
-  const result = data as { ok?: unknown; stories?: unknown };
-  if (result.ok !== true || !Array.isArray(result.stories)) throw new Error('INVALID_RESPONSE');
-  // The server is authoritative. Also exclude unknown/adult and non-novel items
-  // in this limited anonymous smoke test. Do not download episode content.
-  return result.stories.slice(0, 5).flatMap((item): Novel[] => {
-    if (!item || item.is_adult !== false || item.story_type !== 'novel' ||
-        typeof item.id !== 'string' || typeof item.title !== 'string') return [];
-    return [{
-      id: item.id,
-      title: item.title,
-      cover: httpsImage(item.cover_url),
-      author: typeof item.author_page?.page_name === 'string' ? item.author_page.page_name : '',
-    }];
-  });
-}
 
 const SAMPLE = [
   'ពន្លឺព្រះអាទិត្យនៅពេលព្រឹកបានរំលេចលើទំព័រសៀវភៅមួយដែលទុកនៅក្បែរបង្អួច។ នាងបើកភ្នែកឡើង រួចចាប់ផ្ដើមអានទំព័រដំបូងដោយស្ងប់ស្ងាត់។',
@@ -79,6 +49,7 @@ function ShadowPreview() {
   const [notice, setNotice] = useState<Notice>(null);
   // Development-only controls, not the production saved account preference.
   const [isDark, setIsDark] = useState(false);
+  const [storyLanguage, setStoryLanguage] = useState<StoryLanguage>('km');
   const [language, setLanguage] = useState<Language>('km');
   const theme = isDark ? dark : light;
   const t = labels(language);
@@ -110,14 +81,7 @@ function ShadowPreview() {
     setCatalogue('loading');
     setNotice(null);
     try {
-      const res = await fetch(API + CATALOGUE_PATH, {
-        method: 'GET',
-        headers: { Accept: 'application/json' },
-        credentials: 'omit',
-        signal: controller.signal,
-      });
-      if (!res.ok) throw new Error('HTTP_' + res.status);
-      const items = parseCatalogue(await res.json());
+      const items = await loadStories(storyLanguage, controller.signal);
       if (controller.signal.aborted) return;
       setNovels(items);
       setSelected(null);
@@ -184,23 +148,12 @@ function ShadowPreview() {
             </View>
             <Text style={styles.heading}>{t.catalogue}</Text>
             <Text style={styles.muted}>{t.catalogueDescription}</Text>
+            <View style={styles.controls}>{languages.map(lang=><PreviewControl key={lang} styles={styles} label={lang.toUpperCase()} selected={storyLanguage===lang} onPress={()=>{if(inFlight.current || lang===storyLanguage)return;setStoryLanguage(lang);setNovels([]);setCatalogue('idle');setNotice(null);}} />)}</View>
             <Action styles={styles} label={catalogue === 'loading' ? t.loading : t.refresh}
               disabled={catalogue === 'loading'} onPress={loadCatalogue} />
             {catalogue === 'loading' ? <ActivityIndicator color={theme.icon} /> : null}
             {noticeText ? <Text accessibilityLiveRegion="polite" style={[styles.muted, notice?.kind==='error' && {color:theme.danger}]}>{noticeText}</Text> : null}
-            {novels.map(novel => (
-              <View style={styles.story} key={novel.id}>
-                {novel.cover ? <Image source={{ uri: novel.cover }} style={styles.cover}
-                  resizeMode="cover" accessibilityLabel={t.cover} /> : <View style={styles.cover} />}
-                <View style={styles.storyText}>
-                  <Text numberOfLines={3} style={styles.bold}>{novel.title}</Text>
-                  <Text style={styles.muted} numberOfLines={2}>{novel.author || t.unknownAuthor}</Text>
-                  <Pressable accessibilityRole="button" onPress={() => { setSelected(novel); setTab('author'); }}>
-                    <Text style={styles.link}>{t.authorOpen}</Text>
-                  </Pressable>
-                </View>
-              </View>
-            ))}
+            <StoryGrid items={novels} theme={theme} labels={t} onSelect={novel=>{setSelected(novel);setTab('author');}} />
           </>}
           {tab === 'author' && <>
             <Text style={styles.heading}>{t.author}</Text>

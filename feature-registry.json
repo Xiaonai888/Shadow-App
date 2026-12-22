@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "2A",
+  "stage": "2B",
   "release": "0.1.0",
-  "asOf": "2026-12-21",
-  "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes.",
+  "asOf": "2026-12-22",
+  "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes. Stage 2B partial: language-scoped latest novel grid, manual load and 15-minute in-memory cache; other Home shelves remain pending.",
   "baseline": {
     "web": {
       "repository": "Xiaonai888/Web-React-2",
@@ -67,6 +67,11 @@
       "id": "2A",
       "goal": "Native Web-derived UI shell, header/footer, Light/Dark semantic theme and local development translation controls",
       "status": "source_prepared_device_test_pending"
+    },
+    {
+      "id": "2B",
+      "goal": "Partial Home catalogue grid and bounded cache",
+      "status": "source_prepared_device_test_pending"
     }
   ],
   "features": [
@@ -87,18 +92,23 @@
     },
     {
       "id": "APP-CATALOGUE",
-      "name": "Public novel catalogue preview (max 5; no auto refresh)",
+      "name": "Public latest novel catalogue (max 9; manual load; 15-minute cache)",
       "status": "source_prepared",
       "web": [
         "src/pages/ForYou.jsx"
       ],
       "api": [
-        "GET /api/public/stories?story_type=novel&limit=5&sort=latest"
+        "GET /api/public/stories?story_type=novel&limit=9&sort=latest&language={language}"
       ],
       "tests": {
         "android": "pending",
         "ios": "pending"
-      }
+      },
+      "files": [
+        "App.tsx",
+        "src/home/catalogue.ts",
+        "src/home/StoryGrid.tsx"
+      ]
     },
     {
       "id": "APP-DEMO-READER",
@@ -4129,7 +4139,8 @@
   "notes": [
     "Working name Shadow. Proposed app identifier com.xiaonai888.shadow; owner must confirm availability before signing. Stage 1A uses a temporary text wordmark and platform-default app icon. Actual logo and Web UI parity require assets/layout review and are pending.",
     "This is a smoke-test app source package, not an installable binary. The real login, author account and real episode reading are not implemented yet. Catalogue endpoint contract was inspected in GitHub source, not tested against live production.",
-    "After npm install, commit package-lock.json to GitHub in the next batch for reproducible builds. Do not commit node_modules, local credentials, .expo or build outputs."
+    "After npm install, commit package-lock.json to GitHub in the next batch for reproducible builds. Do not commit node_modules, local credentials, .expo or build outputs.",
+    "Stage 2B: latest catalogue only; other Home shelves and full source drift audit pending. Cache is memory-only; manual refresh respects TTL."
   ],
   "sourceDriftReview": [
     {
