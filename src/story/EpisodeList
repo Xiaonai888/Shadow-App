@@ -1,0 +1,6 @@
+import React,{useState} from 'react';
+import {View,Text,Image,Pressable} from 'react-native';
+import {useAppState} from '../core/AppState';
+import type {EpisodeItem} from './storyTypes';
+const labels={km:['ភាគ','បង្ហាញបន្ថែម','ជាប់សោ'],en:['Episodes','Show more','Locked'],zh:['章节','显示更多','已锁定'],ja:['エピソード','もっと見る','ロック中'],ko:['회차','더 보기','잠김']};
+export function EpisodeList({episodes,cover,onOpen}:{episodes:EpisodeItem[];cover:string|null;onOpen?:(item:EpisodeItem)=>void}){const {language,theme,styles}=useAppState();const [count,setCount]=useState(12);const w=labels[language];return <View style={{gap:12}}><Text style={styles.heading}>{w[0]}</Text>{episodes.slice(0,count).map(e=><Pressable key={e.id} disabled={!onOpen} onPress={()=>onOpen?.(e)} style={{flexDirection:'row',gap:12,alignItems:'center'}}>{(e.cover||cover)&&<Image source={{uri:(e.cover||cover)!}} style={{width:76,height:58,borderRadius:10,backgroundColor:theme.soft}}/>}<View style={{flex:1}}><Text style={styles.bold}>{e.number}. {e.title}</Text><Text style={styles.muted}>{e.publishedAt.slice(0,10)} · {e.comments}{e.locked?' · '+w[2]:''}</Text></View></Pressable>)}{count<episodes.length&&<Pressable style={styles.outline} onPress={()=>setCount(n=>n+12)}><Text style={styles.bold}>{w[1]}</Text></Pressable>}</View>;}
