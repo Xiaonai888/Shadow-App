@@ -1,5 +1,6 @@
 import React,{useState} from 'react';
-import {Alert,Pressable,Text,View} from 'react-native';
+import {Pressable,Text,View} from 'react-native';
+import {useNavigation} from '../core/Navigation';
 import {useAppState} from '../core/AppState';
 import {ShadowExclusiveShelf} from './ShadowExclusiveShelf';
 import {DailyPicksShelf} from './DailyPicksShelf';
@@ -14,15 +15,15 @@ import {YouMightLikeShelf} from './YouMightLikeShelf';
 // Continue Reading is deliberately deferred until a real session and episode route exist.
 const words={km:'ទាញផ្នែករឿងទាំងអស់',en:'Load Home shelves',zh:'加载首页栏目',ja:'ホームの作品を読み込む',ko:'홈 작품 불러오기'};
 export function HomeShelves(){
- const {storyLanguage,language,t,styles}=useAppState();
+ const {storyLanguage,language,styles}=useAppState();
  const [enabled,setEnabled]=useState(false);
- const pending=()=>Alert.alert(t.pending);
+ const {openStory}=useNavigation();
  return <View style={{gap:20}}>
  {!enabled&&<Pressable accessibilityRole="button" style={styles.button} onPress={()=>setEnabled(true)}><Text style={styles.buttonText}>{words[language]}</Text></Pressable>}
- {enabled&&<View key={storyLanguage} style={{gap:20}}><ShadowExclusiveShelf onOpen={pending}/><DailyPicksShelf storyType="novel" onOpenStory={pending}/></View>}
+ {enabled&&<View key={storyLanguage} style={{gap:20}}><ShadowExclusiveShelf onOpen={openStory}/><DailyPicksShelf storyType="novel" onOpenStory={openStory}/></View>}
  <TrendingShelf/>
  {enabled&&<View key={'rest:'+storyLanguage} style={{gap:20}}>
- <UpdateTodayShelf onOpen={pending}/><EditorWeeklyPicksShelf onOpen={pending}/><WeeklyUpdateShelf onOpen={pending}/><NewArrivalsShelf storyType="novel" onOpen={pending}/><RankingShelf storyType="novel" onOpen={pending}/><YouMightLikeShelf storyType="novel" onOpenStory={pending}/>
+ <UpdateTodayShelf onOpen={story=>openStory(story.id)}/><EditorWeeklyPicksShelf onOpen={openStory}/><WeeklyUpdateShelf onOpen={story=>openStory(story.id)}/><NewArrivalsShelf storyType="novel" onOpen={openStory}/><RankingShelf storyType="novel" onOpen={openStory}/><YouMightLikeShelf storyType="novel" onOpenStory={openStory}/>
  </View>}
  </View>;
 }

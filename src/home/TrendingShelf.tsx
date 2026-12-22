@@ -6,7 +6,7 @@ import {cachedTrending,loadTrending,rotationDay,type TrendingStory} from './tren
 const titles={km:'កំពុងពេញនិយម',en:'Trending Now',zh:'热门趋势',ja:'トレンド',ko:'인기 급상승'};
 export function TrendingShelf(){const {storyLanguage}=useAppState();return <Shelf key={storyLanguage}/>;}
 function Shelf(){
-  const {storyLanguage,language,theme,t,styles}=useAppState();const {openAuthor}=useNavigation();
+  const {storyLanguage,language,theme,t,styles}=useAppState();const {openStory}=useNavigation();
   const [items,setItems]=useState<TrendingStory[]>(()=>cachedTrending(storyLanguage)??[]);
   const [state,setState]=useState<'idle'|'loading'|'ready'|'error'>(()=>cachedTrending(storyLanguage)?'ready':'idle');
   const [error,setError]=useState('');const [day,setDay]=useState(rotationDay);const flight=useRef<AbortController|null>(null);const mounted=useRef(true);
@@ -21,7 +21,7 @@ function Shelf(){
     {state==='loading'&&<ActivityIndicator color={theme.icon}/>}
     {state==='error'&&<Text accessibilityLiveRegion="polite" style={[styles.muted,{color:theme.danger}]}>{error==='COOLDOWN'?t.wait:t.error+' '+error}</Text>}
     {state==='ready'&&!items.length&&<Text style={styles.muted}>{t.empty}</Text>}
-    <View style={s.grid}>{day===rotationDay()&&items.map(item=><Pressable key={item.id} accessibilityRole="button" accessibilityLabel={item.title+' · '+t.authorOpen} onPress={()=>openAuthor(item)} style={s.card}>
+    <View style={s.grid}>{day===rotationDay()&&items.map(item=><Pressable key={item.id} accessibilityRole="button" accessibilityLabel={item.title} onPress={()=>openStory(item.id)} style={s.card}>
       <View style={[s.cover,{backgroundColor:theme.soft}]}>{item.cover&&<Image source={{uri:item.cover}} style={StyleSheet.absoluteFill} resizeMode="cover" accessibilityLabel={t.cover}/>}</View>
       <Text numberOfLines={2} style={{color:theme.text,fontSize:13,fontWeight:'600'}}>{item.title}</Text><Text numberOfLines={1} style={{color:theme.secondary,fontSize:11}}>{item.genre}</Text>
     </Pressable>)}</View>
