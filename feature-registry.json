@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "3A",
+  "stage": "3B",
   "release": "0.1.0",
   "asOf": "2026-12-22",
   "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes. Stage 2B partial: language-scoped latest novel grid, manual load and 15-minute in-memory cache; other Home shelves remain pending.",
@@ -76,6 +76,11 @@
     {
       "id": "3A",
       "goal": "Separate preview state, navigation and screens from composition root; preserve existing preview behavior",
+      "status": "source_prepared_device_test_pending"
+    },
+    {
+      "id": "3B",
+      "goal": "Native read-only Trending Now novel shelf, manual loading and daily rotation validation",
       "status": "source_prepared_device_test_pending"
     }
   ],
@@ -271,6 +276,44 @@
         "ios": "pending"
       },
       "reason": "No new live routes, authentication or production UI parity claimed. Existing preview controls and catalogue retained. Future screen registration still requires navigation and shell integration."
+    },
+    {
+      "id": "APP-TRENDING-SHELF",
+      "name": "Trending Now anonymous novel preview",
+      "status": "source_prepared",
+      "web": [
+        "src/components/TrendingNowSection.jsx"
+      ],
+      "backend": [
+        "src/routes/publicStories.routes.js",
+        "src/controllers/publicStories.controller.js",
+        "src/services/trendingStoryPool.service.js"
+      ],
+      "sourceBlobs": {
+        "web": "4f5404268aa4dd2fde35b4344b5dd29f033b4f00",
+        "backendRoute": "3783bdab579bebad64056092b29ee265c2fa9af8",
+        "backendController": "0b929969b4b05db59efcc784fa5ec91e1a7dd5fa",
+        "backendService": "7e375893bbc040a9b499fa61ec90b42a4744069c"
+      },
+      "api": [
+        "GET /api/public/stories?limit=9&sort=trending_daily&story_type=novel&language=<language>"
+      ],
+      "files": [
+        "src/home/trending.ts",
+        "src/home/TrendingShelf.tsx",
+        "src/core/PreviewScreens.tsx"
+      ],
+      "tests": {
+        "android": "pending",
+        "ios": "pending"
+      },
+      "gaps": [
+        "Manual load rather than Web automatic load; novel-only anonymous preview; no real story detail; trending response has no author name; no device or live API verification; full source drift review pending."
+      ],
+      "rollback": {
+        "previewScreens": "ca6b9cc30c03f2b196166d891d93e76ee3a8d47b",
+        "registry": "96b08c4e5ccfb62485de947771d81be9b1bff791"
+      }
     }
   ],
   "routeInventory": [
