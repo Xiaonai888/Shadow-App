@@ -1,0 +1,7 @@
+import type {StoryLanguage} from './catalogue';
+import {safeCover} from './updateShelfCache';
+import {featuredCache} from './featuredCache';
+export type EditorPick={id:string;title:string;subtitle:string;image:string|null;badge:string;storyId:string|null};
+const cache=featuredCache<EditorPick>(6*60*60000);
+export const cachedEditorPicks=(lang:StoryLanguage)=>cache.read(lang);
+export function loadEditorPicks(lang:StoryLanguage){const section=lang==='km'?'editor_weekly_picks':'editor_weekly_picks_'+lang;return cache.load(lang,'slides?section_key='+encodeURIComponent(section),data=>{const d=data as {ok?:unknown;slides?:unknown};if(!d||d.ok===false||!Array.isArray(d.slides))throw Error('INVALID_RESPONSE');const seen=new Set<string>();const out:EditorPick[]=[];for(const r of d.slides){if(out.length>=12)break;if(!r||typeof r.id!=='string'||seen.has(r.id))continue;const image=safeCover(r.image_url);if(!image)continue;const raw=typeof r.title==='string'?r.title:'';const match=raw.match(/^\s*\[(NEW|HOT|TOP)\]\s*(.*)$/i);const badge=String(r.badge??'').toUpperCase();const link=typeof r.link_url==='string'?r.link_url:'';const story=link.match(/^\/story\/([a-f0-9-]{36})$/i);seen.add(r.id);out.push({id:r.id,title:match?match[2]:raw,subtitle:typeof r.subtitle==='string'?r.subtitle:typeof r.description==='string'?r.description:'',image,badge:['NEW','HOT','TOP'].includes(badge)?badge:match?.[1].toUpperCase()??'',storyId:story?.[1]??null});}return out;});}
