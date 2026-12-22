@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "project": "Shadow-App",
-  "stage": "3H",
+  "stage": "4C",
   "release": "0.1.0",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "scope": "Native foundation and Web-derived shared UI chrome development preview. Existing read-only catalogue and offline reader preserved. Real authentication, actual episode reading, home shelves, search, notifications, author account and other footer routes remain pending. No production writes. Stage 2B partial: language-scoped latest novel grid, manual load and 15-minute in-memory cache; other Home shelves remain pending.",
   "baseline": {
     "web": {
@@ -86,6 +86,11 @@
     {
       "id": "3H",
       "goal": "Integrate nine prepared anonymous Home shelves into development preview",
+      "status": "source_prepared_device_test_pending"
+    },
+    {
+      "id": "4C",
+      "goal": "Connect public story detail from nine Home shelves and catalogue; retain Home scroll on return",
       "status": "source_prepared_device_test_pending"
     }
   ],
@@ -382,6 +387,29 @@
         "previewScreens": "ebfbb28979f6459b552892855c4cdf345b649241",
         "registry": "45763a5b7e09278c0882c36633b7c7726986ce0d"
       }
+    },
+    {
+      "id": "APP-STORY-DETAIL",
+      "name": "Public story detail and episode metadata navigation",
+      "status": "source_prepared",
+      "files": [
+        "src/story/storyTypes.ts",
+        "src/story/storyParser.ts",
+        "src/story/storyApi.ts",
+        "src/story/EpisodeList.tsx",
+        "src/story/StoryDetailScreen.tsx",
+        "src/core/Navigation.tsx",
+        "src/core/PreviewScreens.tsx",
+        "src/home/HomeShelves.tsx",
+        "src/home/TrendingShelf.tsx"
+      ],
+      "tests": {
+        "android": "pending",
+        "ios": "pending"
+      },
+      "gaps": [
+        "Episode content and unlock not connected; full build and live API pending."
+      ]
     }
   ],
   "routeInventory": [
@@ -4274,7 +4302,8 @@
     "After npm install, commit package-lock.json to GitHub in the next batch for reproducible builds. Do not commit node_modules, local credentials, .expo or build outputs.",
     "Stage 2B: latest catalogue only; other Home shelves and full source drift audit pending. Cache is memory-only; manual refresh respects TTL.",
     "Stage 3A refactors existing Stage 2B preview only; source rollback App.tsx blob a28b0f98390302ad9c0bc42777b6ed12fc8b8888 and registry blob e146ca15eef89942ab655e80b59683384a9a6609. Web/backend contracts unchanged.",
-    "Stage 3H integrates previously delivered 3C–3F shelves in development preview; 3G reading progress source prepared only. No release or device verification."
+    "Stage 3H integrates previously delivered 3C–3F shelves in development preview; 3G reading progress source prepared only. No release or device verification.",
+    "4C: Stage 4B build workflow present but result not verified. Story detail uses existing public metadata only; no view writes."
   ],
   "sourceDriftReview": [
     {
