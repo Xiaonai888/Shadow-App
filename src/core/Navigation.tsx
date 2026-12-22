@@ -1,0 +1,25 @@
+import React,{createContext,useContext,useEffect,useState} from 'react';
+import {BackHandler} from 'react-native';
+import type {Novel} from '../home/catalogue';
+import type {FooterRoute} from '../ui/ShadowChrome';
+import type {Labels} from '../ui/theme';
+// Only implemented preview screens are registered. Extend this union and registry
+// when real screens are ready; App.tsx remains the composition root.
+export type Route = {name:'home'}|{name:'sample'}|{name:'progress'}|{name:'author';novel:Novel|null};
+export const HOME:Route={name:'home'};
+export const enabledFooter:ReadonlyArray<FooterRoute>=['/'];
+export function routeTitle(route:Route,t:Labels){switch(route.name){case 'sample':return t.sampleTitle;case 'author':return t.author;case 'progress':return t.progress;default:return t.stories;}}
+function useNavigationModel(){
+  const [stack,setStack]=useState<Route[]>([HOME]);
+  const route=stack[stack.length-1];
+  function push(next:Route){setStack(old=>old[old.length-1].name===next.name?old:[...old,next]);}
+  function open(name:'sample'|'progress'){push({name});}
+  function openAuthor(novel:Novel|null){push({name:'author',novel});}
+  function back(){setStack(old=>old.length>1?old.slice(0,-1):old);}
+  function navigateFooter(next:FooterRoute){if(next==='/')setStack([HOME]);}
+  useEffect(()=>{const sub=BackHandler.addEventListener('hardwareBackPress',()=>{if(stack.length<=1)return false;back();return true;});return()=>sub.remove();},[stack.length]);
+  return {route,open,openAuthor,back,navigateFooter};
+}
+const Context=createContext<ReturnType<typeof useNavigationModel>|null>(null);
+export function NavigationProvider({children}:React.PropsWithChildren){const value=useNavigationModel();return <Context.Provider value={value}>{children}</Context.Provider>;}
+export function useNavigation(){const value=useContext(Context);if(!value)throw new Error('NAVIGATION_PROVIDER_REQUIRED');return value;}
