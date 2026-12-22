@@ -3,6 +3,7 @@ import {ActivityIndicator, StatusBar, Pressable, ScrollView, Text, View} from 'r
 import registry from '../../feature-registry.json';
 import {languages, previewStyles} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
+import {SearchScreen} from '../search/SearchScreen';
 import {StoryDetailScreen} from '../story/StoryDetailScreen';
 import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
@@ -59,7 +60,7 @@ export function PreviewScreens() {
           {tab === 'read' && <>
             <View style={styles.panel}>
               <Text style={styles.bold}>{t.preview} · {registry.release}</Text>
-              <Text style={styles.muted}>{t.pending}: {t.genres}, {t.search}, {t.notifications}, {t.manga}, {t.chat}, {t.reels}, {t.discover}, {t.mine}</Text>
+              <Text style={styles.muted}>{t.pending}: {t.genres}, {t.notifications}, {t.manga}, {t.chat}, {t.reels}, {t.discover}, {t.mine}</Text>
               <View style={styles.controls}>
                 <PreviewControl styles={styles} label={t.author} onPress={() => openAuthor(null)} />
                 <PreviewControl styles={styles} label={t.progress} onPress={() => open('progress')} />
@@ -119,14 +120,16 @@ export function PreviewScreens() {
 
 export function ShadowShell(){
   const {theme,t,styles,isDark}=useAppState();
-  const {route,back,navigateFooter}=useNavigation();
+  const {route,stack,open,openStory,back,navigateFooter}=useNavigation();
+  const searchMounted=stack.some(item=>item.name==='search');
   const root=route.name==='home';
   return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
     <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
-    {root?<StoriesHeader theme={theme} labels={t} isDark={isDark}/>:<PageHeader theme={theme} title={routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
-    <View style={{flex:1,display:route.name==='story'?'none':'flex'}}>
+    {root?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:<PageHeader theme={theme} title={routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+    <View style={{flex:1,display:route.name==='story'||route.name==='search'?'none':'flex'}}>
       <PreviewScreens/>
     </View>
+    {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen onOpenStory={openStory}/></View>}
     {route.name==='story'&&<StoryDetailScreen storyId={route.storyId}/>}
     {root?<ShadowFooter theme={theme} labels={t} active="/" enabled={enabledFooter} onNavigate={navigateFooter}/>:null}
   </SafeAreaView>;
