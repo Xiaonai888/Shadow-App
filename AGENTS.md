@@ -134,3 +134,28 @@ Chat history alone is not sufficient evidence of project status.
 
 Preserve all existing security, performance and release rules.
 Never automatically deploy or release an App update.
+
+## Authoritative Sync Memory Branch
+
+The latest synchronization memory is stored in the
+shadow-sync-memory branch, not main.
+
+Before every App development task, AI must inspect:
+
+- feature-sync/checkpoints.json
+- feature-sync/queue/pending.json
+- Relevant feature-sync/changes/ reports
+
+Read these files from shadow-sync-memory.
+
+Read AGENTS.md, feature-registry.json and AI-HANDOFF.md
+from main.
+
+If memory is unavailable or stale, report the limitation.
+Never assume missing records mean feature parity.
+
+The central workflow records source changes, not proof
+of native implementation or device verification.
+
+Preserve the working synchronization foundation and
+continue improving it incrementally.
