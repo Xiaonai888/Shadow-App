@@ -1,0 +1,70 @@
+name: Shadow OTA - Prepare Original Icon and Dependencies
+
+# Manual: no deploy, no repo writes, no credentials in outputs.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify repository security rules
+        run: node scripts/repository-guard.mjs --self-test
+      - name: Install original locked dependencies
+        run: npm ci
+      - name: Add SDK-compatible expo-updates and generate lock
+        run: npx expo install expo-updates --npm
+      - name: Validate dependencies and TypeScript
+        run: |
+          npx expo install --check
+          npm run check:types
+          node -e "const p=require('./package.json');if(!p.dependencies['expo-updates'])throw Error('expo-updates missing')"
+      - name: Get the verified ORIGINAL Shadow logo from Web repo
+        run: |
+          curl --fail --location --show-error --silent --retry 3 \
+            'https://raw.githubusercontent.com/Xiaonai888/Web-React-2/main/public/assets/Icons/shadow-icon-512.png' \
+            --output /tmp/shadow-original.png
+          ACTUAL="$(git hash-object /tmp/shadow-original.png)"
+          EXPECTED='5b73cf32b53f677cf52a8be90d065afa53a9f3c1'
+          if [ "$ACTUAL" != "$EXPECTED" ]; then
+            echo 'Logo source changed. Review the actual artwork before continuing.'
+            exit 1
+          fi
+      - name: Make clean icon and Android adaptive foreground
+        run: |
+          python3 -m pip install --disable-pip-version-check pillow==11.3.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          original = Image.open('/tmp/shadow-original.png').convert('RGBA')
+          assert original.size == (512, 512), 'Unexpected original logo dimensions'
+          Path('assets').mkdir(exist_ok=True)
+          for filename, artwork_size in (
+              ('shadow-icon.png', 900),
+              ('shadow-adaptive-foreground.png', 620),
+          ):
+              canvas = Image.new('RGBA', (1024, 1024), 'white')
+              foreground = original.resize((artwork_size, artwork_size), Image.Resampling.LANCZOS)
+              at = ((1024 - artwork_size) // 2, (1024 - artwork_size) // 2)
+              canvas.alpha_composite(foreground, at)
+              canvas.convert('RGB').save('assets/' + filename, 'PNG', optimize=True)
+          PY
+      - name: Download four verified files as one artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-ota-ready-files
+          path: |
+            assets/shadow-icon.png
+            assets/shadow-adaptive-foreground.png
+            package.json
+            package-lock.json
+          if-no-files-found: error
+          retention-days: 7
