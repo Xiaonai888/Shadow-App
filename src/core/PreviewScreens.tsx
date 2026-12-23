@@ -1,5 +1,5 @@
 import React from 'react';
-import {ActivityIndicator,StatusBar,Pressable,ScrollView,Text,View} from 'react-native';
+import {ActivityIndicator,StatusBar,Pressable,ScrollView,RefreshControl,Text,View} from 'react-native';
 import {languages} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
 import {SearchScreen} from '../search/SearchScreen';
@@ -13,20 +13,21 @@ import {EpisodeReaderScreen} from '../reading/EpisodeReaderScreen';
 import {ContinueReadingShelf} from '../home/ContinueReadingShelf';
 import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
+import {usePageRefresh} from './usePageRefresh';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {StoriesHeader,PageHeader,ShadowFooter} from '../ui/ShadowChrome';
 export function PreviewScreens(){
  const {route,openStory,openEpisode}=useNavigation();const {account}=useAccount();
  const {novels,catalogue,notice,storyLanguage,changeStoryLanguage,theme,t,styles,loadCatalogue}=useAppState();
+ const {refreshing,refresh}=usePageRefresh(loadCatalogue);
  const noticeText=notice?.kind==='error'?t.error:notice?.kind==='wait'?t.wait:notice?.kind==='empty'?t.empty:'';
- return <ScrollView style={styles.fill} contentContainerStyle={styles.content}>
+ return <ScrollView style={styles.fill} contentContainerStyle={styles.content} alwaysBounceVertical refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={theme.icon} colors={[theme.icon]}/>}>
  <ContinueReadingShelf session={account} enabled={route.name==='home'&&!!account} onOpenEpisode={item=>openEpisode(item.storyId,item.episodeId)}/>
  <HomeShelves/>
  <Text style={styles.heading}>{t.catalogue}</Text>
  <View style={styles.controls}>{languages.map(lang=><Pressable key={lang} accessibilityRole="button" accessibilityState={{selected:storyLanguage===lang}} style={[styles.control,storyLanguage===lang&&styles.controlSelected]} onPress={()=>changeStoryLanguage(lang)}><Text style={[styles.controlText,storyLanguage===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View>
- <Pressable accessibilityRole="button" disabled={catalogue==='loading'} style={styles.button} onPress={loadCatalogue}><Text style={styles.buttonText}>{catalogue==='loading'?t.loading:t.refresh}</Text></Pressable>
- {catalogue==='loading'&&<ActivityIndicator color={theme.icon}/>}{noticeText?<Text style={styles.muted}>{noticeText}</Text>:null}
+ {catalogue==='loading'&&!refreshing&&<ActivityIndicator color={theme.icon}/>}{noticeText?<Text style={styles.muted}>{noticeText}</Text>:null}
  <StoryGrid items={novels} theme={theme} labels={t} onSelect={novel=>openStory(novel.id)}/>
  </ScrollView>;
 }

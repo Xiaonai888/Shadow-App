@@ -20,10 +20,10 @@ export function parseCatalogue(data: unknown): Novel[] {
     return [{id:item.id,title:item.title,cover:httpsImage(item.cover_url),author:typeof item.author_page?.page_name === 'string' ? item.author_page.page_name : ''}];
   });
 }
-export async function loadStories(language: StoryLanguage, signal: AbortSignal): Promise<Novel[]> {
+export async function loadStories(language: StoryLanguage, signal: AbortSignal, force=false): Promise<Novel[]> {
   const key = storyLanguages[language];
   const saved = cache.get(key);
-  if (saved && Date.now()-saved.at < CACHE_TTL) return saved.items;
+  if (!force && saved && Date.now()-saved.at < CACHE_TTL) return saved.items;
   const response = await fetch(API + '/api/public/stories?story_type=novel&limit=9&sort=latest&language='+encodeURIComponent(key), {method:'GET',headers:{Accept:'application/json'},credentials:'omit',signal});
   if (!response.ok) throw new Error('HTTP_'+response.status);
   const items = parseCatalogue(await response.json());
