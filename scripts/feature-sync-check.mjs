@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024});
-const file='feature-sync/feature-changes.json';
+const file='feature-sync/api-changes.json';
 function validate(doc){
- if(doc.schemaVersion!==1||doc.repository!=='Xiaonai888/Web-React-2'||!Array.isArray(doc.changes)) throw Error('Invalid declaration ledger');
+ if(doc.schemaVersion!==1||doc.repository!=='Xiaonai888/Shadow-Backend'||!Array.isArray(doc.changes)) throw Error('Invalid declaration ledger');
  const ids=new Set();
  for(const c of doc.changes){
   if(!c||typeof c.changeId!=='string'||! /^[A-Za-z0-9_-]{1,120}$/.test(c.changeId)||ids.has(c.changeId)||typeof c.featureId!=='string'||! /^[A-Z0-9_-]{1,120}$/.test(c.featureId)||!['feature','bugfix','ui','performance','security','removal','internal'].includes(c.kind)||!['required','review','none'].includes(c.appImpact)||typeof c.summary!=='string'||!c.summary.trim()||!Array.isArray(c.paths)||!c.paths.length||c.paths.some(p=>typeof p!=='string'||!p||p.startsWith('/')||p.split('/').includes('..'))||typeof c.tests!=='string'||!c.tests.trim()) throw Error('Invalid or duplicate change record');
