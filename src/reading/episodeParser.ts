@@ -1,3 +1,4 @@
+import {parseNovelText} from './novelTextParser';
 import type {EpisodeResult} from './episodeTypes';
 import {validId} from '../story/storyTypes';
 
@@ -29,11 +30,8 @@ export function parseEpisode(data: unknown, storyId: string, episodeId: string):
   if (story.story_type !== 'novel') return {kind: 'unsupported'};
   if (typeof episode.content !== 'string') return {kind: 'unsupported'};
   const content = episode.content;
-  // Rich markup, JSON blocks and embedded media need a separate, verified renderer.
-  // Plain text must not be silently reformatted or interpreted as HTML.
-  if (/<\/?[a-z][^>]*>/i.test(content) || /^\s*[\[{]/.test(content)) {
-    return {kind: 'unsupported'};
-  }
+  // Only the bounded native text subset is accepted; media and unknown markup stay unsupported.
+  if (parseNovelText(content).kind !== 'ready') return {kind: 'unsupported'};
   if (!content.trim() || typeof episode.title !== 'string' || !episode.title.trim() ||
       typeof story.title !== 'string' || !story.title.trim()) return {kind: 'unavailable'};
 
