@@ -8,7 +8,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "bundle:check": "expo export --platform android --platform ios --output-dir dist",
-    "check:types": "tsc --noEmit --jsx react-jsx --moduleResolution bundler --module esnext --target es2022 --resolveJsonModule --allowSyntheticDefaultImports --skipLibCheck App.tsx"
+    "check:types": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
     "expo": "~58.1.5",
