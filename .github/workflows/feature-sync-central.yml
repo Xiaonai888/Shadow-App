@@ -1,24 +1,67 @@
-name: Shadow Central Sync Preview
+name: Shadow Central Sync Memory
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 2 * * *'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: shadow-central-sync
   cancel-in-progress: false
 jobs:
-  preview:
+  sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Test engines
         run: node --test scripts/feature-sync/*.test.mjs
+      - name: Load permanent memory branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin shadow-sync-memory; then
+            git fetch origin refs/heads/shadow-sync-memory:refs/remotes/origin/shadow-sync-memory
+            git worktree add --detach "$RUNNER_TEMP/shadow-memory" origin/shadow-sync-memory
+            for p in checkpoints.json changes queue; do
+              if [ -e "$RUNNER_TEMP/shadow-memory/feature-sync/$p" ]; then
+                rm -rf "feature-sync/$p"
+                cp -a "$RUNNER_TEMP/shadow-memory/feature-sync/$p" "feature-sync/$p"
+              fi
+            done
+          else
+            status=$?
+            [ "$status" -eq 2 ] || exit "$status"
+            git worktree add --detach "$RUNNER_TEMP/shadow-memory" HEAD
+          fi
       - name: Fetch source repositories
         run: |
           git clone --no-tags --branch main https://github.com/Xiaonai888/Web-React-2.git "$RUNNER_TEMP/shadow-web"
           git clone --no-tags --branch main https://github.com/Xiaonai888/Shadow-Backend.git "$RUNNER_TEMP/shadow-backend"
-      - name: Preview only
-        run: node scripts/feature-sync/sync-cli.mjs "$RUNNER_TEMP/shadow-web" "$RUNNER_TEMP/shadow-backend"
+      - name: Initialize if necessary and synchronize
+        shell: bash
+        run: |
+          set -euo pipefail
+          if node -e 'const r=require("./feature-sync/checkpoints.json").repositories;process.exit(r.web.lastAnalyzedCommit===null&&r.backend.lastAnalyzedCommit===null?0:1)'; then
+            node scripts/feature-sync/initialize-baseline.mjs "$RUNNER_TEMP/shadow-web" "$RUNNER_TEMP/shadow-backend" --apply
+          fi
+          node scripts/feature-sync/sync-cli.mjs "$RUNNER_TEMP/shadow-web" "$RUNNER_TEMP/shadow-backend" --apply
+      - name: Persist only generated memory
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/shadow-memory"
+          for p in checkpoints.json changes queue; do
+            [ -e "feature-sync/$p" ] || continue
+            mkdir -p "$dest/feature-sync"
+            cp -a "feature-sync/$p" "$dest/feature-sync/"
+            git -C "$dest" add -- "feature-sync/$p"
+          done
+          if git -C "$dest" diff --cached --quiet; then exit 0; fi
+          git -C "$dest" config user.name 'github-actions[bot]'
+          git -C "$dest" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C "$dest" commit -m 'chore: persist Shadow sync memory'
+          git -C "$dest" push origin HEAD:refs/heads/shadow-sync-memory
