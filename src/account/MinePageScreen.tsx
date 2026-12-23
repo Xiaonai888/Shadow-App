@@ -1,3 +1,4 @@
+import {AuthorStoriesScreen} from '../author/AuthorStoriesScreen';
 import {WalletScreen} from './WalletScreen';
 import React from 'react';
 import {ScrollView,Text,Pressable,View} from 'react-native';
@@ -15,6 +16,7 @@ function AuthorDestination({page,account}:{page:MinePage;account:NonNullable<Ret
  if(p.error)return <Pressable style={styles.outline} onPress={p.refresh}><Text style={styles.bold}>{t.refresh}</Text></Pressable>;
  if(p.result?.kind!=='profile')return <Text style={styles.muted}>{t.pending}</Text>;
  if(page==='author')return <AuthorProfileScreen account={account}/>;
+ if(page==='write')return <AuthorStoriesScreen key={account.accountId} account={account}/>;
  if(page==='dashboard')return <><Pressable style={styles.outline} onPress={()=>openMinePage('write')}><Text style={styles.bold}>{mineTitle('write',language)}</Text></Pressable><AuthorDashboardScreen account={account}/></>;
  return <Text style={styles.muted}>{t.pending}</Text>;
 }
