@@ -11,13 +11,13 @@
     "check:types": "tsc --noEmit --jsx react-jsx --moduleResolution bundler --module esnext --target es2022 --resolveJsonModule --allowSyntheticDefaultImports --skipLibCheck App.tsx"
   },
   "dependencies": {
-    "expo": "58.1.4",
+    "expo": "~58.1.5",
     "react": "19.3.0",
     "react-native": "0.88.2",
     "react-native-safe-area-context": "~5.11.1"
   },
   "devDependencies": {
-    "@types/react": "~19.2.0",
+    "@types/react": "~19.3.0",
     "typescript": "~6.0.0"
   }
 }
