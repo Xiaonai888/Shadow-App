@@ -1,5 +1,6 @@
-import React,{useState} from 'react';
-import {ActivityIndicator,StatusBar,Pressable,ScrollView,RefreshControl,Text,View} from 'react-native';
+import React,{useEffect} from 'react';
+import {HomeSlideBanner} from '../home/HomeSlideBanner';
+import {ActivityIndicator,StatusBar,Pressable,ScrollView,Text,View} from 'react-native';
 import {languages} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
 import {SearchScreen} from '../search/SearchScreen';
@@ -13,22 +14,22 @@ import {EpisodeReaderScreen} from '../reading/EpisodeReaderScreen';
 import {ContinueReadingShelf} from '../home/ContinueReadingShelf';
 import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
-import {usePageRefresh} from './usePageRefresh';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {StoriesHeader,PageHeader,ShadowFooter} from '../ui/ShadowChrome';
 export function PreviewScreens(){
  const {route,openStory,openEpisode}=useNavigation();const {account}=useAccount();
  const {novels,catalogue,notice,storyLanguage,changeStoryLanguage,theme,t,styles,loadCatalogue}=useAppState();
- const [revision,setRevision]=useState(0);
- const {refreshing,refresh}=usePageRefresh(async()=>{setRevision(n=>n+1);await loadCatalogue();});
+ useEffect(()=>{if(route.name==='home'&&catalogue==='idle')void loadCatalogue();},[route.name,catalogue,storyLanguage]);
  const noticeText=notice?.kind==='error'?t.error:notice?.kind==='wait'?t.wait:notice?.kind==='empty'?t.empty:'';
- return <ScrollView style={styles.fill} contentContainerStyle={styles.content} alwaysBounceVertical refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={theme.icon} colors={[theme.icon]}/>}>
+ return <ScrollView style={styles.fill} contentContainerStyle={styles.content}>
+ <HomeSlideBanner section="home_top_slider" active={route.name==='home'} onOpen={openStory}/>
  <ContinueReadingShelf session={account} enabled={route.name==='home'&&!!account} onOpenEpisode={item=>openEpisode(item.storyId,item.episodeId)}/>
- <HomeShelves revision={revision}/>
+ <HomeShelves active={route.name==='home'}/>
  <Text style={styles.heading}>{t.catalogue}</Text>
  <View style={styles.controls}>{languages.map(lang=><Pressable key={lang} accessibilityRole="button" accessibilityState={{selected:storyLanguage===lang}} style={[styles.control,storyLanguage===lang&&styles.controlSelected]} onPress={()=>changeStoryLanguage(lang)}><Text style={[styles.controlText,storyLanguage===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View>
- {catalogue==='loading'&&!refreshing&&<ActivityIndicator color={theme.icon}/>}{noticeText?<Text style={styles.muted}>{noticeText}</Text>:null}
+ <Pressable accessibilityRole="button" disabled={catalogue==='loading'} style={styles.button} onPress={loadCatalogue}><Text style={styles.buttonText}>{catalogue==='loading'?t.loading:t.refresh}</Text></Pressable>
+ {catalogue==='loading'&&<ActivityIndicator color={theme.icon}/>}{noticeText?<Text style={styles.muted}>{noticeText}</Text>:null}
  <StoryGrid items={novels} theme={theme} labels={t} onSelect={novel=>openStory(novel.id)}/>
  </ScrollView>;
 }

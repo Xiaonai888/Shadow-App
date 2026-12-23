@@ -11,17 +11,8 @@ import {WeeklyUpdateShelf} from './WeeklyUpdateShelf';
 import {NewArrivalsShelf} from './NewArrivalsShelf';
 import {RankingShelf} from './RankingShelf';
 import {YouMightLikeShelf} from './YouMightLikeShelf';
-export function HomeShelves({revision=0}:{revision?:number}){
- const {storyLanguage}=useAppState();
- const {openStory,route}=useNavigation();
- const [stage,setStage]=useState(0);
- useEffect(()=>{if(route.name!=='home'||stage>=4)return;const timer=setTimeout(()=>setStage(n=>Math.min(4,n+1)),1500);return()=>clearTimeout(timer);},[stage,route.name]);
- return <View style={{gap:20}}>
- <TrendingShelf revision={revision}/>
- <View key={storyLanguage} style={{gap:20}}>
- {stage>=1&&<><ShadowExclusiveShelf onOpen={openStory}/><DailyPicksShelf storyType="novel" onOpenStory={openStory}/></>}
- {stage>=2&&<><UpdateTodayShelf onOpen={story=>openStory(story.id)}/><EditorWeeklyPicksShelf onOpen={openStory}/></>}
- {stage>=3&&<><WeeklyUpdateShelf onOpen={story=>openStory(story.id)}/><NewArrivalsShelf storyType="novel" onOpen={openStory}/></>}
- {stage>=4&&<><RankingShelf storyType="novel" onOpen={openStory}/><YouMightLikeShelf storyType="novel" onOpenStory={openStory}/></>}
- </View></View>;
+export function HomeShelves({active=true}:{active?:boolean}){
+ const {storyLanguage}=useAppState();const {openStory}=useNavigation();const [stage,setStage]=useState(0);
+ useEffect(()=>{if(!active)return;const timers=[1,2,3].map((n)=>setTimeout(()=>setStage(v=>Math.max(v,n)),n*1800));return()=>timers.forEach(clearTimeout)},[active,storyLanguage]);
+ return <View style={{gap:20}}><TrendingShelf/>{stage>=1&&<View key={'first:'+storyLanguage} style={{gap:20}}><ShadowExclusiveShelf onOpen={openStory}/><DailyPicksShelf storyType="novel" onOpenStory={openStory}/></View>}{stage>=2&&<View key={'second:'+storyLanguage} style={{gap:20}}><UpdateTodayShelf onOpen={story=>openStory(story.id)}/><EditorWeeklyPicksShelf onOpen={openStory}/><WeeklyUpdateShelf onOpen={story=>openStory(story.id)}/></View>}{stage>=3&&<View key={'third:'+storyLanguage} style={{gap:20}}><NewArrivalsShelf storyType="novel" onOpen={openStory}/><RankingShelf storyType="novel" onOpen={openStory}/><YouMightLikeShelf storyType="novel" onOpenStory={openStory}/></View>}</View>;
 }

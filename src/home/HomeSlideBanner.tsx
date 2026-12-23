@@ -1,0 +1,11 @@
+import React,{useEffect,useState} from 'react';
+import {Image,Pressable,Text,View,ActivityIndicator} from 'react-native';
+import {useAppState} from '../core/AppState';
+import {loadSlides,type HomeSlide,type SlideSection} from './homeSlides';
+export function HomeSlideBanner({section,active,onOpen}:{section:SlideSection;active:boolean;onOpen:(id:string)=>void}){
+ const {theme,styles,t}=useAppState();const [items,setItems]=useState<HomeSlide[]>([]);const [index,setIndex]=useState(0);const [loading,setLoading]=useState(false);const [error,setError]=useState(false);const [retry,setRetry]=useState(0);
+ useEffect(()=>{if(!active)return;const c=new AbortController();const timer=setTimeout(()=>{c.abort();setLoading(false);setError(true)},15000);setLoading(true);setError(false);loadSlides(section,c.signal).then(v=>{if(!c.signal.aborted){setItems(v);setIndex(0);}}).catch(()=>{if(!c.signal.aborted)setError(true);}).finally(()=>{clearTimeout(timer);if(!c.signal.aborted)setLoading(false);});return()=>{c.abort();clearTimeout(timer)}},[section,active,retry]);
+ useEffect(()=>{if(!active||items.length<2)return;const timer=setInterval(()=>setIndex(i=>(i+1)%items.length),6000);return()=>clearInterval(timer)},[active,items.length]);
+ const slide=items[index];if(!slide)return loading?<ActivityIndicator color={theme.icon}/>:error?<Pressable style={styles.outline} onPress={()=>setRetry(x=>x+1)}><Text style={styles.muted}>{t.refresh}</Text></Pressable>:null;
+ const match=/^\/(?:story|stories)\/([a-zA-Z0-9-]+)\/?$/.exec(slide.link);return <View style={{gap:8}}><Pressable disabled={!match} onPress={()=>{if(match)onOpen(match[1])}}><Image source={{uri:slide.image}} resizeMode="cover" style={{width:'100%',aspectRatio:2.15,borderRadius:10,backgroundColor:theme.soft}} accessibilityLabel={slide.title||'Shadow'}/>{slide.title?<Text style={styles.bold}>{slide.title}</Text>:null}{slide.subtitle?<Text style={styles.muted}>{slide.subtitle}</Text>:null}</Pressable><View style={{flexDirection:'row',justifyContent:'center',gap:8}}>{items.map((x,i)=><Pressable key={x.id} accessibilityLabel={`${i+1}/${items.length}`} accessibilityRole="button" onPress={()=>setIndex(i)} hitSlop={6} style={{width:i===index?18:7,height:7,borderRadius:4,backgroundColor:i===index?theme.icon:theme.border}}/>)}</View></View>;
+}
