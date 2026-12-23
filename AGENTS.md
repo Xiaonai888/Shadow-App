@@ -100,3 +100,37 @@ For a feature/code change, as applicable rather than fabricating test evidence:
 7. If a regression occurs, stop subsequent stages, compare the known-good commit, repair only the responsible change and repeat tests. Do not roll back unrelated functionality.
 
 Open issues from Stage 1A: actual native signed build and physical-device tests, secure real-account login, author authorization/profile, real episode reading and view integrity, full UI/translation/theme parity, verified app logo/identifier, and device-supported distribution. Do not conflate repository governance with completion of these features.
+
+## Mandatory Feature Sync and Permanent Project Memory
+
+Before any implementation, including work resumed in a new AI chat:
+
+1. Read feature-registry.json, feature-sync/index.json,
+   feature-sync/checkpoints.json, feature-sync/AI-HANDOFF.md
+   and feature-sync/INTEGRATION.md.
+2. Read feature-sync/queue/pending.json and relevant change
+   reports when available.
+3. Inspect the latest committed Web and Backend sources.
+4. Check for missed commits and unresolved feature changes.
+5. Identify the exact feature IDs, dependencies and API contracts.
+6. Never assume that a feature is synchronized merely because
+   its page or source file exists.
+
+After every implementation:
+
+- Update the feature registry and permanent project memory.
+- Record source revisions, affected files, tests, known gaps,
+  rollback points and the next required action.
+- Preserve historical records and unresolved changes.
+- Verify Web and App behavior, including buttons, dialogs,
+  permissions, validation and business rules.
+- Never mark Android or iOS as verified without actual evidence.
+- Never advance checkpoints manually to hide missing changes.
+- Keep synchronization outside the mobile runtime.
+- Do not introduce Render or Supabase requests for source audits.
+
+The permanent project memory is authoritative across AI chats.
+Chat history alone is not sufficient evidence of project status.
+
+Preserve all existing security, performance and release rules.
+Never automatically deploy or release an App update.
