@@ -1,0 +1,2 @@
+import {VIEW_WINDOW_MS} from './viewPolicy';
+export function createViewAttemptLedger(now=Date.now,limit=2000){const entries=new Map<string,number>();return {claim(account:string,story:string,episode:string){if(!account||!story||!episode)return false;const time=now();for(const [key,at] of entries)if(time-at>=VIEW_WINDOW_MS)entries.delete(key);const key=JSON.stringify([account,story,episode]);if(entries.has(key)||entries.size>=limit)return false;entries.set(key,time);return true;},clear(){entries.clear();}};}

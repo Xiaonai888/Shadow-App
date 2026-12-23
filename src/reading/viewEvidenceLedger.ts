@@ -1,0 +1,3 @@
+import {VIEW_WINDOW_MS} from './viewPolicy';
+type Evidence={scope:string;storyId:string;episodeId:string;eventId:string;at:number};
+export function createViewEvidenceLedger(now=Date.now){let entries:Evidence[]=[];function prune(){const time=now();entries=entries.filter(e=>time>=e.at&&time-e.at<VIEW_WINDOW_MS).slice(-20);}return {find(scope:string,storyId:string,episodeId:string){prune();return entries.find(e=>e.scope===scope&&e.storyId===storyId&&e.episodeId===episodeId);},remember(e:Evidence){prune();if(!entries.some(x=>x.eventId===e.eventId))entries=[...entries,e].slice(-20);},ack(scope:string,eventId:string){entries=entries.filter(e=>e.scope!==scope||e.eventId!==eventId);},clear(){entries=[];}};}
