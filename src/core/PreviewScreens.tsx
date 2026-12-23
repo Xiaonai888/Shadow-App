@@ -7,6 +7,8 @@ import {StoryDetailScreen} from '../story/StoryDetailScreen';
 import {useAccount} from '../auth/AccountSession';
 import {LoginScreen} from '../auth/LoginScreen';
 import {AccountProfileScreen} from '../account/AccountProfileScreen';
+import {MinePageScreen} from '../account/MinePageScreen';
+import {mineTitle} from '../account/mineMenu';
 import {EpisodeReaderScreen} from '../reading/EpisodeReaderScreen';
 import {ContinueReadingShelf} from '../home/ContinueReadingShelf';
 import {HomeShelves} from '../home/HomeShelves';
@@ -29,22 +31,21 @@ export function PreviewScreens(){
  </ScrollView>;
 }
 export function ShadowShell(){
- const {theme,t,styles,isDark,setIsDark,language,setLanguage}=useAppState();
- const {route,stack,open,openStory,openEpisode,back,navigateFooter}=useNavigation();
+ const {theme,t,styles,isDark,language}=useAppState();
+ const {route,stack,open,openMinePage,openStory,openEpisode,back,navigateFooter}=useNavigation();
  const {account,ready,activate,getDeviceKey,error}=useAccount();
  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
- const searchMounted=stack.some(item=>item.name==='search');const root=route.name==='home';const mine=route.name==='mine';
+ const searchMounted=stack.some(item=>item.name==='search');const root=route.name==='home';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
- {root?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:<PageHeader theme={theme} title={routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+ {root?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
  <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens/></View>
  {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen onOpenStory={openStory}/></View>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
- {(mine||route.name==='login')&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<AccountProfileScreen onSignedOut={()=>navigateFooter('/me')}/>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(()=>{if(!mine)back();}).catch(()=>{});}}/>}
- {error?<Text style={{color:theme.danger}}>{error}</Text>:null}
- {mine&&<View style={styles.content}><View style={styles.controls}><Pressable style={styles.control} onPress={()=>setIsDark(v=>!v)}><Text style={styles.controlText}>{isDark?t.dark:t.light}</Text></Pressable>{languages.map(lang=><Pressable key={lang} accessibilityState={{selected:language===lang}} style={[styles.control,language===lang&&styles.controlSelected]} onPress={()=>setLanguage(lang)}><Text style={[styles.controlText,language===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View></View>}
- </View>}
+ {mineMounted&&account&&<View style={{flex:1,display:mine?'flex':'none'}}><AccountProfileScreen key={account.accountId} onSignedOut={()=>navigateFooter('/me')}/></View>}
+ {((mine&&!account)||route.name==='login')&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(()=>{if(!mine)back();}).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}{mine&&<Pressable style={styles.outline} onPress={()=>openMinePage('settings')}><Text style={styles.bold}>{mineTitle('settings',language)}</Text></Pressable>}</View>}
+ {route.name==='minePage'&&<MinePageScreen key={route.page} page={route.page}/>}
  {['sample','progress','author'].includes(route.name)&&<View style={styles.content}><Text style={styles.muted}>{t.pending}</Text></View>}
  {(root||mine)&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
  </SafeAreaView>;
