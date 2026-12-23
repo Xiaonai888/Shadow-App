@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {classify} from './classify.mjs';
+import {inspect} from './git-reader.mjs';
+import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {execFileSync} from 'node:child_process';
+test('captures intermediate reverted paths; no checkpoint advance',()=>{const root=mkdtempSync(join(tmpdir(),'sync-'));try{const g=(...a)=>execFileSync('git',['-C',root,...a],{encoding:'utf8'}).trim();g('init','-q');g('config','user.email','test@example.invalid');g('config','user.name','Test');g('commit','--allow-empty','-qm','base');const base=g('rev-parse','HEAD');writeFileSync(join(root,'temporary'),'x');g('add','.');g('commit','-qm','add');g('rm','temporary');g('commit','-qm','remove');const report=classify(inspect(root,base,g('rev-parse','HEAD'),'feature-sync/feature-changes.json'),'repo');assert.equal(report.commits.length,2);assert.deepEqual(report.unclassifiedPaths,['temporary']);assert.equal(report.checkpointAdvanced,false);}finally{rmSync(root,{recursive:true,force:true});}});
+test('rejects deleted declarations',()=>{const c={changeId:'x',featureId:'A',appImpact:'required',paths:['src/a']};assert.throws(()=>classify({before:{schemaVersion:1,repository:'repo',changes:[c]},after:null,commits:[]},'repo'),/History rewritten/);});
