@@ -37,14 +37,14 @@ export function ShadowShell(){
  const {route,stack,open,openMinePage,openStory,openEpisode,back,navigateFooter}=useNavigation();
  const {account,ready,activate,getDeviceKey,error}=useAccount();
  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
- const searchMounted=stack.some(item=>item.name==='search');const root=route.name==='home';const manga=route.name==='manga';const chat=route.name==='chat';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
+ const searchIndex=stack.findIndex(item=>item.name==='search');const searchMounted=searchIndex>=0;const searchOrigin=stack[searchIndex-1]?.name;const searchType=searchOrigin==='manga'?'manga':searchOrigin==='chat'?'chat_story':'novel';const root=route.name==='home';const manga=route.name==='manga';const chat=route.name==='chat';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
  {(root||manga||chat)?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
  <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens/></View>
  {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga}/></View>}
  {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat}/></View>}
- {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen onOpenStory={openStory}/></View>}
+ {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen key={searchType} type={searchType} onOpenStory={openStory}/></View>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
  {mineMounted&&account&&<View style={{flex:1,display:mine?'flex':'none'}}><AccountProfileScreen key={account.accountId} onSignedOut={()=>navigateFooter('/me')}/></View>}
