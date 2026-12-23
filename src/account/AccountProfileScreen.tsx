@@ -1,3 +1,4 @@
+import {WalletBalances} from './WalletBalances';
 import React,{useState,useEffect} from 'react';
 import {ActivityIndicator,Image,Pressable,ScrollView,Text,View,Modal} from 'react-native';
 import {useAppState} from '../core/AppState';
@@ -18,7 +19,7 @@ export function AccountProfileScreen({onSignedOut}:{onSignedOut:()=>void}){
  <View style={{flexDirection:'row',justifyContent:'flex-end',gap:24,padding:8}}>{(['support','messages','settings'] as const).map((id,i)=><Pressable key={id} accessibilityLabel={title(id)} onPress={()=>setPage(id)}><Text style={{fontSize:23,color:theme.icon}}>{['♧','✉','⚙'][i]}</Text></Pressable>)}</View>
  <View style={{flexDirection:'row',alignItems:'center',gap:16,padding:12}}>{p.data?.avatar?<Image source={{uri:p.data.avatar}} style={{width:64,height:64,borderRadius:32}}/>:<View style={{width:64,height:64,borderRadius:32,backgroundColor:theme.border}}/>}<View style={{flex:1}}><Text style={styles.heading}>{p.data?.name||account.name||account.username}</Text><Pressable onPress={()=>setSwitcher(true)}><Text style={styles.muted}>{language==='km'?'ប្ដូរប្រវត្តិរូប':'Switch Profile'} ⌄</Text></Pressable></View></View>
  {p.loading?<ActivityIndicator color={theme.icon}/>:null}{p.error?<Pressable onPress={p.refresh}><Text style={styles.muted}>{t.retry}</Text></Pressable>:null}
- <View style={{flexDirection:'row',justifyContent:'space-around',paddingVertical:12}}>{['Diamond','Coin','Voucher'].map(x=><View key={x} style={{alignItems:'center',gap:5}}><Text style={styles.bold}>—</Text><Text style={styles.muted}>{x}</Text></View>)}</View>
+ <WalletBalances value={p.data?.wallet} onPress={()=>setPage('wallet')}/>
  <View style={panel}>{row('wallet','▣')}{row('checkin','☑')}</View>
  {author?<View style={panel}>{row('dashboard','✒',language==='km'?'គ្រប់គ្រងរឿង ភាគ និងទំព័រអ្នកនិពន្ធ':'Manage stories, episodes, and your author page')}</View>:null}
  <View style={panel}><Pressable onPress={()=>setPage('premium')} style={{backgroundColor:'#292929',padding:14,flexDirection:'row',alignItems:'center',justifyContent:'space-between'}}><Text style={{color:'#fff',fontWeight:'bold'}}>♛ Premium</Text><Text style={{backgroundColor:'#f6b800',color:'#111827',paddingHorizontal:14,paddingVertical:5,borderRadius:6}}>Go</Text></Pressable>{(['mall','earnings','comments','library','frame','app','game','saved','feedback','help','about'] as const).map((id,i)=>row(id,['▱','◉','☏','▥','▧','▦','♧','♧','✎','?','ⓘ'][i]))}</View>

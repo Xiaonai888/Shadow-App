@@ -1,3 +1,4 @@
+import {WalletScreen} from './WalletScreen';
 import React from 'react';
 import {ScrollView,Text,Pressable,View} from 'react-native';
 import {useAppState} from '../core/AppState';
@@ -19,5 +20,5 @@ function AuthorDestination({page,account}:{page:MinePage;account:NonNullable<Ret
 }
 export function MinePageScreen({page}:{page:MinePage}){
  const {account}=useAccount();const {styles,t,language,isDark,setIsDark,setLanguage}=useAppState();
- return <ScrollView style={styles.fill} contentContainerStyle={styles.content}>{page==='settings'?<><Pressable style={styles.outline} onPress={()=>setIsDark(v=>!v)}><Text style={styles.bold}>{isDark?t.dark:t.light}</Text></Pressable><View style={styles.controls}>{languages.map(lang=><Pressable key={lang} accessibilityRole="button" accessibilityState={{selected:language===lang}} style={[styles.control,language===lang&&styles.controlSelected]} onPress={()=>setLanguage(lang)}><Text style={[styles.controlText,language===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View></>:account&&['author','dashboard','write'].includes(page)?<AuthorDestination key={account.accountId} page={page} account={account}/>:<Text style={styles.muted}>{t.pending}</Text>}</ScrollView>;
+ return <ScrollView style={styles.fill} contentContainerStyle={styles.content}>{page==='wallet'?<WalletScreen/>:page==='settings'?<><Pressable style={styles.outline} onPress={()=>setIsDark(v=>!v)}><Text style={styles.bold}>{isDark?t.dark:t.light}</Text></Pressable><View style={styles.controls}>{languages.map(lang=><Pressable key={lang} accessibilityRole="button" accessibilityState={{selected:language===lang}} style={[styles.control,language===lang&&styles.controlSelected]} onPress={()=>setLanguage(lang)}><Text style={[styles.controlText,language===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View></>:account&&['author','dashboard','write'].includes(page)?<AuthorDestination key={account.accountId} page={page} account={account}/>:<Text style={styles.muted}>{t.pending}</Text>}</ScrollView>;
 }
