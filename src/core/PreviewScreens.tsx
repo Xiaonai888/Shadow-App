@@ -1,4 +1,4 @@
-import React from 'react';
+import React,{useState} from 'react';
 import {ActivityIndicator,StatusBar,Pressable,ScrollView,RefreshControl,Text,View} from 'react-native';
 import {languages} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
@@ -20,11 +20,12 @@ import {StoriesHeader,PageHeader,ShadowFooter} from '../ui/ShadowChrome';
 export function PreviewScreens(){
  const {route,openStory,openEpisode}=useNavigation();const {account}=useAccount();
  const {novels,catalogue,notice,storyLanguage,changeStoryLanguage,theme,t,styles,loadCatalogue}=useAppState();
- const {refreshing,refresh}=usePageRefresh(loadCatalogue);
+ const [revision,setRevision]=useState(0);
+ const {refreshing,refresh}=usePageRefresh(async()=>{setRevision(n=>n+1);await loadCatalogue();});
  const noticeText=notice?.kind==='error'?t.error:notice?.kind==='wait'?t.wait:notice?.kind==='empty'?t.empty:'';
  return <ScrollView style={styles.fill} contentContainerStyle={styles.content} alwaysBounceVertical refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={theme.icon} colors={[theme.icon]}/>}>
  <ContinueReadingShelf session={account} enabled={route.name==='home'&&!!account} onOpenEpisode={item=>openEpisode(item.storyId,item.episodeId)}/>
- <HomeShelves/>
+ <HomeShelves revision={revision}/>
  <Text style={styles.heading}>{t.catalogue}</Text>
  <View style={styles.controls}>{languages.map(lang=><Pressable key={lang} accessibilityRole="button" accessibilityState={{selected:storyLanguage===lang}} style={[styles.control,storyLanguage===lang&&styles.controlSelected]} onPress={()=>changeStoryLanguage(lang)}><Text style={[styles.controlText,storyLanguage===lang&&styles.controlTextSelected]}>{lang.toUpperCase()}</Text></Pressable>)}</View>
  {catalogue==='loading'&&!refreshing&&<ActivityIndicator color={theme.icon}/>}{noticeText?<Text style={styles.muted}>{noticeText}</Text>:null}

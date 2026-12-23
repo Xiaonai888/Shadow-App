@@ -1,5 +1,5 @@
-import React,{useState} from 'react';
-import {Pressable,Text,View} from 'react-native';
+import React,{useEffect,useState} from 'react';
+import {View} from 'react-native';
 import {useNavigation} from '../core/Navigation';
 import {useAppState} from '../core/AppState';
 import {ShadowExclusiveShelf} from './ShadowExclusiveShelf';
@@ -11,19 +11,17 @@ import {WeeklyUpdateShelf} from './WeeklyUpdateShelf';
 import {NewArrivalsShelf} from './NewArrivalsShelf';
 import {RankingShelf} from './RankingShelf';
 import {YouMightLikeShelf} from './YouMightLikeShelf';
-// Development preview only. No fake story routes, exposure events or authenticated requests.
-// Continue Reading is deliberately deferred until a real session and episode route exist.
-const words={km:'ទាញផ្នែករឿងទាំងអស់',en:'Load Home shelves',zh:'加载首页栏目',ja:'ホームの作品を読み込む',ko:'홈 작품 불러오기'};
-export function HomeShelves(){
- const {storyLanguage,language,styles}=useAppState();
- const [enabled,setEnabled]=useState(false);
- const {openStory}=useNavigation();
+export function HomeShelves({revision=0}:{revision?:number}){
+ const {storyLanguage}=useAppState();
+ const {openStory,route}=useNavigation();
+ const [stage,setStage]=useState(0);
+ useEffect(()=>{if(route.name!=='home'||stage>=4)return;const timer=setTimeout(()=>setStage(n=>Math.min(4,n+1)),1500);return()=>clearTimeout(timer);},[stage,route.name]);
  return <View style={{gap:20}}>
- {!enabled&&<Pressable accessibilityRole="button" style={styles.button} onPress={()=>setEnabled(true)}><Text style={styles.buttonText}>{words[language]}</Text></Pressable>}
- {enabled&&<View key={storyLanguage} style={{gap:20}}><ShadowExclusiveShelf onOpen={openStory}/><DailyPicksShelf storyType="novel" onOpenStory={openStory}/></View>}
- <TrendingShelf/>
- {enabled&&<View key={'rest:'+storyLanguage} style={{gap:20}}>
- <UpdateTodayShelf onOpen={story=>openStory(story.id)}/><EditorWeeklyPicksShelf onOpen={openStory}/><WeeklyUpdateShelf onOpen={story=>openStory(story.id)}/><NewArrivalsShelf storyType="novel" onOpen={openStory}/><RankingShelf storyType="novel" onOpen={openStory}/><YouMightLikeShelf storyType="novel" onOpenStory={openStory}/>
- </View>}
- </View>;
+ <TrendingShelf revision={revision}/>
+ <View key={storyLanguage} style={{gap:20}}>
+ {stage>=1&&<><ShadowExclusiveShelf onOpen={openStory}/><DailyPicksShelf storyType="novel" onOpenStory={openStory}/></>}
+ {stage>=2&&<><UpdateTodayShelf onOpen={story=>openStory(story.id)}/><EditorWeeklyPicksShelf onOpen={openStory}/></>}
+ {stage>=3&&<><WeeklyUpdateShelf onOpen={story=>openStory(story.id)}/><NewArrivalsShelf storyType="novel" onOpen={openStory}/></>}
+ {stage>=4&&<><RankingShelf storyType="novel" onOpen={openStory}/><YouMightLikeShelf storyType="novel" onOpenStory={openStory}/></>}
+ </View></View>;
 }
