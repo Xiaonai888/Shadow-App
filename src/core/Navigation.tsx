@@ -18,10 +18,11 @@ function useNavigationModel(){
   function openAuthor(novel:Novel|null){push({name:'author',novel});}
   function openStory(storyId:string){if(validId(storyId))push({name:'story',storyId});}
   function openEpisode(storyId:string,episodeId:string){if(validId(storyId)&&validId(episodeId))push({name:'episode',storyId,episodeId});}
+  function switchEpisode(storyId:string,episodeId:string){if(!validId(storyId)||!validId(episodeId))return;setStack(old=>{const top=old[old.length-1];return top.name==='episode'&&top.storyId===storyId&&top.episodeId!==episodeId?[...old.slice(0,-1),{name:'episode',storyId,episodeId}]:old;});}
   function back(){setStack(old=>old.length>1?old.slice(0,-1):old);}
   function navigateFooter(next:FooterRoute){if(next==='/')setStack([HOME]);}
   useEffect(()=>{const sub=BackHandler.addEventListener('hardwareBackPress',()=>{if(stack.length<=1)return false;back();return true;});return()=>sub.remove();},[stack.length]);
-  return {route,stack,open,openAuthor,openStory,openEpisode,back,navigateFooter};
+  return {route,stack,open,openAuthor,openStory,openEpisode,switchEpisode,back,navigateFooter};
 }
 const Context=createContext<ReturnType<typeof useNavigationModel>|null>(null);
 export function NavigationProvider({children}:React.PropsWithChildren){const value=useNavigationModel();return <Context.Provider value={value}>{children}</Context.Provider>;}
