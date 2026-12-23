@@ -1,0 +1,9 @@
+{
+  "schemaVersion":1,
+  "repositories":{
+    "web":{"observedTree":"c39af235541cef399c72d87fbb637fcab23c1162","lastAnalyzedCommit":null},
+    "app":{"observedTree":"2813457edab5b04c1847e2688d5639bd1696840d","lastAnalyzedCommit":null},
+    "backend":{"observedTree":"5c54bbbdf35ebee6794878d6b1d4238ac2eb704d","lastAnalyzedCommit":null}
+  },
+  "rule":"Observed trees are not analyzed commits. Never advance a checkpoint until all intervening changes are durably recorded and classified."
+}
