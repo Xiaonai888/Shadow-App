@@ -1,4 +1,4 @@
-name: Shadow Web Feature Change Reporter
+name: Shadow Backend API Change Reporter
 on:
   push:
     branches: [main]
