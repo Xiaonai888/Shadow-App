@@ -9,7 +9,7 @@ import {createRequire} from 'node:module';
 const dir=mkdtempSync(join(tmpdir(),'shadow-auth-'));
 let runtime,request;
 try {
- execFileSync(process.execPath,[resolve('node_modules/typescript/bin/tsc'),'--target','ES2022','--module','commonjs','--strict','--skipLibCheck','--outDir',dir,'src/auth/privateCleanup.ts','src/auth/sessionRequest.ts'],{stdio:'pipe'});
+ execFileSync(process.execPath,[resolve('node_modules/typescript/bin/tsc'),'--ignoreConfig','--target','ES2022','--module','commonjs','--strict','--skipLibCheck','--outDir',dir,'src/auth/privateCleanup.ts','src/auth/sessionRequest.ts'],{stdio:'pipe'});
  writeFileSync(join(dir,'package.json'),'{"type":"commonjs"}');
  const require=createRequire(import.meta.url);
  runtime=require(join(dir,'privateCleanup.js'));
