@@ -5,12 +5,14 @@
   "build": {
     "internal-test": {
       "distribution": "internal",
+      "channel": "shadow-preview",
       "android": {
         "buildType": "apk"
       }
     },
     "preview": {
       "distribution": "store",
+      "channel": "shadow-preview",
       "autoIncrement": true,
       "android": {
         "buildType": "app-bundle"
@@ -18,6 +20,7 @@
     },
     "production": {
       "distribution": "store",
+      "channel": "shadow-production",
       "autoIncrement": true,
       "android": {
         "buildType": "app-bundle"

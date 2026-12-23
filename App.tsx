@@ -4,4 +4,19 @@ import {AppStateProvider} from './src/core/AppState';
 import {NavigationProvider} from './src/core/Navigation';
 import {AccountProvider} from './src/auth/AccountSession';
 import {ShadowShell} from './src/core/PreviewScreens';
-export default function App(){return <SafeAreaProvider><AppStateProvider><AccountProvider><NavigationProvider><ShadowShell/></NavigationProvider></AccountProvider></AppStateProvider></SafeAreaProvider>;}
+import {AutoUpdateGate} from './src/updates/AutoUpdateGate';
+
+export default function App() {
+  return (
+    <SafeAreaProvider>
+      <AppStateProvider>
+        <AutoUpdateGate />
+        <AccountProvider>
+          <NavigationProvider>
+            <ShadowShell />
+          </NavigationProvider>
+        </AccountProvider>
+      </AppStateProvider>
+    </SafeAreaProvider>
+  );
+}
