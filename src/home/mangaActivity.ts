@@ -1,0 +1,12 @@
+import {storyLanguages,type StoryLanguage,type Novel} from './catalogue';
+import {validId} from '../story/storyTypes';
+import {safeCover} from './homeShelfCache';
+import {rotationDay} from './trending';
+import {rows,day} from './updateShelfCache';
+export type ActivityKind='trending'|'today';
+const cache=new Map<string,{at:number;items:Novel[]}>(), flights=new Map<string,Promise<Novel[]>>(), attempts=new Map<string,number>();
+export function loadMangaActivity(lang:StoryLanguage,kind:ActivityKind):Promise<Novel[]>{
+ const date=kind==='today'?day():rotationDay(),key=`${lang}:${kind}:${date}`;const saved=cache.get(key);if(saved&&Date.now()-saved.at<900000)return Promise.resolve(saved.items);const pending=flights.get(key);if(pending)return pending;if(Date.now()-(attempts.get(key)??0)<60000)return Promise.reject(Error('COOLDOWN'));attempts.set(key,Date.now());
+ const c=new AbortController(),timer=setTimeout(()=>c.abort(),20000);
+ const task=(async()=>{try{const path=kind==='trending'?'stories?limit=9&sort=trending_daily':'story-updates?days=1&limit_per_day=100';const r=await fetch('https://shadow-backend-kucw.onrender.com/api/public/'+path+'&story_type=manga&language='+encodeURIComponent(storyLanguages[lang]),{signal:c.signal,credentials:'omit',headers:{Accept:'application/json'}});if(!r.ok)throw Error('HTTP_'+r.status);const d=await r.json();if(d?.ok!==true)throw Error('INVALID_RESPONSE');if(kind==='today'?(d.today!==date||day()!==date):(d.rotation_day!==date||rotationDay()!==date))throw Error('INVALID_DATE');const list=kind==='today'?rows(d).filter(x=>x.update_date===date&&Number(x.daily_update_count)>0).sort((a,b)=>(Date.parse(String(b.last_episode_published_at))||0)-(Date.parse(String(a.last_episode_published_at))||0)):d.stories;if(!Array.isArray(list))throw Error('INVALID_RESPONSE');const seen=new Set<string>(),items:Novel[]=[];for(const x of list){if(items.length>=(kind==='today'?6:9))break;if(!x||!validId(x.id)||seen.has(x.id)||x.is_adult!==false||typeof x.title!=='string'||(kind==='trending'?x.story_type!=='manga':x.story_type!=null&&x.story_type!=='manga'))continue;seen.add(x.id);items.push({id:x.id,title:x.title,cover:safeCover(x.cover_url),author:typeof x.author_page?.page_name==='string'?x.author_page.page_name:''});}if(c.signal.aborted)throw Error('TIMEOUT');cache.set(key,{at:Date.now(),items});while(cache.size>20)cache.delete(cache.keys().next().value!);return items;}finally{clearTimeout(timer);flights.delete(key)}})();flights.set(key,task);return task;
+}
