@@ -14,7 +14,7 @@ export function MangaEpisodeContent({pages,onProgress,header,footer,emptyLabel}:
   renderItem={({item})=><View>{item.images.map((pic,i)=>{
    const ratio=pic.width>0&&pic.height>0?pic.width/pic.height:0.7;
    const safeRatio=Math.max(0.08,Math.min(8,ratio));
-   return <Image key={pic.id+':'+i} source={{uri:pic.imageUrl}} resizeMode="stretch"
+   return <Image key={pic.id+':'+i} source={{uri:pic.imageUrl}} resizeMode="contain"
      style={{width:width,aspectRatio:safeRatio,backgroundColor:'#fff'}} accessibilityLabel={`Page image ${i+1}`}/>;
   })}</View>}/>
 }
