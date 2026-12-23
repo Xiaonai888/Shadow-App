@@ -1,0 +1,33 @@
+name: Shadow OTA - Publish Preview
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: Update description
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: shadow-ota-preview
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      CI: 'true'
+      UPDATE_MESSAGE: ${{ inputs.message }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: test -n "$EXPO_TOKEN"
+      - run: npm ci
+      - run: npx expo install --check
+      - run: npm run check:types
+      - run: npx expo export --platform android --output-dir dist/android
+      - name: Publish to preview channel only
+        run: npx --yes eas-cli@latest update --channel shadow-preview --platform android --message "$UPDATE_MESSAGE" --non-interactive

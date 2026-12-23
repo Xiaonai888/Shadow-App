@@ -1,0 +1,27 @@
+name: Shadow APK - Build Internal Test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shadow-apk-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: test -n "$EXPO_TOKEN"
+      - run: npm ci
+      - run: npx expo install --check
+      - run: npm run check:types
+      - run: npx expo export --platform android --output-dir dist/android
+      - name: Build APK on EAS
+        run: npx --yes eas-cli@latest build --platform android --profile internal-test --non-interactive --wait
