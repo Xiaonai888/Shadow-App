@@ -35,7 +35,7 @@ export function PreviewScreens({onScroll}:{onScroll?:BarScrollHandler}){
 }
 export function ShadowShell(){
  const {theme,t,styles,isDark,language}=useAppState();
- const {route,stack,open,openMinePage,openStory,openEpisode,back,navigateFooter}=useNavigation();
+ const {route,stack,open,openStory,openEpisode,back,navigateFooter}=useNavigation();
  const {account,ready,activate,getDeviceKey,error}=useAccount();
  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
  const searchIndex=stack.findIndex(item=>item.name==='search');const searchMounted=searchIndex>=0;const searchOrigin=stack[searchIndex-1]?.name;const searchType=searchOrigin==='manga'?'manga':searchOrigin==='chat'?'chat_story':'novel';const root=route.name==='home';const manga=route.name==='manga';const chat=route.name==='chat';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
@@ -43,18 +43,18 @@ export function ShadowShell(){
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
  <View style={{flex:1,position:'relative',overflow:'hidden'}}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
- {(root||manga||chat)?<AutoHideChrome edge="top" animation={bars.animation} hidden={bars.isHidden}><StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/></AutoHideChrome>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+ {(root||manga||chat)?<AutoHideChrome edge="top" animation={bars.animation} hidden={bars.isHidden}><StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/></AutoHideChrome>:mine?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
  <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens onScroll={bars.onScroll}/></View>
  {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga} onScroll={bars.onScroll}/></View>}
  {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat} onScroll={bars.onScroll}/></View>}
  {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen key={searchType} type={searchType} onOpenStory={openStory}/></View>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
- {mineMounted&&account&&<View style={{flex:1,display:mine?'flex':'none'}}><AccountProfileScreen key={account.accountId} onSignedOut={()=>navigateFooter('/me')}/></View>}
- {((mine&&!account)||route.name==='login')&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(()=>{if(!mine)back();}).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}{mine&&<Pressable style={styles.outline} onPress={()=>openMinePage('settings')}><Text style={styles.bold}>{mineTitle('settings',language)}</Text></Pressable>}</View>}
+ {mineMounted&&<View style={{flex:1,display:mine?'flex':'none'}}>{ready?<AccountProfileScreen key={account?.accountId??'guest'} onSignedOut={()=>navigateFooter('/me')}/>:<ActivityIndicator color={theme.icon}/>}</View>}
+ {route.name==='login'&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(back).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}</View>}
  {route.name==='minePage'&&<MinePageScreen key={route.page} page={route.page}/>}
  {['sample','progress','author'].includes(route.name)&&<View style={styles.content}><Text style={styles.muted}>{t.pending}</Text></View>}
- {mine&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
+ {mine&&<ShadowFooter theme={theme} labels={t} active="/me" enabled={enabledFooter} onNavigate={navigateFooter}/>}
  {(root||manga||chat)&&<AutoHideChrome edge="bottom" animation={bars.animation} hidden={bars.isHidden}><ShadowFooter theme={theme} labels={t} active={manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/></AutoHideChrome>}
  </View></SafeAreaView>;
 }
