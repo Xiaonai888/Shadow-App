@@ -1,0 +1,857 @@
+{
+  "repository": "Xiaonai888/Shadow-Backend",
+  "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+  "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+  "commits": [
+    {
+      "commit": "614f592672c41b1691716c9f0c5f5ff020df7911",
+      "paths": [
+        "tests/publicMangaFeedShape.test.mjs"
+      ]
+    },
+    {
+      "commit": "d3f831fffb3783ca383009def8f9aa577de4ef82",
+      "paths": [
+        "src/services/publicMangaFeedShape.service.js"
+      ]
+    },
+    {
+      "commit": "07622a607114266f1165339eaeee3277750d146a",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "df3a622c346a060ca2df160ee166f572107e3438",
+      "paths": [
+        "src/services/episodeViewIntegrity.service.js"
+      ]
+    },
+    {
+      "commit": "eb05226b78f355ba9f8e3d5ca209caa7ef544193",
+      "paths": [
+        "tests/episodeViewIntegrity.test.mjs"
+      ]
+    },
+    {
+      "commit": "36df76216754d09b7216aa72e48fd68a1bfae663",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "4600888fee14a734aa000c73e6dadaa19d8eb571",
+      "paths": [
+        "src/routes/publicStories.routes.js"
+      ]
+    },
+    {
+      "commit": "67e3643903137492b5bb72361a46a5a9de67ac67",
+      "paths": [
+        "tests/publicChatStoryHomeShape.test.mjs",
+        "tests/publicMangaFeedShape.test.mjs"
+      ]
+    },
+    {
+      "commit": "672acf06d29b58e299a3e3aec2c0954f2021a798",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "965ed3ee5ffc956de7e205eddc4355d394d80993",
+      "paths": [
+        "src/services/publicChatStoryHomeShape.service.js"
+      ]
+    },
+    {
+      "commit": "e030dd6940a987402c3664f5e5fde4e4fb23fce1",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "db7edb03e8e1d4baed8622b246ba9a57df503f76",
+      "paths": [
+        "src/routes/adminSystemControl.routes.js"
+      ]
+    },
+    {
+      "commit": "3cf66e7eec8c6b742d480981bae85db900b440ea",
+      "paths": [
+        "src/services/privatePdfStorage.service.js"
+      ]
+    },
+    {
+      "commit": "90c058e00d6235f10442c5c63d5612d622e4472e",
+      "paths": [
+        "src/controllers/authorStorePdf.controller.js"
+      ]
+    },
+    {
+      "commit": "935bac6a7f34697a27aa2b5e2a40e0391dbc2768",
+      "paths": [
+        "src/controllers/authorStore.controller.js"
+      ]
+    },
+    {
+      "commit": "563b26ab7c74acffec815ad0ecd7f3cde8273db8",
+      "paths": [
+        "sql/20261218_author_character_profile_relationships_v1.sql"
+      ]
+    },
+    {
+      "commit": "fd1c3fb3c9c26b1c6c747114e5b5f9632187644d",
+      "paths": [
+        "src/services/authorCharacter.service.js",
+        "src/services/authorCharacterProfileRelationships.service.js"
+      ]
+    },
+    {
+      "commit": "65ae0f8e90e22952fb174029738b1d01e69cdc3d",
+      "paths": [
+        "tests/authorCharacterProfileRelationships.test.mjs"
+      ]
+    },
+    {
+      "commit": "20f09e3359ba502c8a79fdda67a572f956afa522",
+      "paths": [
+        "src/routes/authorCharacter.routes.js"
+      ]
+    },
+    {
+      "commit": "44dec0c3d9ffc949257a8602299f8022f8f24c2d",
+      "paths": [
+        "src/services/sunoMcpConnection.service.js"
+      ]
+    },
+    {
+      "commit": "782624c4defd6f36ee9c265c085ca48d673c03dd",
+      "paths": [
+        "src/routes/adminSunoConnection.routes.js"
+      ]
+    },
+    {
+      "commit": "c30e3611162b44e2a281852b3bd278c6fb617ee3",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "5547cff633f09ae8de26a6722a1942e51886dd25",
+      "paths": [
+        "src/services/trendingStoryPool.service.js"
+      ]
+    },
+    {
+      "commit": "c9ace979639ba622696d3adc7a29de827e6ac5fa",
+      "paths": [
+        "src/services/publicStoriesResponseCache.service.js",
+        "src/services/storyDistributionPool.service.js",
+        "src/services/storyDistributionPoolCore.service.js"
+      ]
+    },
+    {
+      "commit": "e7598cce8528effcfc4966bd2ca7f3ef6ae5adb3",
+      "paths": [
+        "src/routes/publicStories.routes.js"
+      ]
+    },
+    {
+      "commit": "f3fe6ed4f6fa4fc0e17b0f806e019643248ba047",
+      "paths": [
+        "src/controllers/storyDistributionPool.controller.js"
+      ]
+    },
+    {
+      "commit": "9d1a1258a4f0814cdd9e623cdcb29161bc6945f4",
+      "paths": [
+        "sql/57_seller_avatar_library_v1.sql"
+      ]
+    },
+    {
+      "commit": "6b73fa770be7f1f967cbad014e64e26563b0d955",
+      "paths": [
+        "src/routes/sellerMount.routes.js"
+      ]
+    },
+    {
+      "commit": "8f6afac9e86b2c69606878b40e98447d7bfc1964",
+      "paths": [
+        "sql/20261218_shadow_ai_knowledge_word_files_v2.sql"
+      ]
+    },
+    {
+      "commit": "1a1e5de00512d30ea0dfa979a7bee93e84e36cc5",
+      "paths": [
+        "src/services/adminMediaStorage.service.js"
+      ]
+    },
+    {
+      "commit": "8bc46131c92a9f599821e6d96edbb9199c9fe14e",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeWordFiles.service.js"
+      ]
+    },
+    {
+      "commit": "913aa7a110bdf7a87336051146ffb739ba6e8a9d",
+      "paths": [
+        "tests/shadowKnowledgeWordFiles.test.mjs"
+      ]
+    },
+    {
+      "commit": "5eb563fbe62cb66679c46a58f0e7b6e50096cd9b",
+      "paths": [
+        "src/routes/adminShadowQa.routes.js"
+      ]
+    },
+    {
+      "commit": "fd551cdaf6b42a27c8b5a01085084245c612d39c",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeStoredPreview.js"
+      ]
+    },
+    {
+      "commit": "b96bad0f2d2df03028503000499896131e5a1542",
+      "paths": [
+        "src/routes/adminShadowQa.routes.js"
+      ]
+    },
+    {
+      "commit": "7373ac3526e8ad0b280aeff4916a30536f8e1cb2",
+      "paths": [
+        "sql/01_view_integrity_preflight.sql",
+        "sql/02_daily_receipt_report.sql"
+      ]
+    },
+    {
+      "commit": "25d891238db3fa06b9f1f99eebcd1ca2e3a97048",
+      "paths": [
+        "sql/03_recovery_preflight.sql",
+        "sql/04_recovery_runtime_check.sql"
+      ]
+    },
+    {
+      "commit": "68f5e0844fb45caa1e1d379eb2fbd3378e58fd34",
+      "paths": [
+        "sql/05_central_recovery_queue.sql",
+        "sql/06_verify.sql"
+      ]
+    },
+    {
+      "commit": "155ecbb7131dbe0d88646500ccf1b2574bea0ff4",
+      "paths": [
+        "src/services/episodeViewIntegrity.service.js",
+        "src/services/episodeViewRecovery.service.js"
+      ]
+    },
+    {
+      "commit": "e4ee8116580c34f7a9eaa0cfe1a4bfe60bfaa978",
+      "paths": [
+        "tests/episodeViewIntegrity.test.mjs",
+        "tests/episodeViewRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "9da095364b1263f008c49b847f18b2fa6de44f4f",
+      "paths": [
+        "src/sql/admin_story_views_growth_v1.sql"
+      ]
+    },
+    {
+      "commit": "3967c1cd0a855113e103a1c541fbf5a632949379",
+      "paths": [
+        "src/controllers/adminStoryViewsGrowth.controller.js"
+      ]
+    },
+    {
+      "commit": "3c5ca4774ff5d386393d0659d209e4af9eda0e5d",
+      "paths": [
+        "src/routes/adminCommunity.routes.js"
+      ]
+    },
+    {
+      "commit": "a154333578ed354da1963702070a73a3d1ff703c",
+      "paths": [
+        "sql/07_daily_recovery_summary.sql",
+        "sql/08_verify.sql"
+      ]
+    },
+    {
+      "commit": "cb52ad95dcfa18888697dc8f4550baca3e114e99",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowQaCache.service.js"
+      ]
+    },
+    {
+      "commit": "23302544b3c333b44bc3ba244a08895da2eb338b",
+      "paths": [
+        "tests/shadowQaKnowledgeCacheV2.test.mjs"
+      ]
+    },
+    {
+      "commit": "cbd641663f3cb08fbb347fb09703298b96e1b3fe",
+      "paths": [
+        "src/services/episodeViewReport.service.js"
+      ]
+    },
+    {
+      "commit": "38c8baba995b7936a4dfa327764c0bcba58f52d3",
+      "paths": [
+        "src/routes/adminSearchInsights.routes.js"
+      ]
+    },
+    {
+      "commit": "1c4ee24ba47efc10179cb7ff76c8855ffaf9f951",
+      "paths": [
+        "src/services/telegramPromotion/scheduler.service.js"
+      ]
+    },
+    {
+      "commit": "e3157ea0763bde2e2cd8ac9daef9d1e05ace8b0c",
+      "paths": [
+        "src/services/telegramPromotion/monitoring.service.js"
+      ]
+    },
+    {
+      "commit": "8219f31fd0d66e31d0293384d23bc47e2bbb71aa",
+      "paths": [
+        "src/services/episodeViewRecovery.service.js"
+      ]
+    },
+    {
+      "commit": "2ae26a0a8d8cc59d5c8470d4c5405ed62d1f5ff8",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "f75ce233774a3abb0114aebf2cb4bbb7d4ef51fe",
+      "paths": [
+        "src/services/telegramPromotion/scheduler.service.js"
+      ]
+    },
+    {
+      "commit": "88a8714dbabf6a5c7a348877a671f8740427d837",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeBatchReview.js",
+        "src/services/shadowAi/knowledge/shadowKnowledgeCapacity.js",
+        "src/services/shadowAi/knowledge/shadowKnowledgeReviewQueue.js"
+      ]
+    },
+    {
+      "commit": "82890b77e91f2a7d562b817674f49da016dc9fa7",
+      "paths": [
+        "tests/shadowKnowledgeBatchReview.test.mjs",
+        "tests/shadowKnowledgeReviewQueue.test.mjs"
+      ]
+    },
+    {
+      "commit": "b3e11816d64eaa6f742c85ad72375026e25dbe32",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeMetadataCache.js",
+        "src/services/shadowAi/knowledge/shadowKnowledgeMetadataView.js",
+        "src/services/shadowAi/knowledge/shadowKnowledgeWorkGuard.js"
+      ]
+    },
+    {
+      "commit": "062e4b7d863366b771ef7f3b3a652371d6f964eb",
+      "paths": [
+        "tests/shadowKnowledgeMetadataCache.test.mjs",
+        "tests/shadowKnowledgeWorkGuard.test.mjs"
+      ]
+    },
+    {
+      "commit": "2eaaea9b3fd5292e326bd8c571a6d7f0b880350c",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeFileRuntime.js"
+      ]
+    },
+    {
+      "commit": "17826cc5969d87cbfdcc5c027c11dfeff50b0039",
+      "paths": [
+        "tests/shadowKnowledgeFileRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "99feb700eab9e69fadf5b7ed2b4918a2d23c06df",
+      "paths": [
+        "src/routes/adminShadowQa.routes.js"
+      ]
+    },
+    {
+      "commit": "16bdfe913a6f378e4cf63f5c8ec0c2e99c39a6dd",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeFileRuntime.js"
+      ]
+    },
+    {
+      "commit": "ffa91175be86fd2b3cef3d16becc9d8d45dfdb64",
+      "paths": [
+        "tests/shadowKnowledgeFileRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "9859215562d7d4f169d494b41cdf5f0ab15c296f",
+      "paths": [
+        "src/routes/adminShadowQa.routes.js"
+      ]
+    },
+    {
+      "commit": "bdf9e8ca6a1515b1a3383a0e3818ff6bb4989ff5",
+      "paths": [
+        "src/services/shadowAi/knowledge/shadowKnowledgeReviewQueue.js"
+      ]
+    },
+    {
+      "commit": "bb629e70ab1020d33c3d413236a187bd5cac1a73",
+      "paths": [
+        "tests/shadowKnowledgeReviewQueue.test.mjs"
+      ]
+    },
+    {
+      "commit": "f450faa8cf13d704e25705ebb32440aa4bf89868",
+      "paths": [
+        "src/services/chatRetentionCleanup.service.js"
+      ]
+    },
+    {
+      "commit": "1ca8af3e4572b2ed5abee9d58f41830828f73292",
+      "paths": [
+        "src/services/storyDistributionAnalyticsAggregate.service.js",
+        "src/services/storyDistributionAnalyticsCache.service.js",
+        "src/services/storyDistributionAnalyticsPolicy.service.js",
+        "src/services/storyDistributionAnalyticsSnapshot.service.js"
+      ]
+    },
+    {
+      "commit": "ddc6d41323f28ae7848ca13af00b4ac463c6d9c0",
+      "paths": [
+        "src/controllers/adminSectionRank.controller.js"
+      ]
+    },
+    {
+      "commit": "65187e5a3da3416d357d28679d35d79eaf13fdee",
+      "paths": [
+        "src/services/publicStoryRecommendationsCache.service.js"
+      ]
+    },
+    {
+      "commit": "10870ab51d57dd8858808f26648d3f8f0f4bf2ca",
+      "paths": [
+        "src/controllers/adminDistributionAnalytics.controller.js"
+      ]
+    },
+    {
+      "commit": "5e41b63804e8622627ea680e4a7a9fa915045d87",
+      "paths": [
+        "src/routes/adminDistributionAnalytics.routes.js"
+      ]
+    },
+    {
+      "commit": "815b12178609ef8db645926946ea7c3a1e1b76a2",
+      "paths": [
+        "tests/storyDistributionAnalyticsAggregate.test.mjs"
+      ]
+    },
+    {
+      "commit": "552620c6d45974ec3bd460a93b837d49b060d1e5",
+      "paths": [
+        "src/controllers/storySectionRank.controller.js"
+      ]
+    },
+    {
+      "commit": "aba6463982e4581fd45334993f3e171f22cc1d88",
+      "paths": [
+        "src/services/trendingStoryPool.service.js"
+      ]
+    },
+    {
+      "commit": "5c54bbbdf35ebee6794878d6b1d4238ac2eb704d",
+      "paths": [
+        "src/services/databaseIoMonitor.service.js"
+      ]
+    },
+    {
+      "commit": "cba11c606fa8d22c0309abf2218817033f777220",
+      "paths": [
+        "src/services/chat.service.js"
+      ]
+    },
+    {
+      "commit": "96e4ff69cf3bd4735e18ca82a9db654a0a5e1e97",
+      "paths": [
+        "src/services/publicStoriesResponseCache.service.js"
+      ]
+    },
+    {
+      "commit": "06a014b4c4ad33e9cc7f47e83840c496fa9d5f58",
+      "paths": [
+        "src/services/storyDistributionPool.service.js"
+      ]
+    },
+    {
+      "commit": "d6a62c76ff28732d90308186e683517d1470f7b0",
+      "paths": [
+        "src/services/storyDistributionLifecycle.service.js"
+      ]
+    },
+    {
+      "commit": "296a6bafb6bca354a951ca038d057ffa217afd74",
+      "paths": [
+        "src/services/storyDistributionEventPolicy.service.js",
+        "src/services/storyDistributionEventWrite.service.js"
+      ]
+    },
+    {
+      "commit": "b6b67693a56044af74719d5d957a613ac408253c",
+      "paths": [
+        "src/controllers/storyDistributionEvents.controller.js"
+      ]
+    },
+    {
+      "commit": "b0332bc66ed0790ae02fa30eec9dc1ad01198004",
+      "paths": [
+        "sql/20261223_story_distribution_exposure.sql"
+      ]
+    },
+    {
+      "commit": "92f251f96eddb644938a6bb3a272526c9f427dbf",
+      "paths": [
+        "tests/storyDistributionEventPolicy.test.mjs"
+      ]
+    },
+    {
+      "commit": "ee4efa14c552514522629935e850cd5cf607f601",
+      "paths": [
+        "src/routes/visitorAnalytics.routes.js"
+      ]
+    },
+    {
+      "commit": "f81650dee9662d7e082f94c589885530b64fe7a1",
+      "paths": [
+        "src/services/storyDistributionEventWrite.service.js"
+      ]
+    },
+    {
+      "commit": "94bb7353e803075e439f8185367a4aadde0b1ac4",
+      "paths": [
+        "src/services/smartDistribution/distributionDelivery"
+      ]
+    },
+    {
+      "commit": "e04fa8f4eeaaa21d9362907082c53134e02c5b0a",
+      "paths": [
+        "src/services/smartDistribution/distributionDeliveryApi.js",
+        "src/services/smartDistribution/distributionDeliveryIdentity.js",
+        "src/services/smartDistribution/distributionDeliveryPolicy.js",
+        "src/services/smartDistribution/distributionDeliveryStore.js"
+      ]
+    },
+    {
+      "commit": "5f711ad98556fa133cfd5720998e9c6a340c1c07",
+      "paths": [
+        "sql/20261223_distribution_daily_report.sql",
+        "sql/20261223_distribution_retention.sql"
+      ]
+    },
+    {
+      "commit": "e5c3abb0d0a4d5814e65727458c9ac1f1c4fdc24",
+      "paths": [
+        "src/services/storyDistributionDailyCache.service.js",
+        "src/services/storyDistributionDailyReport.service.js"
+      ]
+    },
+    {
+      "commit": "290e3cff690497be7948590afc68ecbb95eb2590",
+      "paths": [
+        "tests/storyDistributionDailyCache.test.mjs"
+      ]
+    },
+    {
+      "commit": "1d7d73f2c4de463d5490cce5e5983737bf372356",
+      "paths": [
+        "src/controllers/adminDistributionDailyReport.controller.js"
+      ]
+    },
+    {
+      "commit": "69175a4a975c784e1766ed086ae1f062489f0a68",
+      "paths": [
+        "src/routes/adminRanking.routes.js"
+      ]
+    },
+    {
+      "commit": "a719e31a03b93ad4a35e728d9a6f166bc1f680f0",
+      "paths": [
+        "src/controllers/adminCommunity.controller.js"
+      ]
+    },
+    {
+      "commit": "e6050c8fe997270ee6f1dc888e961864fa034087",
+      "paths": [
+        "src/controllers/publicStories.controller.js"
+      ]
+    },
+    {
+      "commit": "126a43404bde0bf89ea8fde298dfa52ae7895949",
+      "paths": [
+        "sql/20261223_distribution_cleanup_schedule.sql"
+      ]
+    },
+    {
+      "commit": "c8200c774e6a593fe91d081f44017b9e1daa6f8e",
+      "paths": [
+        "src/services/authorCharacterSeoPublisher.service.js"
+      ]
+    },
+    {
+      "commit": "83cc4d30085fb11f3f35b44c196ff8e944c638c7",
+      "paths": [
+        "sql/20261223_distribution_lifecycle_state.sql"
+      ]
+    },
+    {
+      "commit": "8812c436726538d7da4f857b127488b159c32a2b",
+      "paths": [
+        "src/services/storyDistributionAudiencePolicy.service.js",
+        "src/services/storyDistributionLifecycleRead.service.js"
+      ]
+    },
+    {
+      "commit": "0eabfca2c9178eb8fde19843ab2be82132e2fb4b",
+      "paths": [
+        "tests/storyDistributionAudiencePolicy.test.mjs"
+      ]
+    },
+    {
+      "commit": "f4ca64d9efa8a5fe8115bc650b9106b182d56fc3",
+      "paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "commit": "a0e4ddd789aa8e42288878f910f812b04a8390b7",
+      "paths": [
+        "src/services/workKillSwitchBootstrap.service.js"
+      ]
+    },
+    {
+      "commit": "6421cd54db6ccc97055e87b4dd37be535325a4e3",
+      "paths": [
+        "src/services/storyDistributionPool.service.js"
+      ]
+    },
+    {
+      "commit": "efc70b606365a5289a4cd503f39ea22cb55246ee",
+      "paths": [
+        "src/services/readerLibraryTrashCleanup.service.js"
+      ]
+    },
+    {
+      "commit": "efacb58008d1b2de74c90bfc13c0c7d0e2c19d88",
+      "paths": [
+        "src/services/storyDistributionDailyAnalysis.service.js"
+      ]
+    },
+    {
+      "commit": "e7803a215b8fbe5eb59d5a7d44b194c81aa8c60f",
+      "paths": [
+        "src/services/storyDistributionLifecycleWrite.service.js"
+      ]
+    },
+    {
+      "commit": "14bd6f687af4e65982a3cae9bf171bd0ab602fb9",
+      "paths": [
+        "sql/20261223_distribution_lifecycle_atomic_write.sql"
+      ]
+    },
+    {
+      "commit": "e42466ef0e5c028853cabe7da2538d6b93beaf36",
+      "paths": [
+        "src/services/storyDistributionLifecycleWrite.service.js"
+      ]
+    },
+    {
+      "commit": "63686d3b786b8c41a8d872d8dab3afd47b4d8032",
+      "paths": [
+        "src/routes/authorCharacter.routes.js"
+      ]
+    },
+    {
+      "commit": "c589b77286ce78e19b3f92b2e9b193d061a61402",
+      "paths": [
+        "sql/20261223_distribution_audience_samples.sql"
+      ]
+    },
+    {
+      "commit": "f6c68912a8bc24a72f57572fccae1b4efd585a2f",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "5fd46d8bb197f544c2f71a4c0b37e40d7f2a2189",
+      "paths": [
+        "feature-sync/AGENTS.md",
+        "feature-sync/README.md"
+      ]
+    },
+    {
+      "commit": "e69b7c912e80dc32989dde0075f5dc43f679a66f",
+      "paths": [
+        "scripts/feature-sync-check.mjs"
+      ]
+    },
+    {
+      "commit": "0a1e2bdbfa36ba1accda96ec25ba737c1ce11e8e",
+      "paths": [
+        ".github/workflows/feature-sync.yml"
+      ]
+    },
+    {
+      "commit": "e5d995ef8622807c7bbb5782ab83921769f1f42f",
+      "paths": [
+        ".github/workflows/supabase-cost-final-check.yml"
+      ]
+    },
+    {
+      "commit": "d27bda59a446dffb6e6875553c7ca0c9e7cab620",
+      "paths": [
+        "src/services/storyDistributionDailyRunner.service.js"
+      ]
+    },
+    {
+      "commit": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+      "paths": [
+        "sql/20261223_distribution_verify.sql",
+        "sql/20261223_distribution_verify_schedule.sql",
+        "sql/20261223_distribution_verify_security.sql"
+      ]
+    }
+  ],
+  "declarations": [],
+  "unclassifiedPaths": [
+    ".github/workflows/feature-sync.yml",
+    ".github/workflows/supabase-cost-final-check.yml",
+    "AGENTS.md",
+    "feature-sync/AGENTS.md",
+    "feature-sync/README.md",
+    "feature-sync/api-changes.json",
+    "scripts/feature-sync-check.mjs",
+    "server.js",
+    "sql/01_view_integrity_preflight.sql",
+    "sql/02_daily_receipt_report.sql",
+    "sql/03_recovery_preflight.sql",
+    "sql/04_recovery_runtime_check.sql",
+    "sql/05_central_recovery_queue.sql",
+    "sql/06_verify.sql",
+    "sql/07_daily_recovery_summary.sql",
+    "sql/08_verify.sql",
+    "sql/20261218_author_character_profile_relationships_v1.sql",
+    "sql/20261218_shadow_ai_knowledge_word_files_v2.sql",
+    "sql/20261223_distribution_audience_samples.sql",
+    "sql/20261223_distribution_cleanup_schedule.sql",
+    "sql/20261223_distribution_daily_report.sql",
+    "sql/20261223_distribution_lifecycle_atomic_write.sql",
+    "sql/20261223_distribution_lifecycle_state.sql",
+    "sql/20261223_distribution_retention.sql",
+    "sql/20261223_distribution_verify.sql",
+    "sql/20261223_distribution_verify_schedule.sql",
+    "sql/20261223_distribution_verify_security.sql",
+    "sql/20261223_story_distribution_exposure.sql",
+    "sql/57_seller_avatar_library_v1.sql",
+    "src/controllers/adminCommunity.controller.js",
+    "src/controllers/adminDistributionAnalytics.controller.js",
+    "src/controllers/adminDistributionDailyReport.controller.js",
+    "src/controllers/adminSectionRank.controller.js",
+    "src/controllers/adminStoryViewsGrowth.controller.js",
+    "src/controllers/authorStore.controller.js",
+    "src/controllers/authorStorePdf.controller.js",
+    "src/controllers/publicStories.controller.js",
+    "src/controllers/storyDistributionEvents.controller.js",
+    "src/controllers/storyDistributionPool.controller.js",
+    "src/controllers/storySectionRank.controller.js",
+    "src/routes/adminCommunity.routes.js",
+    "src/routes/adminDistributionAnalytics.routes.js",
+    "src/routes/adminRanking.routes.js",
+    "src/routes/adminSearchInsights.routes.js",
+    "src/routes/adminShadowQa.routes.js",
+    "src/routes/adminSunoConnection.routes.js",
+    "src/routes/adminSystemControl.routes.js",
+    "src/routes/authorCharacter.routes.js",
+    "src/routes/publicStories.routes.js",
+    "src/routes/sellerMount.routes.js",
+    "src/routes/visitorAnalytics.routes.js",
+    "src/services/adminMediaStorage.service.js",
+    "src/services/authorCharacter.service.js",
+    "src/services/authorCharacterProfileRelationships.service.js",
+    "src/services/authorCharacterSeoPublisher.service.js",
+    "src/services/chat.service.js",
+    "src/services/chatRetentionCleanup.service.js",
+    "src/services/databaseIoMonitor.service.js",
+    "src/services/episodeViewIntegrity.service.js",
+    "src/services/episodeViewRecovery.service.js",
+    "src/services/episodeViewReport.service.js",
+    "src/services/privatePdfStorage.service.js",
+    "src/services/publicChatStoryHomeShape.service.js",
+    "src/services/publicMangaFeedShape.service.js",
+    "src/services/publicStoriesResponseCache.service.js",
+    "src/services/publicStoryRecommendationsCache.service.js",
+    "src/services/readerLibraryTrashCleanup.service.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeBatchReview.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeCapacity.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeFileRuntime.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeMetadataCache.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeMetadataView.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeReviewQueue.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeStoredPreview.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeWordFiles.service.js",
+    "src/services/shadowAi/knowledge/shadowKnowledgeWorkGuard.js",
+    "src/services/shadowAi/knowledge/shadowQaCache.service.js",
+    "src/services/smartDistribution/distributionDelivery",
+    "src/services/smartDistribution/distributionDeliveryApi.js",
+    "src/services/smartDistribution/distributionDeliveryIdentity.js",
+    "src/services/smartDistribution/distributionDeliveryPolicy.js",
+    "src/services/smartDistribution/distributionDeliveryStore.js",
+    "src/services/storyDistributionAnalyticsAggregate.service.js",
+    "src/services/storyDistributionAnalyticsCache.service.js",
+    "src/services/storyDistributionAnalyticsPolicy.service.js",
+    "src/services/storyDistributionAnalyticsSnapshot.service.js",
+    "src/services/storyDistributionAudiencePolicy.service.js",
+    "src/services/storyDistributionDailyAnalysis.service.js",
+    "src/services/storyDistributionDailyCache.service.js",
+    "src/services/storyDistributionDailyReport.service.js",
+    "src/services/storyDistributionDailyRunner.service.js",
+    "src/services/storyDistributionEventPolicy.service.js",
+    "src/services/storyDistributionEventWrite.service.js",
+    "src/services/storyDistributionLifecycle.service.js",
+    "src/services/storyDistributionLifecycleRead.service.js",
+    "src/services/storyDistributionLifecycleWrite.service.js",
+    "src/services/storyDistributionPool.service.js",
+    "src/services/storyDistributionPoolCore.service.js",
+    "src/services/sunoMcpConnection.service.js",
+    "src/services/telegramPromotion/monitoring.service.js",
+    "src/services/telegramPromotion/scheduler.service.js",
+    "src/services/trendingStoryPool.service.js",
+    "src/services/workKillSwitchBootstrap.service.js",
+    "src/sql/admin_story_views_growth_v1.sql",
+    "tests/authorCharacterProfileRelationships.test.mjs",
+    "tests/episodeViewIntegrity.test.mjs",
+    "tests/episodeViewRecovery.test.mjs",
+    "tests/publicChatStoryHomeShape.test.mjs",
+    "tests/publicMangaFeedShape.test.mjs",
+    "tests/shadowKnowledgeBatchReview.test.mjs",
+    "tests/shadowKnowledgeFileRuntime.test.mjs",
+    "tests/shadowKnowledgeMetadataCache.test.mjs",
+    "tests/shadowKnowledgeReviewQueue.test.mjs",
+    "tests/shadowKnowledgeWordFiles.test.mjs",
+    "tests/shadowKnowledgeWorkGuard.test.mjs",
+    "tests/shadowQaKnowledgeCacheV2.test.mjs",
+    "tests/storyDistributionAnalyticsAggregate.test.mjs",
+    "tests/storyDistributionAudiencePolicy.test.mjs",
+    "tests/storyDistributionDailyCache.test.mjs",
+    "tests/storyDistributionEventPolicy.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}

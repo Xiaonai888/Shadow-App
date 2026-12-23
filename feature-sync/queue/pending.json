@@ -1,0 +1,2369 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "0040476943dc5265b740f31bc6b8583932eabade3403cbce0762116883fcb838",
+      "key": "path:Xiaonai888/Web-React-2:src/providers/SellerStoreProvider.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "0043cae3bd3b96fa651ab7a7a6519e4e1169abf31e9300e11494af461a335b6b",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeFileRuntime.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "006b66046a88bca8276b42090c16f1de3a0e9a48e988f090dbe0650997e08916",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_verify_security.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "0457dc47e30c6c0bc5dbab85e65dfdaad0c47c338c8a0d8e6d6acd2c89aedd7e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryStore.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "07d2359dc4d3917116373f3bc5aae450766591aeeaf53d2bdb6c26772641544f",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/Seller/SellerStorePage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "090de13d4fcc3833a67016f5c7cb1e4ed1326c73ce74d6d3f8fb251074449588",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/Discover.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "0b48fe98f5e86ab82c19cf98c55eac81db1706fe59b2fa3a138dec78bb0ec413",
+      "key": "path:Xiaonai888/Shadow-Backend:feature-sync/README.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "0ce29f70b34843ff638238478d771fcfa845da007d6ba6f4fb0ec7f446b45444",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionAudiencePolicy.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "0e1e68104f59aba200b0c16bbf15c7cfff6a992ad99c94b34f6580af10913d34",
+      "key": "path:Xiaonai888/Shadow-Backend:src/sql/admin_story_views_growth_v1.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "0e749d942d957fcc95d70c7a359aa91aa35e8b0d65d490445ba07ec6ba30d115",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/ReaderPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "0eb7d5d0c17926751d32219696e1ba24d616109fb64f06f2bb521237a5d5e5c7",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_lifecycle_state.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "123569e87c6ba4946d4dde3d547baef35e0690901d0c86ba83d2cda03f1df13b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeReviewQueue.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1249a32a5430f4e0bf6544799ca1b9eb83ab52b4fc50cd04baf833befdc0bc97",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAudiencePolicy.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1278b4ba31cd0f233629092f2247e639101defdde4af270a20dab1a86d1cdcef",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionEventBuffer.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "12c209e735e51654232d22d0a75f6113ee8df865ab373acd102af7710d73d727",
+      "key": "path:Xiaonai888/Web-React-2:tests/episodeViewIntegrity.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "12c7ae4c7d0ab31cd92115c7e708c7493e9b860c1d2a9a380a6ea4b8b2c77e86",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/episodeViewIntegrity.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1336c324faa42f7a9a949e7b2f0cc72d1b90d83d07b50608be0f650f636b2974",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_daily_report.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "142d5a8f07d9b96890f145b5d85fb763d0a4d2fa9e65cb903382e24d620d26b1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalyticsAggregate.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "15543b7fa7f32294c46ec7bfa675bc414918a31732f778786cfc6fb39a1f194f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminStoryViewsGrowth.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "162a3410b8df81bb3e0b4cb36172a16a43be692b083c156e8a76722f074649f5",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/authorCharacterProfileRelationships.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "16f4836d10ec3184968913727650343f12b91c1ab30b5bfea1b3522375164f7e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionEventWrite.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1adcbf20d1edb3582ffcaea6208ed46392433bb25eb6696b4b9c9d59dab6d0e4",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/07_daily_recovery_summary.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1e21c38c4760eb680fa3bb9029690a431da1a54f16748faf82f2fb8ccfea2ba4",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionDailyAnalysis.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "1f8cfdce06479e8a0e4f8c0c21688bc5986f0b77e0cecd8c96c583eb6f5f3f29",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/authorCharacterProfileRelationships.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "2090ec80469c2cf91873fd9ac318e11a1e978a4541a85d5f6a845cbd1015f101",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/chatRetentionCleanup.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "2127e4e318e09c93b83da862686b80a8a14f025a36cbb0e7534d7ce2bb70e190",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/05_central_recovery_queue.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "23a44aa60af09feabd45ddef954ba24c7501f7d38fd2950236aaa0205a23a1f1",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/08_verify.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "24626ecf4ec80dc0cfc38ff7157c34d3e93fd16a532051013ad95d4a3d4c09ff",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261218_author_character_profile_relationships_v1.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "25c31c2de0d0dbe9af7b53ffdcbc0c291490aacc66e90ec75fc8575b45d2f232",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionDeliveryIdentity.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "25dced932e25d2850f954fa125b7a099e6797b4378e5416b78412e20f40c0229",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/publicStories.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "26eed999f6f53d74479b30e86ee95d16fd8a11530ce0e54dfbeb8c983c5a0abd",
+      "key": "path:Xiaonai888/Web-React-2:.github/workflows/feature-sync.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "2804e7b0b4421bf62fec6bd07670604ba4364b5f334bafebed20ae88d2475ac0",
+      "key": "path:Xiaonai888/Web-React-2:.github/workflows/apply-view-integrity-stage5.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "299ba19fd0e37710bf6b6011a049ee3aeeed126a87e646c567ee3d18c83ff103",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/ranking.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "2a14563349fdfb7a17d9b4f47ba4069a987e0d02f17553f70a7da72b22bc8a1a",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionApi.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "2b24adb9cf5be4c73158c89b6483bb8f1300c9624337faac8c3fbe328b38175b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeBatchReview.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "2c2a740f5e7388bb67ac2c5ede99702053d0034d08b5a1f698452e1a8f5bbae1",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionDeliveryApi.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "2ce9a290cfffac4eb1710d768bf4e8d28e960edb8c6b5dcb791b2dbb3885d1b8",
+      "key": "path:Xiaonai888/Web-React-2:src/components/discover/DiscoverYouMightLikeSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "2d31805ec40ff8cddbceb095e1d95998d6d88d9c47ac8afe682167d0fe675f08",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/supabase-cost-final-check.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "3245819d10ac9ac75ad6cf1c524df3b63f1b15023119c6c8c4ca0b5ec53b4d95",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/telegramPromotion/scheduler.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "32e07c0184070944486f2df3b5bb1513b8bb6a4c90d84655994ee01c51b789d0",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/rankDistributionPool.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "342780c2171055cc77ee3f81068f6945c217c9f9b149ccdcd231ef0c282bbe87",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/storyDistributionEvents.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "348bc4e3f3e704a4a8a4b92ca7970f4a143382ef7de5c424508a60f414ae8c2a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/chat.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "34f25171a8cb0f2ee30d6c29f84363f6fd23aa5ffdd98ce6ea0e96e9a6d2f191",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/visitorAnalytics.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "36097b71cca9adfcc765d3870649cce1f2815d1c5618e255ac4fec55307c5d21",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeWorkGuard.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "370de973e0540bb4425a9b6ddd7701801511f058807ce207e36b9bbd41cebad4",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/databaseIoMonitor.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "37e4869b5af9580724c79072cc94f2611b2a8e6bc1d834ceddd0e1a2260cd55f",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/storyLifecycle.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "39c75a19d3ea6682af3f8c8dbd03acbbaeed312f69249b5f1c8a36009c5c2e61",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/useDistributionSelection.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "39df7d2d386787917b53d692184840f5f7468914420326a781a7f79f95e29ac6",
+      "key": "path:Xiaonai888/Web-React-2:src/components/WeeklyUpdateSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "39ff8a33e0bcc9796702fe312d46f664797dee542e7b9e6ecd2a8534d80f866c",
+      "key": "path:Xiaonai888/Web-React-2:src/components/discover/DiscoverCompletedStoriesSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "3b7ea36de6db023f03d41caae2ca0ff42cbc8d08e8e720755379c1355b11d4c0",
+      "key": "path:Xiaonai888/Shadow-Backend:feature-sync/AGENTS.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "3b829642900a5402ecb5ba308b1686305eba6b75076f0da48ac3123cc76b9ad5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/episodeViewReport.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "40d94bd95077dbf233c264ff744a20b8dccbe3bf1e5476ec66a30747fa9fccc8",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/storySectionRank.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "41498f19d76af371a5f3d1805bc79782168ad0ec23fb620bd1471d5fdc3cc1db",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_verify_schedule.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "430f5aacd62b6eb82cc3bbdd6dabae9a1c7a72b495894086e5a7a57242d5d726",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionLocalReport.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "447bf37d662b2a82cc5428fb878fd516d8c9e3cf284efc8bc5653236a9f546ce",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/sellerMount.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "46faec2c22439a8b8f12d15797e1508895c7455be8c408bd6a231012ecd7a5b4",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/57_seller_avatar_library_v1.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4767a6deab0cba7745997664bc2d5234d972344458a7039db00556dccd8d9067",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/config",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "47dd755816e2f83943f5fbb362ddd32b6be4d99c28b1e193d60af2a218390b26",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowQaCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4b7ef371ee2d34c3c6f8b7d2b71c20f62b927d000bc2e2f52c34c3a6fd26e017",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/telegramPromotion/monitoring.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4c5f673477ad3fc9ae89c912f79d698cc4b15aecdb3bafd5466af32f8a7930c7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminSectionRank.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4cf02af9d37db8580b004325a87d73aedcf6ad3fffb86cf5bec1663906233df9",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/authorCharacterSeoPublisher.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4e66ef5f641beacfe015a8d7294f62c9c8b27d9b2db40c4799290bd816a4cd4f",
+      "key": "path:Xiaonai888/Web-React-2:src/components/discover/DiscoverNewUpdatedStoriesSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "52841035817836488bc30819c2333761bb5b675186865adf6bb3822065bf626a",
+      "key": "path:Xiaonai888/Web-React-2:apply-stage7b.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "5626aba9ac52b776f354ada61cf79d5dab78df0c752597694aa6b952e8bd59c7",
+      "key": "path:Xiaonai888/Shadow-Backend:server.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "57fd80416edec30ce46b553d694a96f1263e1c157075951db9d85c9e61756884",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeMetadataView.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5a9ada1bd7e709d9140f7522496d3d492a789745b753a00f1bab44729c2aeca5",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_retention.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5aee93c733e1c4536ed63b1ebce307fa5ff203880bda3aec43549f71b1998a30",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/publicMangaFeedShape.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5b5c50dc313212b4e41066cdda8465dee58b328b39605e563ec1c4fcad7012bf",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/sunoMcpConnection.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5b6da364910a2535165355480db9b3c0be5624f6a650612af9275ca47490d471",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionPool.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5c623bd6991dd61660c91c3994c5366d75651144700eb415982eedffa479717d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/adminMediaStorage.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5eef6f00bb6fc5aafea75881a8d013444adabb9654b1edfa6dc1129ad0e66ef9",
+      "key": "path:Xiaonai888/Web-React-2:src/utils/episodeViewIntegrity.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "5f1735d9cbead4294cc9f2eb7f79977dfd224e7401e6430929b8a54a27e4bc1b",
+      "key": "path:Xiaonai888/Web-React-2:src/components/EditorWeeklyPicksSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "5faaa3591861a26e89129dc77b21fa4dfc248fd6e7c93baf811b79e78d3976b5",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/YouMightLikePage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "61dd47f6052606f96c457932e764f4d003a6d25cb41981761b9aae8ed665d9fa",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeReviewQueue.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "62ee9db19df2785978f2e35ff97405f0928209ac6d3f26d76e6ef1f46070d98b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/publicStoriesResponseCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "64deab83e3a5fcff38905d4ac8a8efee36b4625f8eb0df7bed572f92b09f1c1a",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/publicMangaFeedShape.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "64f4f4487f72be549da6606b68e63f1d3b9fd18c02329a985bd789a9238ed6bb",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/publicStories.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "6603571c76ae8cd966f5651a0843e8548a89292ddccf307f7197dcb6b403a4c0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminDistributionAnalytics.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "66d193af20e5fb792f2ec4c057d8305acccfd8a4f29f4bf69cac8a52dea4402b",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionTrackingAdapter.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "6808b3b29013393ad2c42df91a51681c73a7b7819f80150df0e982f0378e4ba7",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionDeliveryStore.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "68094a3c1d269b6b936e5ff4074660e31b2bbde87c493c68e21d9ea84bce30f6",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/publicChatStoryHomeShape.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "6905e1effdd0a0ba5ef3050c5004d11caf7642767d3b014a6254027b8b652f96",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalyticsCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "6c628eb58735d37f6bbcf9b2f6e7966ef456a1795db1858a94123d4b44645392",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionReservations.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "6ea9f121a973c9dcd6292637658021c86773a05bf358aaff80a56f979cfbe62f",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/AdminSystemSupabaseDetailPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "6ffb89afdfc2045c5ff18122f33bf3345883ca419ef563d013e353806bfa3ac4",
+      "key": "path:Xiaonai888/Web-React-2:AGENTS.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7113e45a895998b1c732888ef54b4b4819e805505d967210c2773defb3b9da3e",
+      "key": "path:Xiaonai888/Web-React-2:src/components/seller/SellerStoreHeader.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7175a6a5b5d26e61ab7b6d1c7f61dfed08b7f19cffd90a6d46b547c4e12e9278",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/04_recovery_runtime_check.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "71e4ac063d173eeb505df00665e32713200688a76c88fb14c254a994a0dc485a",
+      "key": "path:Xiaonai888/Web-React-2:src/components/YouMightLikeSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "72053b549fcf1c99383a9abc4790e1349e0893ae100aa6de7c34298619c7f8f9",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/Seller/SellerStore.css",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7776013cb52d385ae6bc1c1da57a22dc73449f7d4979a3bc14ab3173ad80575b",
+      "key": "path:Xiaonai888/Web-React-2:src/services/profileSwitcherCache.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "77d61a4a9e60190656e7b6a5911e4e451c1db12d7b52c485979e9e95733de1bb",
+      "key": "path:Xiaonai888/Shadow-Backend:scripts/feature-sync-check.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "78389fe34b8d5513714b376333d0382e5bb380a60e611e0b796673a33d28406f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionEventPolicy.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "7b9014ab6eb16afc0dc3fda459eea686a3f2450469800301456d2cef7f5977f7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycleWrite.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "7c18ba566622c17ffaa5fc8196e47118b449fbcb762cd41ed127f5d6f6b89cf1",
+      "key": "path:Xiaonai888/Web-React-2:tests/episodeViewDelivery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7de25c1bf1a336d34c69c01d6d0cdee714c9d3e2b1da3dc86820a790f839a65a",
+      "key": "path:Xiaonai888/Web-React-2:scripts/feature-sync-check.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7e13b24f8e0f898883b3204b0d93bdae67fa08af2137c0e276ad7942791685d2",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycleRead.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "806797fa1de21cdf5f0ecaf1254259e77f216a4f1533088124760b2d48ab2a4c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeFileRuntime.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "81285dcc9b06fb0aa1e6a58d3ec785cef0fd6926b3c719ee80557c1acd26e6a7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/workKillSwitchBootstrap.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "82151dd12148ab68a1ed103173a79fba2349fad96725720a9df16e9a8fcbf700",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/index.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "82229ba1653fcdee8d21b6af45df66e65a29b13e7c92c6dd7a37f54e154ef90b",
+      "key": "path:Xiaonai888/Web-React-2:src/hooks/useReadingProgressSync.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "83e9092e43eb69565bcbd7508b7a27d32087944771be67894ff29ff56295e262",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/config.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "83f08de78f21aadf89741fa41bc4f6aa8d2c78257d0ef7f948581a6dc3004933",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycle.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "856fc07cfc15368d91154e6e329b040a826e2e0ee92c1baed9e57c7efa2bc746",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeCapacity.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "858cb89ce850d33eca34a7a050800e09508ece3980c23c7e7e34e217dc40f505",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/episodeViewIntegrity.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "85e841f2498c46785ecbc8974ccfd0a08ad599685c7fc62b8fc10f13ddb70e74",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/publicChatStoryHomeShape.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "867817557026c708b99becd421002b057edcdaa7588419df533b548ae5ea4d1c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminShadowQa.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "868f5c6570fb70322dc9f9c12cdcf3562b19d6ccbabaf3ebf62ea8019a95befa",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/exposureObserver.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "87b102a3c4a7789687638ce5b815fd9b1075154125af9ce0450decf8cac457da",
+      "key": "path:Xiaonai888/Web-React-2:src/components/TopNovelSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "87fb23d62ae6e21f0da305afebe391e55e7ba6fc20b167fa846278c5f8b4692b",
+      "key": "path:Xiaonai888/Web-React-2:feature-sync/feature-changes.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "8833d547c381af105223362bf0323946381207261b0420ff0835863e95caa492",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_story_distribution_exposure.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "89afb047e109ffc0a9a4b3962bae64fd67ddcbdd22a4b692bd7be29aa6ac088e",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/DiscoverPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "8ecccf34d5a9e3e28362a349c2bb068706cde4637a5f3c6f4c417f3a3175f370",
+      "key": "path:Xiaonai888/Web-React-2:src/services/storySectionRankTracking.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "90830ce6aecce7ce95106c682de768ee43f8ed20ff2daa4f2fb27817845a8178",
+      "key": "path:Xiaonai888/Web-React-2:src/utils/authorCharacterSeoConsent.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "91231ed86a720cbdba4bb5400df953509252b9719e9b04e9179e3d725e1d8dd1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/readerLibraryTrashCleanup.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9141f3140e5427a1c02000f17d1f3eaaed2d20a159950af5f655f26ab4aad2cd",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/poolCache.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "914977ff4ac39118a103e878a3d135734cd18704b81fc6211fded57b81ab1ac5",
+      "key": "path:Xiaonai888/Web-React-2:src/components/NewArrivalsSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "917e4ecc4da5df1c36ef6fef1f2991d885b5d15ae20cef13473bf586c1836dbc",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionAnalyticsAggregate.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "920eaf022dab0b70a5acc93977585d7d2a07f34053cea9bebf040ddf15909bc9",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_cleanup_schedule.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "924f7ad712148ebb204966e1bd16a889b4e927ac77b423588e48b3049b4a668f",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/03_recovery_preflight.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "925539fb8977e2c44a8123184d92db292c4b83e296a80fdda3f709acc47c8029",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowQaKnowledgeCacheV2.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "93c152c9e2868653ecaa37b235dcd411e2e0e07614430f2e2d2597f5626daade",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalyticsPolicy.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "970354800c79d18c78a92ddce8e963706412f777d8f7b5221fe2347bf52899d5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminDistributionAnalytics.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "981df739086effed9acf43c71e3345bddb39c477b7102997623e598eff91c549",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminDistributionDailyReport.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "997f60b361a89d6bebb370d483e3415ca813704ba9f0471ed41b9d797f480fdf",
+      "key": "path:Xiaonai888/Web-React-2:src/services/sellerApi.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "9ae6074c48afb12cd76697b54945879f4a211322cb68b1d5f444432f5560fb31",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/authorStorePdf.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9b4b1c1942b568bb6f90375f29d537782a7a3bd84a00218a61fff4ad0bf9a93d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionDailyRunner.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9b74f56ae337c3e7f837a01a46870985bd37283dc1271744ebe0a849d980d28f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionPoolCore.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9b9caa4646b84a5e0e24da8357c9206ae32f921fbe0ebbcdfe59fda43d76f748",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/authorCharacter.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9bbe8d756ddb0e1dfbb27571deeb60a6434a6ecc4bcb6d2cdeff95fb48091a87",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDelivery",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9c5792c399f9f54e40d8cbe97839c76ed755e8b30e833681a801dd2ee0591816",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminRanking.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9e1c78a859da86a95177668e52594a41fc9887e4acd87def60c60ddcfd852b70",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/seenList.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "9f202a45101766725578963b9dbfc6bb2f4c0d63d44c879e5ef711ce1bb01eb5",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/readerMemory.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "a01c0a9e2bf935110a6e4154df3fae76e2e106135bd510d6d1a2644ddb08c407",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/MangaPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "a0a95d852921d01ea98b8bfd746e14b00e1362ab5e9cfde09b0550c7ff3ac337",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeBatchReview.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "a286edc094f867a8c6c33e1373e6cdbb1cc9ced7e613ede002117d6041aecc36",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_lifecycle_atomic_write.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "a4ba2a2a34a5d20a02c723b492dd705e83db5a666daa40af72b56d54f11e37e4",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionScope.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "a4c15bd87cbbd4829a4e92a5b298f38d05fc23430c753b506c82395b88f35b96",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/authorStore.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "a4ec68c370e1ccca9236151102b6e7ddc4884945fafe428855a3c7c85b5c8936",
+      "key": "path:Xiaonai888/Web-React-2:src/utils/episodeViewDelivery.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "a5d8cac74473f3279b40d7053914d79db2ab070e0f468c141c5d8cadea98559e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeStoredPreview.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "a65946277089e58ea7ddbe7224aff7aa900b5a51f4babe20ab21132385ea4dd7",
+      "key": "path:Xiaonai888/Web-React-2:src/components/MangaFeedSections.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "ab9e1114e02317de13f7d7b2ec7f1788e5d03fcbc75dc530700ab4e873572566",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/feature-sync.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ab9e7b3d9a6eba24ac212c9f6c2abba000fbd9a963be5c4fabe63202b0f9255c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/storyDistributionPool.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "abb183023d6cef476bd6dec52c83a91b4ab21c391e570fde5cc3e787f8510922",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalyticsSnapshot.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "abc4498fe622a3c2adc893fbabb1a191e725136aefb17abd4ec43848e568d978",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_verify.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ac8df1d9a60df43326408e7dea7b02f3f906b68a3f09b18a4d32bbb7a7974847",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeMetadataCache.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "acb964817624a2d5c540d0ca29b97ba4db39b707431511256cb59f03f0a40cdf",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/trendingStoryPool.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "adf60d38206e7e83ee9cffe98d6ed5db484c2444d1fabe7e3f7e349d27d5e794",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryIdentity.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "adfbf44d20f4898b6e0121234cdcb9739c6789d2b08f0d8cb613c9b3314c375d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminSystemControl.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ae8dc3b2f4e5d2ed7edd33c7256369719aaf0d5c3ba7fb6fbe0f8b48f0572791",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionDailyReport.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "af496b7af6234c6d76fc9dd4f5fa52191902fb33b7d52865f20293261a8794a7",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/01_view_integrity_preflight.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b1bd07e14b643d9d43ccc4eda27b1da0b21a8bfc2b8bab786cacd4bf2ebdd946",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionDailyCache.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b2cf8e5a6df2c0cf0c67be0bd54e553b485d0e43d9a2018bce8ccb22be83ebaa",
+      "key": "path:Xiaonai888/Web-React-2:src/components/shared/ProfileSwitcherSheet.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "b3569f57d1ba07ddaa336461edc0aacc7793fed2c6a3d54dd970edd26f53a660",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeMetadataCache.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b4ae3e03f8d6b855127b48975a4abdfbcc9b87d4fb0511a580c747a995f79e8c",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261218_shadow_ai_knowledge_word_files_v2.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b5cd2ed3c56c7457df9b0f5938b6afdd0e1eb39b5378005c42a805ca5e568dde",
+      "key": "path:Xiaonai888/Web-React-2:src/components/author/characters/CharacterHint.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "b827c0efb983a753ad0932f61fc0ae47262fdccdac03fb0c6f128392ba5088af",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/publicStoryRecommendationsCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b875bfa1b42aaffbfaa035e18e12c29eef16794ffa42b23b4e01ae6dcaeaebae",
+      "key": "path:Xiaonai888/Shadow-Backend:feature-sync/api-changes.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b8ca198180d9e8bb6c94e6ce1985718dad3e6eb92845968cd9c6fcea4c2e416d",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionDelivery.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "bb43069194ce8b3025904fd3faf3e64c8ca20f25aaf3728d1d6e4aa98d47b673",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/episodeViewRecovery.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "bcb6ced843e6970fd7a18ff8ca5f40a2746822b7aa27f036716555c4a6b99c82",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeWordFiles.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "be1d7f5739388fa2ff66f78e61d08772820fc2942123d926db687070b84e40c7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionDailyCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "c6e8a8f5b00f9ec1b5c184b75bbfd492fd4fa654f581b8f0d8f233995e1ceb90",
+      "key": "path:Xiaonai888/Web-React-2:src/components/seller/SellerBookPicker.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "c7938f1b84738c11bf716394e3ac0be986060c5d23c619a169b9dc213b760b4b",
+      "key": "path:Xiaonai888/Web-React-2:src/components/AuthorStoreTab.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "cc59380a6e2c09b5a597b71d138e0d34970b05ec8db1f16ed8c5053853cfe925",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/authorCharacter.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ce16e526f01748aca107db2ae557b95d83b54f9547a80a46cd1ac087d2e2e14c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminCommunity.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d0cdc2affc2aff5cc887e2e30d5ce620bf12e6e2b6cfb5ffd96ea4df4be234b1",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/recommendationSession.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "d2526a70cd1f28bb9320a4644bf6f6323bf78585b5ce38604bd997916df4d3c9",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionDeliveryPolicy.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "d36dbf3fcf9c0ca5b8bfc509b20eab949d1aeef612d65fb2f88994e2210c276f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminSunoConnection.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d491f07a0bdaa5af1aefdc6708b58bd14db463b801c6bd17451fd56077bae617",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/06_verify.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d5ca6c14dfbed4b54299b2e1035fd5470faba3e6fc835dfeea6d4311bed76064",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionEventPolicy.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d7150ef255076320660bc471afb04244efd1e815b80b34082322df4d8b907cc1",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeWorkGuard.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d7d4462b041839f4a18019d4fd478d9c5835754c70755fc01f642a370d78b3b4",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/profileStore.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "db5bbcebce828a96cd0c1c520692ad6125e1d9e6ea3d8f3090c6f0d681db4d67",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/episodeViewRecovery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "dcb4b664f6415004d9e39a74b05e9e057db00b8d9258a152ddd115541e4e9094",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminCommunity.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "deaf9d6c8a8a08e6149af297312d312d38ddf75cbb961c64d5f86b2ec9b3cbff",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/AdminSystemRenderDetailPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "deb73f2a9e18628de471c98d94621390439901c612ba2faf78e64d3e35c3f756",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_audience_samples.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "e10cf9018fab777f517163e9c4edf100484e94ce5ae24196ea372c9dc79c03f8",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/ForYou.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e1d5ca9c1918adb85a6e3c884dadb6ac2bcd3a91174d79d3f4f378701aa3617a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/privatePdfStorage.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "e642b48eb7fa77b474638c9c0ee4264a9fc74d80ee7a17b11b9213b07b1d4d6a",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/qualifiedInterestBridge.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e695dc609daa15fba4bbb1e85eb3ad88ae26af15e2e6a192683e37ce20c3062e",
+      "key": "path:Xiaonai888/Web-React-2:.github/workflows/apply-view-integrity-stage7b.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e6f0b07ff63c8e54c854fee85f651df244d8570b47b6fab00670478b6d72d1c2",
+      "key": "path:Xiaonai888/Web-React-2:src/services/chatUnreadSenderCount.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e7a7c487e603b000722faf6121a43b30864c39585e01a8986fc108dd4219f011",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/allocation.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e7bbbd848fe220521ef55ee747fe63da9e1ab13e149dddad96319d51fee800d8",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/02_daily_receipt_report.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "e8f4b2ab00d9936c660a882fafcdc620af750bb5c217dcb80d2a279d9f89a34d",
+      "key": "path:Xiaonai888/Web-React-2:src/components/author/characters/CharacterHint",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e93072b04252313fe3bfe6024e9d8db1e33d0e99026c814b45d86aa5129c6cc3",
+      "key": "path:Xiaonai888/Web-React-2:feature-sync/AGENTS.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "eb4c9e4b71a3ad71677dfe12eb73a59d0aafc741fc2279cbd036446f80e401b5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryPolicy.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ee8b6d572cf01f592b2f52a9eb3fc35e8024fd1a7d10a305a4fa3e79ce8c49ad",
+      "key": "path:Xiaonai888/Web-React-2:src/components/TrendingNowSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "f090be7a5e9422bfcfff58bc58ec3244d9a911ff45387a06398d119cc89670c3",
+      "key": "path:Xiaonai888/Web-React-2:src/components/seller/SellerProfileEntry.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "f139cff0d559e5234da9e05c5934033ac98adfff1d03de2065ab43f27c05b299",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/ChatStoryHomePage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "f2998fd6f06013fcea433cf903cca9a5edc78e813ad669e01e41ad4e313cd14b",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/exposureBinding.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "f2a7b1cc7d175603711cda67632c49a80ae0ccfd6ea7333d2368a113f159ec88",
+      "key": "path:Xiaonai888/Shadow-Backend:AGENTS.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "f62b067503fa482886253ca63d6145f2a4bec876ee9049870a843a975bce66f3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryApi.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "f8bae9e2af953f7d1c89c5bb98aadeb921753729c87b19910b4bae11dd28ea80",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminSearchInsights.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "f9e8a5d64f54ca9a9a32a884c29653338aab81758411af1639c02fd24783448f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeWordFiles.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "fc66b636447bc327c8929e174a221fe79403fa70",
+          "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "fd4135bcd4695f7cc9cc9ace66ef05352047294204b616f496f8819c1cbdd852",
+      "key": "path:Xiaonai888/Web-React-2:apply-stage5.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "fe13bb87464a0d60abfe585b27776738118573419202fd7841966f3a3f051e17",
+      "key": "path:Xiaonai888/Web-React-2:src/services/sellerRuntimeRequest.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "fe56505aabae4fbcd604c6fc7b88a44f31b9e9408abeac12cf6c8fb68aa2e117",
+      "key": "path:Xiaonai888/Web-React-2:src/components/discover/DiscoverTrendingStoriesSection.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+          "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    }
+  ]
+}

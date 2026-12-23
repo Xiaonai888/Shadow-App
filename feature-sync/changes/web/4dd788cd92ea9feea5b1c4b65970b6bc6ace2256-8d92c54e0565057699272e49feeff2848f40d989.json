@@ -1,0 +1,642 @@
+{
+  "repository": "Xiaonai888/Web-React-2",
+  "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
+  "head": "8d92c54e0565057699272e49feeff2848f40d989",
+  "commits": [
+    {
+      "commit": "a1e1eb256ea51f8121a0c41446a7d1eb57c9cc94",
+      "paths": [
+        "src/components/MangaFeedSections.jsx"
+      ]
+    },
+    {
+      "commit": "a6a60ab8c6860cd355270975ba14b4e37ba3617d",
+      "paths": [
+        "src/pages/ChatStoryHomePage.jsx"
+      ]
+    },
+    {
+      "commit": "7e8a257990c5ee8e40a2e18e3f3f27d11a499a71",
+      "paths": [
+        "src/pages/Seller/SellerStorePage.jsx"
+      ]
+    },
+    {
+      "commit": "517d9fb5a639a2c6ca8bbb589f5dcc786cb1024f",
+      "paths": [
+        "src/pages/Seller/SellerStorePage.jsx"
+      ]
+    },
+    {
+      "commit": "d343bbf2c70329fbf95b28529fad7325ee6e3540",
+      "paths": [
+        "src/components/AuthorStoreTab.jsx"
+      ]
+    },
+    {
+      "commit": "02169a5feafdbb16653b61894b7bd54c893e9be0",
+      "paths": [
+        "src/components/seller/SellerBookPicker.jsx"
+      ]
+    },
+    {
+      "commit": "da86a57547ca8dbb5234756db92677fb22bb2c4b",
+      "paths": [
+        "src/pages/Seller/SellerStore.css"
+      ]
+    },
+    {
+      "commit": "4fea511cfaf3cdec4e1071d003dee50f8e7bae6f",
+      "paths": [
+        "src/components/author/characters/CharacterHint.jsx"
+      ]
+    },
+    {
+      "commit": "e3453eb7a143db0df166519b35b2f7497ad396a9",
+      "paths": [
+        "src/utils/authorCharacterSeoConsent.mjs"
+      ]
+    },
+    {
+      "commit": "7889832ded5a862c0b6d4a03e0ecfa395202ca93",
+      "paths": [
+        "src/services/smartDistribution/config"
+      ]
+    },
+    {
+      "commit": "d0ba66c071fc757159790ba86aa37aa244db5db7",
+      "paths": [
+        "src/services/smartDistribution/ranking.js",
+        "src/services/smartDistribution/readerMemory.js",
+        "src/services/smartDistribution/seenList.js",
+        "src/services/smartDistribution/storyLifecycle.js"
+      ]
+    },
+    {
+      "commit": "68fcfd8a7a72f60a4587a1b1b5d1662f371e2db8",
+      "paths": [
+        "src/services/smartDistribution/allocation.js",
+        "src/services/smartDistribution/exposureObserver.js",
+        "src/services/smartDistribution/index.js",
+        "src/services/smartDistribution/poolCache.js",
+        "src/services/smartDistribution/profileStore.js"
+      ]
+    },
+    {
+      "commit": "51b8d868792a7a93f7a221fb2c588b87185fab29",
+      "paths": [
+        "src/pages/Seller/SellerStorePage.jsx"
+      ]
+    },
+    {
+      "commit": "2e44b533b5cedd2cc93a4d7aa668eedbbd52a0c0",
+      "paths": [
+        "src/components/seller/SellerStoreHeader.jsx"
+      ]
+    },
+    {
+      "commit": "4a730a336153cb1c84da993d100cb877373baf91",
+      "paths": []
+    },
+    {
+      "commit": "6dd7be5da98f687e884afdb8d1776c10b5cf496e",
+      "paths": [
+        "src/components/author/characters/CharacterHint"
+      ]
+    },
+    {
+      "commit": "73230a7faf7492848f2b59ad3098db8f53c5c1b9",
+      "paths": [
+        "src/utils/authorCharacterSeoConsent.mjs"
+      ]
+    },
+    {
+      "commit": "05544827d4b50c1cbc6ceff66b05ffa73677f860",
+      "paths": [
+        "src/components/author/characters/CharacterHint"
+      ]
+    },
+    {
+      "commit": "755cae5b076fbeb8c42c643ff41bc596f74bc192",
+      "paths": [
+        "src/components/author/characters/CharacterHint.jsx"
+      ]
+    },
+    {
+      "commit": "6de5d9b06716e944fd9960c7d9303df8dae4b068",
+      "paths": [
+        "src/components/author/characters/CharacterHint.jsx"
+      ]
+    },
+    {
+      "commit": "e21404dd89e4469f37a9f3488844eff9350a1887",
+      "paths": [
+        "src/pages/Seller/SellerStorePage.jsx"
+      ]
+    },
+    {
+      "commit": "4bccf901e7258b0ca6d394f959288b23cf3cbe71",
+      "paths": [
+        "src/services/sellerApi.js",
+        "src/services/sellerRuntimeRequest.js"
+      ]
+    },
+    {
+      "commit": "82f0ff686ce33ca31f3516ab539d758a24841ab8",
+      "paths": [
+        "src/services/smartDistribution/distributionApi.js"
+      ]
+    },
+    {
+      "commit": "f156215d7958d69d7b0129b5ca9e13b33f618c84",
+      "paths": [
+        "src/services/profileSwitcherCache.js"
+      ]
+    },
+    {
+      "commit": "df3f2e09ebf89ff9ff6b6c7ddc6258e59af67484",
+      "paths": [
+        "src/components/shared/ProfileSwitcherSheet.jsx"
+      ]
+    },
+    {
+      "commit": "468b06d522b83bf0546c4007935b0590ef24764b",
+      "paths": [
+        "src/components/seller/SellerProfileEntry.jsx"
+      ]
+    },
+    {
+      "commit": "43517f0bc02ad8894c1e6adf57f5aab5e7f17a74",
+      "paths": [
+        "src/providers/SellerStoreProvider.jsx"
+      ]
+    },
+    {
+      "commit": "f717c4ba2398623c2494fb9e0776b9b505055acf",
+      "paths": [
+        "src/pages/Seller/SellerStorePage.jsx"
+      ]
+    },
+    {
+      "commit": "305ae5f9498e36f2099e700be22847a239da0c6e",
+      "paths": [
+        "src/services/smartDistribution/index.js"
+      ]
+    },
+    {
+      "commit": "b0748a32f0dc79b726bb780c264319412b428175",
+      "paths": [
+        "src/services/smartDistribution/exposureBinding.js",
+        "src/services/smartDistribution/qualifiedInterestBridge.js",
+        "src/services/smartDistribution/recommendationSession.js",
+        "src/services/smartDistribution/useDistributionSelection.js"
+      ]
+    },
+    {
+      "commit": "4299761a0bb86addbc83abf69cfb55a71db31446",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "4bd4c658167d391cc8545ce4e19c11b84aabc86e",
+      "paths": [
+        "src/pages/YouMightLikePage.jsx"
+      ]
+    },
+    {
+      "commit": "a0e99a2ac6c834b20f261c48ac3cbee1ea93b6e5",
+      "paths": [
+        "src/components/discover/DiscoverYouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "ea92b2db13acdcd3f2ac11f481af6485f66c36c3",
+      "paths": [
+        "src/services/smartDistribution/rankDistributionPool.js"
+      ]
+    },
+    {
+      "commit": "581c28e65aa389d9914dd08e5fb6af20ff13d774",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "fa6ea0f298c617f6402c77634f67f74cd0a7ee1b",
+      "paths": [
+        "src/pages/YouMightLikePage.jsx"
+      ]
+    },
+    {
+      "commit": "d7c9555e2426d761bbbf88d2088d9419f27e1105",
+      "paths": [
+        "src/components/discover/DiscoverYouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "aa53913319286831335a5776f7a41a197aa917a7",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "be2713cb72c02b7a935553638fbeaca264a98f49",
+      "paths": [
+        "src/pages/YouMightLikePage.jsx"
+      ]
+    },
+    {
+      "commit": "dda03105a710495ced1375ab15aa0c80faacab65",
+      "paths": [
+        "src/components/discover/DiscoverYouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "50bea51358a34d96de8bb064d5baaa5f4e6f24fa",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "1d319c2619e018eff1661b20012e328ac39e27e0",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "5e9b4d1213ce555987214702710faf28115b1638",
+      "paths": [
+        "src/utils/episodeViewIntegrity.js"
+      ]
+    },
+    {
+      "commit": "424cafb78afbee65a5e8e9f29883d12ddc72cc17",
+      "paths": [
+        "tests/episodeViewIntegrity.test.mjs"
+      ]
+    },
+    {
+      "commit": "cea89d141422c63e08dbed2d8a7f75acfd25d8d3",
+      "paths": [
+        "apply-stage5.mjs"
+      ]
+    },
+    {
+      "commit": "d3d54ce6b821e5ba1ba90eaf4cb9704d68d802a1",
+      "paths": [
+        ".github/workflows/apply-view-integrity-stage5.yml"
+      ]
+    },
+    {
+      "commit": "18fa4fac02412e5de2847a6ec713bb0cf77e6d50",
+      "paths": [
+        "src/services/smartDistribution/config",
+        "src/services/smartDistribution/config.js"
+      ]
+    },
+    {
+      "commit": "7283967ac0e02d081c64c0b780b985555f611a2a",
+      "paths": [
+        "src/pages/ReaderPage.jsx"
+      ]
+    },
+    {
+      "commit": "fd2d0c6c2852587edc8809fc9dadffeff93658ff",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "57bc27c37ee4e2d3c4aa921aafd164cf9faca1cd",
+      "paths": [
+        "src/utils/episodeViewDelivery.js"
+      ]
+    },
+    {
+      "commit": "24bb641d8accbe1afdcf0eb60062842d32826fec",
+      "paths": [
+        "tests/episodeViewDelivery.test.mjs"
+      ]
+    },
+    {
+      "commit": "2b221ab8537d485f2e421956d03d7ed28701948d",
+      "paths": [
+        "apply-stage7b.mjs"
+      ]
+    },
+    {
+      "commit": "456b8c65788c0d980bce5d6f726ee86f5617e892",
+      "paths": [
+        ".github/workflows/apply-view-integrity-stage7b.yml"
+      ]
+    },
+    {
+      "commit": "6073a66a091425d012092e14ef6bc6cc2d7ac5d1",
+      "paths": [
+        "src/pages/ReaderPage.jsx"
+      ]
+    },
+    {
+      "commit": "12ec1fd57c59dc60a552068983fcdf8e403a0edf",
+      "paths": [
+        "src/services/smartDistribution/distributionEventBuffer.js",
+        "src/services/smartDistribution/distributionLocalReport.js",
+        "src/services/smartDistribution/distributionReservations.js",
+        "src/services/smartDistribution/distributionScope.js",
+        "src/services/smartDistribution/distributionTrackingAdapter.js"
+      ]
+    },
+    {
+      "commit": "d51f8059ab7a1f8ceb3debd99d210e8dc589807a",
+      "paths": [
+        "src/hooks/useReadingProgressSync.js"
+      ]
+    },
+    {
+      "commit": "77d3b6d1ef4e070ad276c3e0f2a21314c284b5b4",
+      "paths": [
+        "src/services/storySectionRankTracking.js"
+      ]
+    },
+    {
+      "commit": "0ec67defd95f35ad7c82b2ca201bef2273d546d5",
+      "paths": [
+        "src/pages/ReaderPage.jsx"
+      ]
+    },
+    {
+      "commit": "e1891241d5717e7a2a351e36340aa0a78e54d91d",
+      "paths": [
+        "src/pages/AdminSystemRenderDetailPage.jsx",
+        "src/pages/AdminSystemSupabaseDetailPage.jsx"
+      ]
+    },
+    {
+      "commit": "c39af235541cef399c72d87fbb637fcab23c1162",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "92a5566f44173eb8c8773c1c1f79ba7e99055b95",
+      "paths": [
+        "src/pages/ForYou.jsx"
+      ]
+    },
+    {
+      "commit": "cea5488dcdcc3ce25ae35ff4f33cc57dbda6f55f",
+      "paths": [
+        "src/components/TrendingNowSection.jsx"
+      ]
+    },
+    {
+      "commit": "ae229d1150d864b812eae52d8c9154aeee125dd5",
+      "paths": [
+        "src/components/WeeklyUpdateSection.jsx"
+      ]
+    },
+    {
+      "commit": "2eda275b9aac18075c57077c27a68ff06f349bdc",
+      "paths": [
+        "src/components/NewArrivalsSection.jsx"
+      ]
+    },
+    {
+      "commit": "3ebf0e330cb0c5527ac490ccf6109cd955d0595f",
+      "paths": [
+        "src/components/TopNovelSection.jsx"
+      ]
+    },
+    {
+      "commit": "088e43c3261972a4f8d91f200662c2e9cc15dfad",
+      "paths": [
+        "src/components/EditorWeeklyPicksSection.jsx"
+      ]
+    },
+    {
+      "commit": "69234504074c7a3a8abe10ba5cf5e0d72e892f8c",
+      "paths": [
+        "src/services/chatUnreadSenderCount.js"
+      ]
+    },
+    {
+      "commit": "cae1706948e01504a5ba5971abb5bf1b29309cc0",
+      "paths": [
+        "src/pages/MangaPage.jsx"
+      ]
+    },
+    {
+      "commit": "59cfa750d85823486daecc486fe4317d1dfc250b",
+      "paths": [
+        "src/components/discover/DiscoverYouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "ed46b34ef3b90e9bcef12a52f038037fdd2f261f",
+      "paths": [
+        "src/pages/DiscoverPage.jsx"
+      ]
+    },
+    {
+      "commit": "6d5cfa54b4f27b96cfaacd70bdf756d5804933a2",
+      "paths": [
+        "src/pages/Discover.jsx"
+      ]
+    },
+    {
+      "commit": "6a5224689358be9520c6aa5c88a799764ce99963",
+      "paths": [
+        "src/components/discover/DiscoverTrendingStoriesSection.jsx"
+      ]
+    },
+    {
+      "commit": "efc0fcc8c4cdde6de9651881a6445b1ef789f34f",
+      "paths": [
+        "src/components/discover/DiscoverNewUpdatedStoriesSection.jsx"
+      ]
+    },
+    {
+      "commit": "b9788113b2ca507f49275b3061013de69455cf53",
+      "paths": [
+        "src/components/discover/DiscoverCompletedStoriesSection.jsx"
+      ]
+    },
+    {
+      "commit": "33313f807464e9b05dc78b1ccf5ee2cb4cb097b1",
+      "paths": [
+        "src/components/discover/DiscoverNewUpdatedStoriesSection.jsx"
+      ]
+    },
+    {
+      "commit": "2e7e0e2238a7bfa4c16a4914d560555f081e1bc7",
+      "paths": [
+        "src/components/discover/DiscoverCompletedStoriesSection.jsx"
+      ]
+    },
+    {
+      "commit": "0d8e3e361705af1ae58eb9c5c0328df9f027cf2b",
+      "paths": [
+        "src/pages/YouMightLikePage.jsx"
+      ]
+    },
+    {
+      "commit": "ebdbc1905f3f77434182d56be063942b4c9399ff",
+      "paths": [
+        "src/pages/YouMightLikePage.jsx"
+      ]
+    },
+    {
+      "commit": "58527f6682838f50f92d212f1782cd637d394f22",
+      "paths": [
+        "src/services/smartDistribution/ranking.js"
+      ]
+    },
+    {
+      "commit": "e0e4ab2f4055b266f296ed3e77d6e191f3ca9c9e",
+      "paths": [
+        "src/services/smartDistribution/distributionTrackingAdapter.js"
+      ]
+    },
+    {
+      "commit": "cc0ce9ce082a352f19da1a6eee3929ff2af99b78",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "8efa0cc87b86d892ae784c831ce6ed0e7b8ecdfd",
+      "paths": [
+        "src/services/smartDistribution/distributionDelivery.js",
+        "src/services/smartDistribution/distributionDeliveryApi.js",
+        "src/services/smartDistribution/distributionDeliveryIdentity.js",
+        "src/services/smartDistribution/distributionDeliveryPolicy.js",
+        "src/services/smartDistribution/distributionDeliveryStore.js"
+      ]
+    },
+    {
+      "commit": "173f205afc1ecd78c7fec3a41eae72e10feccdf8",
+      "paths": [
+        "src/services/smartDistribution/distributionTrackingAdapter.js"
+      ]
+    },
+    {
+      "commit": "ed4b6e2c02253b52d66153662a6e4b79913a68f6",
+      "paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "commit": "d7b270e1045cfa6f559cfa7af97ab9cfdbe99029",
+      "paths": [
+        "src/services/smartDistribution/rankDistributionPool.js"
+      ]
+    },
+    {
+      "commit": "43cf2c366ad90b281dce93b4fefbce5001cff579",
+      "paths": [
+        "feature-sync/AGENTS.md"
+      ]
+    },
+    {
+      "commit": "12a50ff950ba78fc4d5c5de1769bcb871444a898",
+      "paths": [
+        "feature-sync/feature-changes.json"
+      ]
+    },
+    {
+      "commit": "741205e8c8f2e3805971d70c7cdc1ca337804c1a",
+      "paths": [
+        "scripts/feature-sync-check.mjs"
+      ]
+    },
+    {
+      "commit": "8d92c54e0565057699272e49feeff2848f40d989",
+      "paths": [
+        ".github/workflows/feature-sync.yml"
+      ]
+    }
+  ],
+  "declarations": [],
+  "unclassifiedPaths": [
+    ".github/workflows/apply-view-integrity-stage5.yml",
+    ".github/workflows/apply-view-integrity-stage7b.yml",
+    ".github/workflows/feature-sync.yml",
+    "AGENTS.md",
+    "apply-stage5.mjs",
+    "apply-stage7b.mjs",
+    "feature-sync/AGENTS.md",
+    "feature-sync/feature-changes.json",
+    "scripts/feature-sync-check.mjs",
+    "src/components/AuthorStoreTab.jsx",
+    "src/components/EditorWeeklyPicksSection.jsx",
+    "src/components/MangaFeedSections.jsx",
+    "src/components/NewArrivalsSection.jsx",
+    "src/components/TopNovelSection.jsx",
+    "src/components/TrendingNowSection.jsx",
+    "src/components/WeeklyUpdateSection.jsx",
+    "src/components/YouMightLikeSection.jsx",
+    "src/components/author/characters/CharacterHint",
+    "src/components/author/characters/CharacterHint.jsx",
+    "src/components/discover/DiscoverCompletedStoriesSection.jsx",
+    "src/components/discover/DiscoverNewUpdatedStoriesSection.jsx",
+    "src/components/discover/DiscoverTrendingStoriesSection.jsx",
+    "src/components/discover/DiscoverYouMightLikeSection.jsx",
+    "src/components/seller/SellerBookPicker.jsx",
+    "src/components/seller/SellerProfileEntry.jsx",
+    "src/components/seller/SellerStoreHeader.jsx",
+    "src/components/shared/ProfileSwitcherSheet.jsx",
+    "src/hooks/useReadingProgressSync.js",
+    "src/pages/AdminSystemRenderDetailPage.jsx",
+    "src/pages/AdminSystemSupabaseDetailPage.jsx",
+    "src/pages/ChatStoryHomePage.jsx",
+    "src/pages/Discover.jsx",
+    "src/pages/DiscoverPage.jsx",
+    "src/pages/ForYou.jsx",
+    "src/pages/MangaPage.jsx",
+    "src/pages/ReaderPage.jsx",
+    "src/pages/Seller/SellerStore.css",
+    "src/pages/Seller/SellerStorePage.jsx",
+    "src/pages/YouMightLikePage.jsx",
+    "src/providers/SellerStoreProvider.jsx",
+    "src/services/chatUnreadSenderCount.js",
+    "src/services/profileSwitcherCache.js",
+    "src/services/sellerApi.js",
+    "src/services/sellerRuntimeRequest.js",
+    "src/services/smartDistribution/allocation.js",
+    "src/services/smartDistribution/config",
+    "src/services/smartDistribution/config.js",
+    "src/services/smartDistribution/distributionApi.js",
+    "src/services/smartDistribution/distributionDelivery.js",
+    "src/services/smartDistribution/distributionDeliveryApi.js",
+    "src/services/smartDistribution/distributionDeliveryIdentity.js",
+    "src/services/smartDistribution/distributionDeliveryPolicy.js",
+    "src/services/smartDistribution/distributionDeliveryStore.js",
+    "src/services/smartDistribution/distributionEventBuffer.js",
+    "src/services/smartDistribution/distributionLocalReport.js",
+    "src/services/smartDistribution/distributionReservations.js",
+    "src/services/smartDistribution/distributionScope.js",
+    "src/services/smartDistribution/distributionTrackingAdapter.js",
+    "src/services/smartDistribution/exposureBinding.js",
+    "src/services/smartDistribution/exposureObserver.js",
+    "src/services/smartDistribution/index.js",
+    "src/services/smartDistribution/poolCache.js",
+    "src/services/smartDistribution/profileStore.js",
+    "src/services/smartDistribution/qualifiedInterestBridge.js",
+    "src/services/smartDistribution/rankDistributionPool.js",
+    "src/services/smartDistribution/ranking.js",
+    "src/services/smartDistribution/readerMemory.js",
+    "src/services/smartDistribution/recommendationSession.js",
+    "src/services/smartDistribution/seenList.js",
+    "src/services/smartDistribution/storyLifecycle.js",
+    "src/services/smartDistribution/useDistributionSelection.js",
+    "src/services/storySectionRankTracking.js",
+    "src/utils/authorCharacterSeoConsent.mjs",
+    "src/utils/episodeViewDelivery.js",
+    "src/utils/episodeViewIntegrity.js",
+    "tests/episodeViewDelivery.test.mjs",
+    "tests/episodeViewIntegrity.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}
