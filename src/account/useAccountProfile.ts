@@ -1,12 +1,20 @@
-import {useEffect,useState,useRef} from 'react';
+import {useEffect,useState,useRef,useCallback} from 'react';
 import type {Account} from '../auth/authTypes';
 import type {Profile} from './accountTypes';
 import {fetchAccountProfile} from './accountApi';
-// Cache is scoped to this mounted account screen and discarded on unmount.
 export function useAccountProfile(account:Account|null){
  const [state,setState]=useState<{owner:Account|null;data:Profile|null;error:boolean;loading:boolean}>({owner:null,data:null,error:false,loading:false});
- const [revision,setRevision]=useState(0);const last=useRef(0);
- useEffect(()=>{last.current=Date.now();if(!account){setState({owner:null,data:null,error:false,loading:false});return;}const c=new AbortController();setState({owner:account,data:null,error:false,loading:true});fetchAccountProfile(account,c.signal).then(data=>{if(!c.signal.aborted)setState({owner:account,data,error:false,loading:false});}).catch(()=>{if(!c.signal.aborted)setState({owner:account,data:null,error:true,loading:false});});return()=>c.abort();},[account,revision]);
+ const active=useRef<AbortController|null>(null),last=useRef(0),success=useRef(0);
+ const load=useCallback(async(force=false)=>{
+  if(!account||active.current||Date.now()-last.current<15000||(!force&&Date.now()-success.current<120000))return;
+  const c=new AbortController();active.current=c;last.current=Date.now();
+  setState(s=>({owner:account,data:s.owner===account?s.data:null,error:false,loading:true}));
+  const timer=setTimeout(()=>c.abort(),20000);
+  try{const data=await fetchAccountProfile(account,c.signal);if(!c.signal.aborted){success.current=Date.now();setState({owner:account,data,error:false,loading:false});}}
+  catch{if(active.current===c)setState(s=>({...s,error:true,loading:false}));}
+  finally{clearTimeout(timer);if(active.current===c){active.current=null;setState(s=>({...s,loading:false}));}}
+ },[account]);
+ useEffect(()=>{last.current=0;success.current=0;setState({owner:account,data:null,error:false,loading:!!account});void load();return()=>{const c=active.current;active.current=null;c?.abort();};},[account,load]);
  const current=state.owner===account?state:{data:null,error:false,loading:!!account};
- return {...current,refresh:()=>{if(!account||current.loading||Date.now()-last.current<15000)return;last.current=Date.now();setRevision(x=>x+1);}};
+ return {...current,refresh:()=>load(true),ensure:()=>load(false)};
 }
