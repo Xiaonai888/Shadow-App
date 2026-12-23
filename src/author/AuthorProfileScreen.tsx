@@ -1,4 +1,5 @@
-import React from 'react';
+import React, {useState} from 'react';
+import {AuthorDashboardScreen} from './AuthorDashboardScreen';
 import {ActivityIndicator, Image, Pressable, StyleSheet, Text, View} from 'react-native';
 import type {Account} from '../auth/authTypes';
 import {useAppState} from '../core/AppState';
@@ -20,6 +21,8 @@ export function AuthorProfileScreen({account}: {account: Account}) {
   const {language, theme, styles} = useAppState();
   const w = words[language];
   const profile = useAuthorProfile(account);
+  const [dashboardOpen,setDashboardOpen]=useState(false);
+  const dashboardLabel={km:"ផ្ទាំងគ្រប់គ្រង",en:"Dashboard",zh:"仪表板",ja:"ダッシュボード",ko:"대시보드"}[language];
   const data = profile.result?.kind === 'profile' ? profile.result.value : null;
 
   return <View style={[styles.panel, {gap: 12}]}>
@@ -41,6 +44,8 @@ export function AuthorProfileScreen({account}: {account: Account}) {
         <View style={s.counter}><Text style={styles.bold}>{data.storyCount.toLocaleString()}</Text><Text style={styles.muted}>{w.stories}</Text></View>
         <View style={s.counter}><Text style={styles.bold}>{data.followerCount.toLocaleString()}</Text><Text style={styles.muted}>{w.followers}</Text></View>
       </View>
+      <Pressable accessibilityRole="button" accessibilityState={{expanded:dashboardOpen}} style={styles.outline} onPress={()=>setDashboardOpen(v=>!v)}><Text style={styles.bold}>{dashboardLabel} {dashboardOpen?"−":"+"}</Text></Pressable>
+      {dashboardOpen&&<AuthorDashboardScreen key={account.accountId} account={account}/>}
       {data.status ? <Text style={styles.muted}>{w.status}: {data.status}</Text> : null}
     </>}
     {!profile.loading && <Pressable accessibilityRole="button" style={styles.outline} onPress={profile.refresh}><Text style={styles.bold}>{w.retry}</Text></Pressable>}
