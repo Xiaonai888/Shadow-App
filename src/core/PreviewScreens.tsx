@@ -5,6 +5,10 @@ import {languages, previewStyles} from '../ui/theme';
 import {StoryGrid} from '../home/StoryGrid';
 import {SearchScreen} from '../search/SearchScreen';
 import {StoryDetailScreen} from '../story/StoryDetailScreen';
+import {useAccount} from '../auth/AccountSession';
+import {LoginScreen} from '../auth/LoginScreen';
+import {EpisodeReaderScreen} from '../reading/EpisodeReaderScreen';
+import {ContinueReadingShelf} from '../home/ContinueReadingShelf';
 import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
@@ -36,7 +40,8 @@ function PreviewControl({ label, selected, onPress, styles }: {
 }
 
 export function PreviewScreens() {
-  const {route, open, openAuthor, openStory} = useNavigation();
+  const {route, open, openAuthor, openStory,openEpisode} = useNavigation();
+  const {account,ready}=useAccount();
   const reading = route.name === 'sample';
   const tab = route.name === 'author' ? 'author' : route.name === 'progress' ? 'progress' : 'read';
   const selected = route.name === 'author' ? route.novel : null;
@@ -77,6 +82,8 @@ export function PreviewScreens() {
               <Text style={styles.muted}>{t.sampleText}</Text>
               <Action styles={styles} label={t.start} onPress={() => open('sample')} />
             </View>
+            <Action styles={styles} label={account ? account.name : t.mine} disabled={!ready} onPress={()=>open('login')} />
+            <ContinueReadingShelf session={account} enabled={route.name==='home'&&!!account} onOpenEpisode={item=>openEpisode(item.storyId,item.episodeId)}/>
             <HomeShelves />
             <Text style={styles.heading}>{t.catalogue}</Text>
             <Text style={styles.muted}>{t.catalogueDescription}</Text>
@@ -120,17 +127,22 @@ export function PreviewScreens() {
 
 export function ShadowShell(){
   const {theme,t,styles,isDark}=useAppState();
-  const {route,stack,open,openStory,back,navigateFooter}=useNavigation();
+  const {route,stack,open,openStory,openEpisode,back,navigateFooter}=useNavigation();
+  const {account,ready,activate,getDeviceKey,clear,error}=useAccount();
+  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
   const searchMounted=stack.some(item=>item.name==='search');
   const root=route.name==='home';
   return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
     <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
     {root?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:<PageHeader theme={theme} title={routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
-    <View style={{flex:1,display:route.name==='story'||route.name==='search'?'none':'flex'}}>
+    <View style={{flex:1,display:['story','search','episode','login'].includes(route.name)?'none':'flex'}}>
       <PreviewScreens/>
     </View>
     {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen onOpenStory={openStory}/></View>}
-    {route.name==='story'&&<StoryDetailScreen storyId={route.storyId}/>}
+    {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
+    {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
+    {route.name==='login'&&(!ready?<ActivityIndicator color={theme.icon}/>:account?<View style={styles.content}><Text style={styles.heading}>{account.name}</Text><Text style={styles.body}>{account.username}</Text><Action styles={styles} label="Sign out on this device" onPress={()=>{void clear().then(back).catch(()=>{});}}/></View>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(back).catch(()=>{});}}/>)}
+    {error&&route.name==='login'?<Text style={{color:theme.danger}}>{error}</Text>:null}
     {root?<ShadowFooter theme={theme} labels={t} active="/" enabled={enabledFooter} onNavigate={navigateFooter}/>:null}
   </SafeAreaView>;
 }
