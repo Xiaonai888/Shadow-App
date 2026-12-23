@@ -1,0 +1,8 @@
+import {test,after} from 'node:test';import assert from 'node:assert/strict';import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';import {tmpdir} from 'node:os';import {join,resolve} from 'node:path';import {execFileSync} from 'node:child_process';import {createRequire} from 'node:module';
+const dir=mkdtempSync(join(tmpdir(),'shadow-novel-'));after(()=>rmSync(dir,{recursive:true,force:true}));
+const config=join(dir,'tsconfig.json');writeFileSync(config,JSON.stringify({compilerOptions:{target:'ES2020',module:'CommonJS',strict:true,outDir:dir},files:[resolve('src/reading/novelTextParser.ts')]}));execFileSync('tsc',['-p',config]);const {parseNovelText:p}=createRequire(import.meta.url)(join(dir,'novelTextParser.js'));
+test('plain Khmer and paragraphs',()=>{const d=p('សួស្តី\n\nHello');assert.equal(d.kind,'ready');assert.equal(d.paragraphs.length,2);assert.equal(d.paragraphs[0].runs[0].text,'សួស្តី');});
+test('alignment and nested styles',()=>{const d=p('<p style="text-align: center;"><b>A<i>B</i></b><br>C</p>');assert.equal(d.kind,'ready');assert.equal(d.paragraphs[0].align,'center');assert.deepEqual(d.paragraphs[0].runs[1],{text:'B',bold:true,italic:true,underline:false});});
+test('entities are text only',()=>{const d=p('<p>&lt;script&gt; &#x1f600;</p>');assert.equal(d.paragraphs[0].runs[0].text,'<script> 😀');});
+test('reject unsafe or unsupported markup',()=>{for(const s of ['<script>x</script>','<img src="https://x">','<p onclick="x">a</p>','<b>x</i>','<p><div>x</div></p>','[1]'])assert.equal(p(s).kind,'unsupported');});
+test('bounded input',()=>assert.equal(p('a'.repeat(500001)).kind,'unsupported'));
