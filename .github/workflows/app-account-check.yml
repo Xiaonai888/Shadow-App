@@ -1,0 +1,50 @@
+name: Shadow App Account Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  account-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Install Expo Security Modules
+        run: npx expo install expo-secure-store expo-crypto
+
+      - name: Upload Dependency Files
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-app-dependencies
+          path: |
+            package.json
+            package-lock.json
+
+      - name: Repository Guard
+        run: node scripts/repository-guard.mjs --self-test
+
+      - name: TypeScript Check
+        run: npm run check:types
+
+      - name: Account Security Tests
+        run: node --test tests/auth/*.test.mjs
+
+      - name: Expo Compatibility
+        run: npx expo install --check
+
+      - name: Android and iOS Bundle
+        run: npm run bundle:check
