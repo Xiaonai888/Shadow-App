@@ -3,6 +3,12 @@
     "appVersionSource": "remote"
   },
   "build": {
+    "internal-test": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
     "preview": {
       "distribution": "store",
       "autoIncrement": true,

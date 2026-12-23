@@ -2,6 +2,7 @@
   "expo": {
     "name": "Shadow",
     "slug": "shadow-app",
+    "owner": "shadow-platform",
     "version": "0.1.0",
     "orientation": "default",
     "userInterfaceStyle": "light",
@@ -13,6 +14,11 @@
     "android": {
       "package": "com.xiaonai888.shadow",
       "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3e14c300-3656-424f-909f-470c08d867e8"
+      }
     }
   }
 }
