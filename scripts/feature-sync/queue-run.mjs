@@ -1,0 +1,2 @@
+import path from 'node:path';import {buildQueue} from './queue.mjs';import {readReports} from './queue-reader.mjs';import {atomicJSON,withLock} from './checkpoint-storage.mjs';
+export function runQueue(memory,apply=false){const work=()=>{const queue=buildQueue(readReports(memory));if(apply)atomicJSON(path.join(memory,'queue','pending.json'),queue);return queue;};return apply?withLock(path.join(memory,'.checkpoint.lock'),work):work();}
