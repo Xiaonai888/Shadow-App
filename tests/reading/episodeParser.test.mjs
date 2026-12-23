@@ -35,8 +35,10 @@ test('rejects mismatched IDs or locked content',()=>{
   data.episode.is_locked = false;data.locked = true;
   assert.equal(parseEpisode(data,id,chapter).kind,'locked');
 });
-test('refuses rich text instead of stripping formatting',()=>{
+test('accepts supported rich text without stripping formatting',()=>{
   const data=response();data.episode.content='<p>Hello</p>';
+  assert.equal(parseEpisode(data,id,chapter).kind,'ready');
+  data.episode.content='<img src="https://example.com/image.png">';
   assert.equal(parseEpisode(data,id,chapter).kind,'unsupported');
 });
 test('rejects adult and unpublished story state when supplied',()=>{
