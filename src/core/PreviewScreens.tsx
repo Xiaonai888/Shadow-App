@@ -1,3 +1,4 @@
+import {ChatStoryHomeScreen} from '../home/ChatStoryHomeScreen';
 import React,{useEffect} from 'react';
 import {MangaHomeScreen} from '../home/MangaHomeScreen';
 import {HomeSlideBanner} from '../home/HomeSlideBanner';
@@ -36,12 +37,13 @@ export function ShadowShell(){
  const {route,stack,open,openMinePage,openStory,openEpisode,back,navigateFooter}=useNavigation();
  const {account,ready,activate,getDeviceKey,error}=useAccount();
  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
- const searchMounted=stack.some(item=>item.name==='search');const root=route.name==='home';const manga=route.name==='manga';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
+ const searchMounted=stack.some(item=>item.name==='search');const root=route.name==='home';const manga=route.name==='manga';const chat=route.name==='chat';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
- {(root||manga)?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+ {(root||manga||chat)?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
  <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens/></View>
  {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga}/></View>}
+ {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat}/></View>}
  {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen onOpenStory={openStory}/></View>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
@@ -49,6 +51,6 @@ export function ShadowShell(){
  {((mine&&!account)||route.name==='login')&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(()=>{if(!mine)back();}).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}{mine&&<Pressable style={styles.outline} onPress={()=>openMinePage('settings')}><Text style={styles.bold}>{mineTitle('settings',language)}</Text></Pressable>}</View>}
  {route.name==='minePage'&&<MinePageScreen key={route.page} page={route.page}/>}
  {['sample','progress','author'].includes(route.name)&&<View style={styles.content}><Text style={styles.muted}>{t.pending}</Text></View>}
- {(root||mine||manga)&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':manga?'/manga':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
+ {(root||mine||manga||chat)&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
  </SafeAreaView>;
 }
