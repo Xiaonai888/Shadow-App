@@ -1,103 +1,21 @@
 import React from 'react';
-import { Image, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
-import type { ImageSourcePropType } from 'react-native';
-import { brandAssets } from './brandAssets';
-import type { Labels, Theme } from './theme';
+import {Animated,Image,Pressable,StyleSheet,Text,View,useWindowDimensions} from 'react-native';
+import {brandAssets} from './brandAssets';
+import type {Labels,Theme} from './theme';
+type Asset=keyof typeof brandAssets;
+function Glyph({name,size=21,tint}:{name:Asset;size?:number;tint?:string}){return <Image accessible={false} source={{uri:brandAssets[name]}} resizeMode="contain" style={{width:size,height:size,...(tint?{tintColor:tint}:{})}}/>;}
+export function StoriesHeader({theme,labels,isDark,onGenres,onSearch,onNotifications}:{theme:Theme;labels:Labels;isDark:boolean;onGenres?:()=>void;onSearch?:()=>void;onNotifications?:()=>void}){
+ const actions:{key:'genres'|'search'|'notifications';icon:Asset;press?:()=>void}[]=[{key:'genres',icon:'genres',press:onGenres},{key:'search',icon:'search',press:onSearch},{key:'notifications',icon:'bell',press:onNotifications}];
+ return <View style={{backgroundColor:theme.nav}}><View style={s.header}><Image source={{uri:brandAssets[isDark?'logoDark':'logoLight']}} accessibilityLabel="Shadow" resizeMode="contain" style={s.logo}/><View style={s.actions}>{actions.map(a=><Pressable key={a.key} accessibilityRole="button" accessibilityLabel={labels[a.key]} accessibilityState={{disabled:!a.press}} accessibilityHint={!a.press?labels.pending:undefined} disabled={!a.press} onPress={a.press} style={s.action}><Glyph name={a.icon} size={19} tint={theme.icon}/></Pressable>)}</View></View></View>;
+}
+export function PageHeader({theme,title,backLabel,onBack}:{theme:Theme;title:string;backLabel:string;onBack:()=>void}){return <View style={{backgroundColor:theme.nav,borderBottomColor:theme.border,borderBottomWidth:StyleSheet.hairlineWidth}}><View style={s.page}><Pressable accessibilityRole="button" accessibilityLabel={backLabel} onPress={onBack} style={s.action}><Text style={{fontSize:26,color:theme.text}}>{'<'}</Text></Pressable><Text numberOfLines={1} style={{flex:1,textAlign:'center',fontSize:16,fontWeight:'600',color:theme.text}}>{title}</Text><View style={{width:44}}/></View></View>;}
+export type FooterRoute='/'|'/manga'|'/chat-story'|'/fast'|'/discover'|'/me';
+const nav:ReadonlyArray<{route:FooterRoute;label:'stories'|'manga'|'chat'|'reels'|'discover'|'mine';icon:Asset;activeIcon?:Asset}>=[{route:'/',label:'stories',icon:'stories',activeIcon:'storiesActive'},{route:'/manga',label:'manga',icon:'manga',activeIcon:'mangaActive'},{route:'/chat-story',label:'chat',icon:'chat'},{route:'/fast',label:'reels',icon:'reels'},{route:'/discover',label:'discover',icon:'discover'},{route:'/me',label:'mine',icon:'mine'}];
+export function ShadowFooter({theme,labels,active,enabled,onNavigate}:{theme:Theme;labels:Labels;active:FooterRoute;enabled:ReadonlyArray<FooterRoute>;onNavigate:(route:FooterRoute)=>void}){const {fontScale}=useWindowDimensions();return <View style={[s.footer,{backgroundColor:theme.nav,borderTopColor:theme.border}]}><View style={s.nav}>{nav.map(item=>{const selected=active===item.route,disabled=!enabled.includes(item.route),asset=selected?item.activeIcon:undefined;return <Pressable key={item.route} accessibilityRole="tab" accessibilityLabel={labels[item.label]} accessibilityState={{selected,disabled}} accessibilityHint={disabled?labels.pending:undefined} disabled={disabled} onPress={()=>onNavigate(item.route)} style={s.tab}><Glyph name={asset||item.icon} size={22} tint={asset?undefined:selected?theme.accent:theme.icon}/><Text numberOfLines={fontScale>1.15?2:1} style={{fontSize:10,lineHeight:13,textAlign:'center',color:theme.text,fontWeight:selected?'600':'400'}}>{labels[item.label]}</Text></Pressable>})}</View></View>;}
+const s=StyleSheet.create({header:{height:48,width:'100%',maxWidth:960,alignSelf:'center',paddingHorizontal:12,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},logo:{width:92,height:32},actions:{flexDirection:'row',alignItems:'center'},action:{width:44,height:44,alignItems:'center',justifyContent:'center'},page:{minHeight:48,flexDirection:'row',alignItems:'center',paddingHorizontal:4},footer:{borderTopWidth:StyleSheet.hairlineWidth},nav:{width:'100%',maxWidth:600,alignSelf:'center',flexDirection:'row',alignItems:'stretch'},tab:{flex:1,minWidth:0,minHeight:48,paddingVertical:4,paddingHorizontal:1,alignItems:'center',justifyContent:'center',gap:2}});
 
-type Asset = keyof typeof brandAssets;
-function Glyph({ name, size = 21, tint }: { name: Asset; size?: number; tint?: string }) {
-  const source: ImageSourcePropType = { uri: brandAssets[name] };
-  return <Image accessible={false} source={source} resizeMode="contain"
-    style={{ width:size, height:size, ...(tint ? { tintColor:tint } : {}) }} />;
+/** Overlay keeps the scroll viewport stable while the bars move. */
+export function AutoHideChrome({edge,animation,hidden,children}:{edge:'top'|'bottom';animation:Animated.Value;hidden:boolean;children:React.ReactNode}){
+ const [height,setHeight]=React.useState(0);
+ return <Animated.View onLayout={e=>setHeight(e.nativeEvent.layout.height)} pointerEvents={hidden?'none':'auto'} accessibilityElementsHidden={hidden} importantForAccessibility={hidden?'no-hide-descendants':'auto'} style={{position:'absolute',left:0,right:0,[edge]:0,zIndex:30,transform:[{translateY:animation.interpolate({inputRange:[0,1],outputRange:[0,(edge==='top'?-1:1)*(height+2)]})}]}}>{children}</Animated.View>;
 }
-
-type HeaderAction = { key: 'genres' | 'search' | 'notifications'; icon: Asset; onPress?: () => void };
-// Header matches StoriesHeader.jsx's 92x36 logo, three controls and spacing.
-// Actions are disabled until the real native routes exist.
-export function StoriesHeader({ theme, labels, isDark, onGenres, onSearch, onNotifications }: {
-  theme: Theme; labels: Labels; isDark: boolean;
-  onGenres?: () => void; onSearch?: () => void; onNotifications?: () => void;
-}) {
-  const actions: HeaderAction[] = [
-    {key:'genres',icon:'genres',onPress:onGenres},
-    {key:'search',icon:'search',onPress:onSearch},
-    {key:'notifications',icon:'bell',onPress:onNotifications},
-  ];
-  return <View style={{ backgroundColor:theme.nav }}>
-    <View style={chrome.header}>
-      <Image source={{uri:brandAssets[isDark?'logoDark':'logoLight']}}
-        accessibilityLabel="Shadow" style={chrome.logo} resizeMode="contain" />
-      <View style={chrome.headerActions}>
-        {actions.map(action => <Pressable key={action.key}
-          accessibilityRole="button" accessibilityLabel={labels[action.key]}
-          accessibilityHint={!action.onPress ? labels.pending : undefined}
-          accessibilityState={{disabled:!action.onPress}} disabled={!action.onPress}
-          hitSlop={4} onPress={action.onPress} style={chrome.headerAction}>
-          <Glyph name={action.icon} size={20} tint={theme.icon}/>
-        </Pressable>)}
-      </View>
-    </View>
-  </View>;
-}
-
-// Generic native page header based on Web PagePrimitives.PageHeader.
-export function PageHeader({theme,title,backLabel,onBack}: {
-  theme:Theme;title:string;backLabel:string;onBack:()=>void;
-}) {
-  return <View style={{backgroundColor:theme.nav,borderBottomColor:theme.border,borderBottomWidth:StyleSheet.hairlineWidth}}>
-    <View style={chrome.pageHeader}>
-      <Pressable accessibilityRole="button" accessibilityLabel={backLabel} onPress={onBack} style={chrome.back}>
-        <Text style={{fontSize:26,color:theme.text,fontWeight:'500'}}>{'<'}</Text>
-      </Pressable>
-      <Text numberOfLines={1} style={{fontSize:18,fontWeight:'800',color:theme.text,flex:1}}>{title}</Text>
-    </View>
-  </View>;
-}
-export type FooterRoute = '/' | '/manga' | '/chat-story' | '/fast' | '/discover' | '/me';
-const nav: ReadonlyArray<{route:FooterRoute;label:'stories'|'manga'|'chat'|'reels'|'discover'|'mine';icon:Asset;activeIcon?:Asset;size?:number}> = [
-  {route:'/',label:'stories',icon:'stories',activeIcon:'storiesActive'},
-  {route:'/manga',label:'manga',icon:'manga',activeIcon:'mangaActive',size:19},
-  {route:'/chat-story',label:'chat',icon:'chat'},
-  {route:'/fast',label:'reels',icon:'reels'},
-  {route:'/discover',label:'discover',icon:'discover'},
-  {route:'/me',label:'mine',icon:'mine'},
-];
-// Route IDs and order correspond to current Web Footer.jsx.
-// Unsupported tabs are not fake screens; only registered routes can execute.
-export function ShadowFooter({theme,labels,active,enabled,onNavigate}: {
-  theme:Theme;labels:Labels;active:FooterRoute;enabled:ReadonlyArray<FooterRoute>;onNavigate:(route:FooterRoute)=>void;
-}) {
-  const {width,fontScale}=useWindowDimensions();
-  const narrow=width<380||fontScale>1.15;
-  return <View style={[chrome.footer,{backgroundColor:theme.nav,borderTopColor:theme.border}]}>
-    <View style={chrome.navInner}>
-      {nav.map(item=>{
-        const selected=active===item.route;
-        const disabled=!enabled.includes(item.route);
-        const rasterActive=selected&&item.activeIcon;
-        return <Pressable key={item.route} disabled={disabled}
-          accessibilityRole="tab" accessibilityLabel={labels[item.label]}
-          accessibilityHint={disabled?labels.pending:undefined}
-          accessibilityState={{selected,disabled}}
-          onPress={()=>onNavigate(item.route)} style={[chrome.navItem,narrow&&{minHeight:48}]}>
-          <View style={selected&&!item.activeIcon?{borderRadius:12,backgroundColor:theme.accent}:undefined}>
-            <Glyph name={rasterActive||item.icon} size={item.size||21}
-              tint={rasterActive?undefined:selected?theme.accentText:theme.icon} />
-          </View>
-          <Text numberOfLines={narrow?2:1} style={{fontSize:10,lineHeight:12,textAlign:'center',color:theme.text,fontWeight:selected?'500':'400'}}>{labels[item.label]}</Text>
-        </Pressable>;
-      })}
-    </View>
-  </View>;
-}
-const chrome=StyleSheet.create({
-  header:{minHeight:60,flexDirection:'row',alignItems:'center',justifyContent:'space-between',paddingHorizontal:16,width:'100%',maxWidth:960,alignSelf:'center'},
-  logo:{width:92,height:36},
-  headerActions:{flexDirection:'row',alignItems:'center',gap:4},
-  headerAction:{width:40,height:44,alignItems:'center',justifyContent:'center'},
-  pageHeader:{minHeight:56,paddingHorizontal:16,alignItems:'center',flexDirection:'row',gap:12,maxWidth:960,width:'100%',alignSelf:'center'},
-  back:{width:40,height:44,alignItems:'center',justifyContent:'center'},
-  footer:{borderTopWidth:StyleSheet.hairlineWidth,paddingVertical:4,shadowColor:'#000',shadowOffset:{width:0,height:-2},shadowOpacity:0.08,shadowRadius:6,elevation:4},
-  navInner:{width:'100%',maxWidth:480,paddingHorizontal:8,alignSelf:'center',flexDirection:'row',justifyContent:'space-around',alignItems:'stretch'},
-  navItem:{minHeight:44,flex:1,minWidth:0,alignItems:'center',justifyContent:'center',gap:2,paddingHorizontal:1},
-});

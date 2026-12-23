@@ -17,13 +17,14 @@ import {HomeShelves} from '../home/HomeShelves';
 import {useAppState} from './AppState';
 import {useNavigation,enabledFooter,routeTitle} from './Navigation';
 import {SafeAreaView} from 'react-native-safe-area-context';
-import {StoriesHeader,PageHeader,ShadowFooter} from '../ui/ShadowChrome';
-export function PreviewScreens(){
+import {StoriesHeader,PageHeader,ShadowFooter,AutoHideChrome} from '../ui/ShadowChrome';
+import {useAutoHideBars,type BarScrollHandler} from '../ui/useAutoHideBars';
+export function PreviewScreens({onScroll}:{onScroll?:BarScrollHandler}){
  const {route,openStory,openEpisode}=useNavigation();const {account}=useAccount();
  const {novels,catalogue,notice,storyLanguage,theme,t,styles,loadCatalogue}=useAppState();
  useEffect(()=>{if(route.name==='home'&&catalogue==='idle')void loadCatalogue();},[route.name,catalogue,storyLanguage]);
  const noticeText=notice?.kind==='error'?t.error:notice?.kind==='wait'?t.wait:notice?.kind==='empty'?t.empty:'';
- return <ScrollView style={styles.fill} contentContainerStyle={[styles.content,{paddingBottom:24}]} refreshControl={<RefreshControl refreshing={catalogue==='loading'} onRefresh={()=>void loadCatalogue()} tintColor={theme.icon}/>}>
+ return <ScrollView onScroll={route.name==='home'?onScroll:undefined} scrollEventThrottle={16} style={styles.fill} contentContainerStyle={[styles.content,{paddingTop:48,paddingBottom:80}]} refreshControl={<RefreshControl refreshing={catalogue==='loading'} onRefresh={()=>void loadCatalogue()} tintColor={theme.icon}/>}>
  <HomeSlideBanner section="home_top_slider" active={route.name==='home'} onOpen={openStory}/>
  <ContinueReadingShelf session={account} enabled={route.name==='home'&&!!account} onOpenEpisode={item=>openEpisode(item.storyId,item.episodeId)}/>
  <HomeShelves active={route.name==='home'}/>
@@ -38,12 +39,14 @@ export function ShadowShell(){
  const {account,ready,activate,getDeviceKey,error}=useAccount();
  const storyRoute=stack.slice().reverse().find((item):item is Extract<typeof route,{name:'story'}>=>item.name==='story');
  const searchIndex=stack.findIndex(item=>item.name==='search');const searchMounted=searchIndex>=0;const searchOrigin=stack[searchIndex-1]?.name;const searchType=searchOrigin==='manga'?'manga':searchOrigin==='chat'?'chat_story':'novel';const root=route.name==='home';const manga=route.name==='manga';const chat=route.name==='chat';const mine=route.name==='mine';const mineMounted=stack.some(item=>item.name==='mine');
+ const bars=useAutoHideBars(route.name);
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
+ <View style={{flex:1,position:'relative',overflow:'hidden'}}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
- {(root||manga||chat)?<StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
- <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens/></View>
- {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga}/></View>}
- {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat}/></View>}
+ {(root||manga||chat)?<AutoHideChrome edge="top" animation={bars.animation} hidden={bars.isHidden}><StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/></AutoHideChrome>:mine&&account?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+ <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens onScroll={bars.onScroll}/></View>
+ {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga} onScroll={bars.onScroll}/></View>}
+ {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat} onScroll={bars.onScroll}/></View>}
  {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen key={searchType} type={searchType} onOpenStory={openStory}/></View>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
@@ -51,6 +54,7 @@ export function ShadowShell(){
  {((mine&&!account)||route.name==='login')&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(()=>{if(!mine)back();}).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}{mine&&<Pressable style={styles.outline} onPress={()=>openMinePage('settings')}><Text style={styles.bold}>{mineTitle('settings',language)}</Text></Pressable>}</View>}
  {route.name==='minePage'&&<MinePageScreen key={route.page} page={route.page}/>}
  {['sample','progress','author'].includes(route.name)&&<View style={styles.content}><Text style={styles.muted}>{t.pending}</Text></View>}
- {(root||mine||manga||chat)&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
- </SafeAreaView>;
+ {mine&&<ShadowFooter theme={theme} labels={t} active={mine?'/me':manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/>}
+ {(root||manga||chat)&&<AutoHideChrome edge="bottom" animation={bars.animation} hidden={bars.isHidden}><ShadowFooter theme={theme} labels={t} active={manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/></AutoHideChrome>}
+ </View></SafeAreaView>;
 }
