@@ -1,0 +1,24 @@
+name: Shadow Central Sync Preview
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: shadow-central-sync
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Test engines
+        run: node --test scripts/feature-sync/*.test.mjs
+      - name: Fetch source repositories
+        run: |
+          git clone --no-tags --branch main https://github.com/Xiaonai888/Web-React-2.git "$RUNNER_TEMP/shadow-web"
+          git clone --no-tags --branch main https://github.com/Xiaonai888/Shadow-Backend.git "$RUNNER_TEMP/shadow-backend"
+      - name: Preview only
+        run: node scripts/feature-sync/sync-cli.mjs "$RUNNER_TEMP/shadow-web" "$RUNNER_TEMP/shadow-backend"
