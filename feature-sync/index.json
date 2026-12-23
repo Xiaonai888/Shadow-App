@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "legacyRegistry": "feature-registry.json",
+  "inventoryComplete": false,
+  "repositories": {"web":"Xiaonai888/Web-React-2","app":"Xiaonai888/Shadow-App","backend":"Xiaonai888/Shadow-Backend"},
+  "features": [
+    {"id":"APP-ACCOUNT-LOGIN","status":"needs_review","paths":["src/auth/LoginScreen.tsx","src/auth/authApi.ts","src/auth/AccountSession.tsx"]},
+    {"id":"APP-SECURE-SESSION","status":"needs_review","paths":["src/auth/secureSession.ts","src/auth/sessionValidation.ts","src/auth/deviceIdentity.ts"]},
+    {"id":"APP-EPISODE-READ","status":"needs_review","paths":["src/reading/EpisodeReaderScreen.tsx","src/reading/episodeApi.ts","src/reading/useEpisodeRead.ts"]},
+    {"id":"APP-READING-PROGRESS","status":"needs_review","paths":["src/reading/progressWriteApi.ts","src/reading/progressWriteGate.ts","src/reading/useProgressWriter.ts"]},
+    {"id":"APP-EPISODE-NAVIGATION","status":"needs_review","paths":["src/reading/useEpisodeNeighbors.ts","src/core/Navigation.tsx"]},
+    {"id":"APP-QUALIFIED-VIEW","status":"needs_review","paths":["src/reading/viewApi.ts","src/reading/useQualifiedView.ts"]}
+  ],
+  "verification":{"android":"pending","ios":"pending"},
+  "next":"Audit source and API evidence, reconcile legacy IDs, then install cross-repo change detection."
+}
