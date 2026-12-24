@@ -17,31 +17,26 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
       - name: Verify source filenames
         run: |
           test -f src/story/EpisodeList.tsx
           test -f src/reading/progressApi.ts
           test ! -e src/story/EpisodeList
           test ! -e src/reading/progressApi
-      - name: Verify declared package versions exist
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Resolve missing Expo native dependencies
         run: |
-          node --version
-          npm --version
-          node -e 'const p=require("./package.json"); for(const [n,v] of Object.entries({...p.dependencies,...p.devDependencies})) console.log(n+"@"+v)' > /tmp/shadow-package-specs
-          while IFS= read -r spec; do
-            echo "Checking $spec"
-            npm view "$spec" version --fetch-retries=1
-          done < /tmp/shadow-package-specs
-      - name: Install existing dependencies
-        run: |
-          if test -f package-lock.json; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
-      - name: Resolve SDK-compatible native dependencies
-        run: |
-          if ! node -e 'const p=require("./package.json").dependencies; process.exit(p["expo-secure-store"] && p["expo-crypto"] ? 0 : 1)'; then
-            npx --no-install expo install expo-secure-store expo-crypto --npm
+          missing=$(node -e 'const p=require("./package.json").dependencies; console.log(["expo-secure-store","expo-crypto","expo-image-picker","expo-image-manipulator","expo-file-system"].filter(n=>!p[n]).join(" "))')
+          if [ -n "$missing" ]; then
+            npx --no-install expo install $missing --npm
           fi
           test -f package-lock.json
-      - name: Export resolved dependency manifests for owner review
+      - name: Export dependency manifests for owner review
         uses: actions/upload-artifact@v4
         with:
           name: shadow-resolved-dependencies
@@ -53,8 +48,14 @@ jobs:
       - name: Check Expo dependency compatibility
         run: npx --no-install expo install --check
       - name: Check all TypeScript source
-        run: npx --no-install tsc --project tsconfig.json --noEmit
+        run: npm run check:types
       - name: Export Android bundle
         run: npx --no-install expo export --platform android --output-dir dist/android
       - name: Export iOS bundle
         run: npx --no-install expo export --platform ios --output-dir dist/ios
+      - name: Check committed manifests
+        run: |
+          if ! git diff --exit-code -- package.json package-lock.json; then
+            echo '::error::Download shadow-resolved-dependencies, commit both manifests, and rerun this workflow.'
+            exit 1
+          fi
