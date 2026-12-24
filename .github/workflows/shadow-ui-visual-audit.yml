@@ -1,0 +1,87 @@
+name: Shadow UI Visual Audit - Mine Guest
+
+# Manual analysis only. NEVER publishes EAS/OTA or touches production APIs.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Static checks
+        run: |
+          node --check scripts/ui-reference/capture-viewport.mjs
+          node --check scripts/ui-reference/geometry-drift.mjs
+          node scripts/ui-reference/geometry-drift.mjs --self-test
+          python -m py_compile scripts/ui-reference/visual-compare.py
+      - name: Clone and build current Shadow Web
+        run: |
+          git clone --depth 1 --branch main https://github.com/Xiaonai888/Web-React-2.git "$RUNNER_TEMP/shadow-web"
+          cd "$RUNNER_TEMP/shadow-web"
+          npm ci
+          npm run build
+      - name: Install browser tooling in isolated directory
+        run: |
+          mkdir -p "$RUNNER_TEMP/ui-tool"
+          cp scripts/ui-reference/measure.mjs scripts/ui-reference/capture-viewport.mjs "$RUNNER_TEMP/ui-tool/"
+          cd "$RUNNER_TEMP/ui-tool"
+          npm install --no-save --ignore-scripts playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Capture 390 and 430 CSS px Web guest viewports
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p ui-visual-output
+          git -C "$RUNNER_TEMP/shadow-web" rev-parse HEAD > ui-visual-output/web-commit.txt
+          git rev-parse HEAD > ui-visual-output/app-commit.txt
+          cd "$RUNNER_TEMP/shadow-web"
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..40}; do
+            if curl -fsS http://127.0.0.1:4173/me >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:4173/me >/dev/null
+          node "$RUNNER_TEMP/ui-tool/measure.mjs" "$GITHUB_WORKSPACE/ui-visual-output"
+          node "$RUNNER_TEMP/ui-tool/capture-viewport.mjs" "$GITHUB_WORKSPACE/ui-visual-output"
+      - name: Check Web design-reference drift
+        run: |
+          node scripts/ui-reference/geometry-drift.mjs \
+            src/ui/reference/mineGuest.reference.json \
+            ui-visual-output/mine-390.json \
+            ui-visual-output/mine-430.json \
+            ui-visual-output/geometry-drift.json
+      - name: Install isolated image comparison dependency
+        run: |
+          python -m venv "$RUNNER_TEMP/ui-py"
+          "$RUNNER_TEMP/ui-py/bin/python" -m pip install pillow==11.3.0
+          "$RUNNER_TEMP/ui-py/bin/python" scripts/ui-reference/visual-compare.py \
+            --self-test --web-dir ui-visual-output --native-dir visual-input --out-dir ui-visual-output
+      - name: Compare Web vs optional guest device screenshots
+        run: |
+          "$RUNNER_TEMP/ui-py/bin/python" scripts/ui-reference/visual-compare.py \
+            --web-dir ui-visual-output --native-dir visual-input --out-dir ui-visual-output
+          cat ui-visual-output/VISUAL_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+          if ! test -f visual-input/mine-390.png || ! test -f visual-input/mine-430.png; then
+            echo '::warning::Native guest screenshots are missing. Workflow success does NOT mean App UI parity.'
+          fi
+      - name: Upload comparison and audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-ui-visual-audit
+          path: ui-visual-output/
+          if-no-files-found: warn
+          retention-days: 14
