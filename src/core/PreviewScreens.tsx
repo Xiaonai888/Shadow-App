@@ -6,6 +6,7 @@ import {ActivityIndicator,StatusBar,Pressable,ScrollView,Text,View,RefreshContro
 import {StoryGrid} from '../home/StoryGrid';
 import {SearchScreen} from '../search/SearchScreen';
 import {StoryDetailScreen} from '../story/StoryDetailScreen';
+import {AuthorStoryManagerScreen} from '../author/AuthorStoryManagerScreen';
 import {useAccount} from '../auth/AccountSession';
 import {LoginScreen} from '../auth/LoginScreen';
 import {AccountProfileScreen} from '../account/AccountProfileScreen';
@@ -44,7 +45,7 @@ export function ShadowShell(){
  return <SafeAreaView style={styles.safe} edges={['top','bottom','left','right']}>
  <View style={{flex:1,position:'relative',overflow:'hidden'}}>
  <StatusBar barStyle={isDark?'light-content':'dark-content'}/>
- {(root||manga||chat)?<AutoHideChrome edge="top" animation={bars.animation} hidden={bars.isHidden}><StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/></AutoHideChrome>:mine||authorStudio?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
+ {(root||manga||chat)?<AutoHideChrome edge="top" animation={bars.animation} hidden={bars.isHidden}><StoriesHeader theme={theme} labels={t} isDark={isDark} onSearch={()=>open('search')}/></AutoHideChrome>:mine||authorStudio||route.name==='authorManage'?null:<PageHeader theme={theme} title={route.name==='minePage'?mineTitle(route.page,language):routeTitle(route,t)} backLabel={t.back} onBack={back}/>}
  <View style={{flex:1,display:root?'flex':'none'}}><PreviewScreens onScroll={bars.onScroll}/></View>
  {stack.some(item=>item.name==='manga')&&<View style={{flex:1,display:manga?'flex':'none'}}><MangaHomeScreen active={manga} onScroll={bars.onScroll}/></View>}
  {stack.some(item=>item.name==='chat')&&<View style={{flex:1,display:chat?'flex':'none'}}><ChatStoryHomeScreen active={chat} onScroll={bars.onScroll}/></View>}
@@ -54,6 +55,7 @@ export function ShadowShell(){
  {mineMounted&&<View style={{flex:1,display:mine?'flex':'none'}}>{ready?<AccountProfileScreen key={account?.accountId??'guest'} onSignedOut={()=>navigateFooter('/me')}/>:<ActivityIndicator color={theme.icon}/>}</View>}
  {route.name==='login'&&<View style={{flex:1}}>{!ready?<ActivityIndicator color={theme.icon}/>:account?<Pressable style={styles.outline} onPress={back}><Text style={styles.bold}>{t.back}</Text></Pressable>:<LoginScreen getDeviceKey={getDeviceKey} onAccount={a=>{void activate(a).then(back).catch(()=>{});}}/>}{error?<Text style={{color:theme.danger}}>{error}</Text>:null}</View>}
  {route.name==='minePage'&&<MinePageScreen key={route.page} page={route.page}/>}
+ {route.name==='authorManage'&&<AuthorStoryManagerScreen key={route.storyId} account={account} storyId={route.storyId}/>}
  {['sample','progress','author'].includes(route.name)&&<View style={styles.content}><Text style={styles.muted}>{t.pending}</Text></View>}
  {mine&&<ShadowFooter theme={theme} labels={t} active="/me" enabled={enabledFooter} onNavigate={navigateFooter}/>}
  {(root||manga||chat)&&<AutoHideChrome edge="bottom" animation={bars.animation} hidden={bars.isHidden}><ShadowFooter theme={theme} labels={t} active={manga?'/manga':chat?'/chat-story':'/'} enabled={enabledFooter} onNavigate={navigateFooter}/></AutoHideChrome>}

@@ -21,7 +21,7 @@ export function AuthorStoryCover({story,width,height}:{story:OwnedStory;width:nu
 }
 export function AuthorStoryCard({story,width,onOpen}:{story:OwnedStory;width:number;onOpen?:(item:OwnedStory)=>void}){
   const {theme,language}=useAppState();
-  const canRead=story.status==='published'&&!!onOpen;
+  const canRead=!!onOpen;
   const color=story.status==='published'?'#7951f4':story.status==='scheduled'?'#6f687c':theme.soft;
   const foreground=story.status==='published'||story.status==='scheduled'?'#fff':theme.secondary;
   return <Pressable accessibilityRole={canRead?'button':undefined} accessibilityState={canRead?undefined:{disabled:true}} disabled={!canRead} onPress={()=>onOpen?.(story)} style={{width,borderRadius:14,borderColor:theme.border,borderWidth:1,backgroundColor:theme.surface,overflow:'hidden',marginBottom:12}}>
