@@ -7,6 +7,10 @@ import {ActivityIndicator,AppState,FlatList,Image,Pressable,Text,View, type Nati
 import {useAppState} from '../core/AppState';
 import {ReelsYouTubePlayer} from './ReelsYouTubePlayer';
 import {loadReels,type Reel} from './reelsApi';
+import {useAccount} from '../auth/AccountSession';
+import {useNavigation} from '../core/Navigation';
+import {ReelsEngagement} from './ReelsEngagement';
+import {ReelsCommentsSheet} from './ReelsCommentsSheet';
 
 const MAX_ITEMS=80;
 const manualCooldown=30000;
@@ -19,13 +23,15 @@ const wording={
 };
 export function ReelsScreen({active}:{active:boolean}){
  const {language,t}=useAppState();const w=wording[language];
+ const {account}=useAccount();const {open}=useNavigation();
+ const [commentsVideo,setCommentsVideo]=useState<string|null>(null);
  const [items,setItems]=useState<Reel[]>([]);
  const [loading,setLoading]=useState(false),[error,setError]=useState(false),[hasMore,setHasMore]=useState(true);
  const [height,setHeight]=useState(350),[currentIndex,setCurrentIndex]=useState(0);
  const [dragging,setDragging]=useState(false),[muted,setMuted]=useState(true);
  const [foreground,setForeground]=useState(AppState.currentState!=='background');
  const offset=useRef(0),request=useRef<AbortController|null>(null),lastRequest=useRef(0),lastManual=useRef(0),dragTimeout=useRef<ReturnType<typeof setTimeout>|null>(null);
- const canPlay=active&&foreground&&!dragging;
+ const canPlay=active&&foreground&&!dragging&&!commentsVideo;
  const load=useCallback(async(force=false)=>{
   if(!active||!foreground||request.current||(!force&&!hasMore)||offset.current>=5000)return;
   if(!force&&Date.now()-lastRequest.current<3000)return;
@@ -91,11 +97,12 @@ export function ReelsScreen({active}:{active:boolean}){
           <View style={{position:'absolute',alignSelf:'center',borderRadius:40,padding:13,backgroundColor:'rgba(0,0,0,0.6)'}}><Text style={{color:'white',fontSize:22}}>▶</Text></View>
         </View>
       }
-      <View style={{backgroundColor:'#111114',paddingHorizontal:14,paddingVertical:10,minHeight:78,justifyContent:'center',gap:4}}>
+      <View style={{backgroundColor:'#111114',paddingHorizontal:14,paddingVertical:10,minHeight:65,justifyContent:'center',gap:4}}>
         <Text numberOfLines={1} style={{fontSize:12,color:'#d4d4d8',fontWeight:'600'}}>{item.creator||'Shadow'}</Text>
         <Text numberOfLines={2} style={{fontSize:14,color:'white',fontWeight:'600'}}>{item.title}</Text>
         {item.views>0?<Text style={{color:'#a1a1aa',fontSize:10}}>{Math.floor(item.views).toLocaleString()} {w.views}</Text>:null}
       </View>
+      {active&&foreground&&index===currentIndex?<ReelsEngagement key={`${item.id}:${account?.accountId||'guest'}`} id={item.id} account={account} active={active&&foreground} language={language} onLogin={()=>open('login')} onComments={()=>setCommentsVideo(item.id)}/>:null}
     </View>}
     ListEmptyComponent={<View style={{minHeight:height,alignItems:'center',justifyContent:'center',gap:14}}>
       {loading?<><ActivityIndicator color="white"/><Text style={{color:'#a1a1aa'}}>{w.loading}</Text></>:<Text style={{color:'#ddd'}}>{error?w.error:w.empty}</Text>}
@@ -106,5 +113,6 @@ export function ReelsScreen({active}:{active:boolean}){
     </View>:null}
    />
   </View>
+  <ReelsCommentsSheet videoId={commentsVideo} account={account} language={language} onClose={()=>setCommentsVideo(null)} onLogin={()=>open('login')}/>
  </View>;
 }
