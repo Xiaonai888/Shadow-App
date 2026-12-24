@@ -1,0 +1,42 @@
+name: Shadow AI Parity Governance Check
+
+# Read-only check of instruction files. This does NOT prove visual parity.
+# No EAS, OTA publishing, deployment, API requests or repository writes.
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ai-parity-governance-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check-guidance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify mandatory AI contract files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s AGENTS.md
+          test -s src/AGENTS.md
+          test -s .github/copilot-instructions.md
+          test -s docs/SHADOW_WEB_APP_PARITY.md
+          test -s docs/AI_WORK_ORDER.md
+          test -s feature-registry.json
+          test -s feature-sync/AI-HANDOFF.md
+          test -s feature-sync/INTEGRATION.md
+          test -s .github/workflows/shadow-ota-publish.yml
+          grep -Fq 'docs/SHADOW_WEB_APP_PARITY.md' src/AGENTS.md
+          grep -Fq 'shadow-sync-memory' docs/SHADOW_WEB_APP_PARITY.md
+          grep -Fq 'Web-React-2' docs/SHADOW_WEB_APP_PARITY.md
+          grep -Fq 'workflow_dispatch' .github/workflows/shadow-ota-publish.yml
+          echo 'PASS: mandatory AI contract files and owner-manual OTA reference.'
+          echo 'NOTE: actual visual/behavior/device parity not checked.'
