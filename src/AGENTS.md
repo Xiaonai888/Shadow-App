@@ -27,3 +27,17 @@ This adds to root `AGENTS.md`; it does not override existing security, account, 
 - Automated read-only audits/checks are permitted, but must never deploy, release, write Backend/DB or leak credentials.
 
 Use the work order in `docs/AI_WORK_ORDER.md` at the beginning/end of each implementation. Preserve existing `feature-sync` system; a change inventory is not proof of native UI parity.
+
+## Required UI Evidence
+
+All UI changes must follow
+docs/ui-reference/AI_UI_GATE.md.
+
+Inspect route-specific Web measurements and
+reference screenshots before implementation.
+
+Reuse verified tokens and native components.
+Do not reuse Mine tokens for unrelated pages.
+
+Run relevant visual audits and record differences.
+Never claim parity without native device evidence.
