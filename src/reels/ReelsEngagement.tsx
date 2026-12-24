@@ -12,7 +12,7 @@ const locales={
  ko:{like:'좋아요',save:'저장',saved:'저장됨',comment:'댓글',login:'먼저 로그인하세요',failed:'다시 시도하세요',retry:'재시도'},
 };
 const EMPTY:Engagement={liked:false,likeCount:0,saved:false,saveCount:0};
-export function ReelsEngagement({id,account,active,language,onLogin,onComments}:{id:string;account:Account|null;active:boolean;language:keyof typeof locales;onLogin:()=>void;onComments:()=>void}){
+export function ReelsEngagement({id,account,active,language,onLogin,onComments,onEcho}:{id:string;account:Account|null;active:boolean;language:keyof typeof locales;onLogin:()=>void;onComments:()=>void;onEcho:()=>void}){
  const w=locales[language];
  const [data,setData]=useState<Engagement>(EMPTY),[busy,setBusy]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState('');
  const lock=useRef(false),mounted=useRef(true);
@@ -56,6 +56,7 @@ export function ReelsEngagement({id,account,active,language,onLogin,onComments}:
    {button(w.like,data.liked?'♥':'♡',data.liked,loading?undefined:data.likeCount,()=>void update('like'))}
    {button(data.saved?w.saved:w.save,data.saved?'▣':'▢',data.saved,loading?undefined:data.saveCount,()=>void update('save'))}
    {button(w.comment,'💬',false,undefined,onComments)}
+   {button('Echo','↗',false,undefined,onEcho)}
    {loading?<ActivityIndicator size="small" color="#ddd"/>:null}
   </View>
   {!!error&&<Pressable accessibilityRole="button" onPress={()=>{setError('');const ctrl=new AbortController();void readReelEngagement(id,account,ctrl.signal,true).then(setData).catch(()=>setError(w.failed));}}><Text style={{color:'#ffb4b4',fontSize:11,textAlign:'center'}}>{error} · {w.retry}</Text></Pressable>}

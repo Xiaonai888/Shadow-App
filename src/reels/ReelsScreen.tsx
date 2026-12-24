@@ -1,6 +1,6 @@
 /** Shadow /fast reader reels: For You and Following, matching Web FastReelsPage.
  * Following filters the already-paginated public feed by server-verified author page usernames.
- * Private follow status is never persisted and view-v2 stays disabled until qualified tracking exists.
+ * Private follow status is never persisted; view V2 sends fast only after actual player state confirms playback.
  */
 import React,{useCallback,useEffect,useMemo,useRef,useState} from 'react';
 import {ActivityIndicator,AppState,FlatList,Image,Pressable,Text,View,type NativeSyntheticEvent,type NativeScrollEvent} from 'react-native';
@@ -12,6 +12,8 @@ import {loadReels,type Reel} from './reelsApi';
 import {ReelsEngagement} from './ReelsEngagement';
 import {ReelsCommentsSheet} from './ReelsCommentsSheet';
 import {fetchFollowedAuthors,changeAuthorFollow,validAuthorUsername} from './reelsFollowingApi';
+import {ReelsEchoSheet} from './ReelsEchoSheet';
+import {reportFastReelView} from './reelsViewApi';
 
 const MAX_ITEMS=80;
 const manualCooldown=30000;
@@ -28,6 +30,7 @@ export function ReelsScreen({active}:{active:boolean}){
  const {account}=useAccount(),{open,openPublicAuthor}=useNavigation();
  const [tab,setTab]=useState<Tab>('forYou');
  const [commentsVideo,setCommentsVideo]=useState<string|null>(null);
+ const [echoVideo,setEchoVideo]=useState<string|null>(null);
  const [items,setItems]=useState<Reel[]>([]);
  const [loading,setLoading]=useState(false),[error,setError]=useState(false),[hasMore,setHasMore]=useState(true);
  const [height,setHeight]=useState(350),[currentIndex,setCurrentIndex]=useState(0);
@@ -40,7 +43,44 @@ export function ReelsScreen({active}:{active:boolean}){
  const followRequest=useRef<AbortController|null>(null),followWrite=useRef<AbortController|null>(null);
  const followingLoadedAt=useRef(0),lastAccount=useRef(account?.accountId||'');
  const listRef=useRef<FlatList<Reel>>(null);
- const canPlay=active&&foreground&&!dragging&&!commentsVideo;
+ const canPlay=active&&foreground&&!dragging&&!commentsVideo&&!echoVideo;
+ // Only a verified YouTube player event starts a view request; no scroll-based views.
+ const viewAbort=useRef<AbortController|null>(null);
+ const viewReported=useRef(new Set<string>());
+ const qualifiedReported=useRef(new Set<string>());
+ const requiresQualified=useRef(new Set<string>());
+ const qualifiedCandidate=useRef(new Map<string,{seconds:number;duration:number}>());
+ const onActualPlayback=useCallback((id:string)=>{
+  if(!active||!foreground||!account||commentsVideo||echoVideo||dragging||viewReported.current.has(id))return;
+  viewReported.current.add(id);
+  const controller=new AbortController();viewAbort.current?.abort();viewAbort.current=controller;
+  void reportFastReelView(id,account,controller.signal,'fast').then(receipt=>{
+   if(controller.signal.aborted||!receipt)return;
+   setItems(old=>old.map(item=>item.id===id?{...item,views:receipt.viewCount}:item));
+   if(receipt.requiresQualified){
+    requiresQualified.current.add(id);
+    const candidate=qualifiedCandidate.current.get(id);
+    if(candidate&&!qualifiedReported.current.has(id)){
+     qualifiedReported.current.add(id);qualifiedCandidate.current.delete(id);
+     void reportFastReelView(id,account,undefined,'qualified',candidate).then(qualified=>{
+      if(qualified)setItems(old=>old.map(item=>item.id===id?{...item,views:qualified.viewCount}:item));
+     }).catch(()=>{/* No automatic retry. */});
+    }
+   }
+  }).catch(()=>{/* No retries on rejected or unavailable view V2. */}).finally(()=>{if(viewAbort.current===controller)viewAbort.current=null;});
+ },[active,foreground,account?.accountId,account?.token,commentsVideo,echoVideo,dragging]);
+ const onQualifiedPlayback=useCallback((id:string,watched:number,duration:number)=>{
+  if(!active||!foreground||!account||commentsVideo||echoVideo||dragging||qualifiedReported.current.has(id))return;
+  const candidate={seconds:watched,duration};
+  if(!requiresQualified.current.has(id)){
+   // Wait for the fast-view receipt, rather than sending unnecessary qualified requests.
+   qualifiedCandidate.current.set(id,candidate);return;
+  }
+  qualifiedReported.current.add(id);qualifiedCandidate.current.delete(id);
+  void reportFastReelView(id,account,undefined,'qualified',candidate).then(receipt=>{
+   if(receipt)setItems(old=>old.map(item=>item.id===id?{...item,views:receipt.viewCount}:item));
+  }).catch(()=>{/* Best effort; server quotas remain authoritative. */});
+ },[active,foreground,account?.accountId,account?.token,commentsVideo,echoVideo,dragging]);
  const load=useCallback(async(force=false)=>{
   if(!active||!foreground||request.current||(!force&&!hasMore)||offset.current>=5000)return;
   if(!force&&Date.now()-lastRequest.current<3000)return;
@@ -76,23 +116,23 @@ export function ReelsScreen({active}:{active:boolean}){
  },[]);
  useEffect(()=>{
   if(active&&foreground&&items.length===0&&hasMore&&!request.current)void load();
-  if(!active||!foreground){request.current?.abort();request.current=null;setLoading(false);followRequest.current?.abort();followRequest.current=null;setFollowingLoading(false);followWrite.current?.abort();followWrite.current=null;setFollowBusy('');}
+  if(!active||!foreground){request.current?.abort();request.current=null;setLoading(false);viewAbort.current?.abort();viewAbort.current=null;followRequest.current?.abort();followRequest.current=null;setFollowingLoading(false);followWrite.current?.abort();followWrite.current=null;setFollowBusy('');}
  },[active,foreground,items.length,hasMore,load]);
  useEffect(()=>{
   const key=account?.accountId||'';
   if(lastAccount.current===key)return;
   lastAccount.current=key;followRequest.current?.abort();followWrite.current?.abort();followRequest.current=null;followWrite.current=null;
-  setFollowing(new Set());setFollowingLoaded(false);followingLoadedAt.current=0;setFollowingError('');setFollowBusy('');
+  setFollowing(new Set());setFollowingLoaded(false);followingLoadedAt.current=0;setFollowingError('');setFollowBusy('');viewReported.current.clear();qualifiedReported.current.clear();requiresQualified.current.clear();qualifiedCandidate.current.clear();viewAbort.current?.abort();
  },[account?.accountId]);
  useEffect(()=>{
   if(account&&active&&foreground&&!followingLoaded&&!followingLoading&&!followingError)void loadFollowing();
  },[account?.accountId,active,foreground,followingLoaded,followingLoading,followingError,loadFollowing]);
- useEffect(()=>()=>{request.current?.abort();followRequest.current?.abort();followWrite.current?.abort();if(dragTimeout.current)clearTimeout(dragTimeout.current);},[]);
+ useEffect(()=>()=>{request.current?.abort();viewAbort.current?.abort();followRequest.current?.abort();followWrite.current?.abort();if(dragTimeout.current)clearTimeout(dragTimeout.current);},[]);
  const visible=useMemo(()=>tab==='forYou'?items:account&&followingLoaded?items.filter(v=>v.creatorUsername&&following.has(v.creatorUsername.toLowerCase())):[],[tab,items,following,followingLoaded,account?.accountId]);
  useEffect(()=>{setCurrentIndex(v=>Math.min(v,Math.max(0,visible.length-1)));},[visible.length]);
  function switchTab(next:Tab){
   if(tab===next)return;
-  setTab(next);setCurrentIndex(0);setCommentsVideo(null);setDragging(false);
+  setTab(next);setCurrentIndex(0);setCommentsVideo(null);setEchoVideo(null);setDragging(false);viewAbort.current?.abort();
   try{listRef.current?.scrollToOffset({offset:0,animated:false});}catch{/* list may be empty */}
  }
  function refresh(){
@@ -149,7 +189,7 @@ export function ReelsScreen({active}:{active:boolean}){
     onEndReachedThreshold={0.4}
     renderItem={({item,index})=><View style={{height,backgroundColor:'#060607'}}>
       {canPlay&&index===currentIndex?
-       <ReelsYouTubePlayer key={item.id} reel={item} muted={muted} onMutedChange={setMuted} language={language}/>:
+       <ReelsYouTubePlayer key={item.id} reel={item} muted={muted} onMutedChange={setMuted} language={language} onPlaying={()=>onActualPlayback(item.id)} onQualifiedWatch={(seconds,duration)=>onQualifiedPlayback(item.id,seconds,duration)}/>:
        <View style={{flex:1,justifyContent:'center',backgroundColor:'#050505'}}><Image source={{uri:item.thumbnail}} resizeMode="contain" style={{width:'100%',height:'100%'}}/><View style={{position:'absolute',alignSelf:'center',borderRadius:40,padding:13,backgroundColor:'rgba(0,0,0,0.6)'}}><Text style={{color:'white',fontSize:22}}>▶</Text></View></View>}
       <View style={{backgroundColor:'#111114',paddingHorizontal:14,paddingVertical:8,minHeight:68,justifyContent:'center',gap:4}}>
        <View style={{flexDirection:'row',alignItems:'center',gap:8}}>
@@ -160,7 +200,7 @@ export function ReelsScreen({active}:{active:boolean}){
        <Text numberOfLines={2} style={{fontSize:14,color:'white',fontWeight:'600'}}>{item.title}</Text>
        {item.views>0?<Text style={{color:'#a1a1aa',fontSize:10}}>{Math.floor(item.views).toLocaleString()} {w.views}</Text>:null}
       </View>
-      {active&&foreground&&index===currentIndex?<ReelsEngagement key={`${item.id}:${account?.accountId||'guest'}`} id={item.id} account={account} active={active&&foreground} language={language} onLogin={()=>open('login')} onComments={()=>setCommentsVideo(item.id)}/>:null}
+      {active&&foreground&&index===currentIndex?<ReelsEngagement key={`${item.id}:${account?.accountId||'guest'}`} id={item.id} account={account} active={active&&foreground} language={language} onLogin={()=>open('login')} onComments={()=>setCommentsVideo(item.id)} onEcho={()=>setEchoVideo(item.id)}/>:null}
     </View>}
     ListEmptyComponent={<View style={{minHeight:height,alignItems:'center',justifyContent:'center',gap:14,paddingHorizontal:22}}>
      {loading||followingLoading?<><ActivityIndicator color="white"/><Text style={{color:'#a1a1aa'}}>{w.loading}</Text></>:<Text style={{color:'#ddd',textAlign:'center'}}>{tab==='following'&&!account?w.login:tab==='following'?w.none:error?w.error:w.empty}</Text>}
@@ -171,5 +211,6 @@ export function ReelsScreen({active}:{active:boolean}){
     ListFooterComponent={visible.length>0&&(hasMore||loading||error)?<View style={{minHeight:96,justifyContent:'center',alignItems:'center',gap:8}}>{loading?<ActivityIndicator color="white"/>:action(error?w.retry:w.more,()=>void load(error))}</View>:null}/>
   </View>
   <ReelsCommentsSheet videoId={commentsVideo} account={account} language={language} onClose={()=>setCommentsVideo(null)} onLogin={()=>open('login')}/>
+  <ReelsEchoSheet videoId={echoVideo} account={account} language={language} onClose={()=>setEchoVideo(null)} onLogin={()=>open('login')}/>
  </View>;
 }
