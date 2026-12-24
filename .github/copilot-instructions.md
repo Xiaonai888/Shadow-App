@@ -11,3 +11,13 @@ Before each change, present a concise parity map with Web/App file paths and com
 **Release policy:** GitHub source edits do not publish updates. `Shadow OTA - Publish Preview` is intentionally manually triggered by the owner; no auto-publish or auto-deploy. Once manually published, a compatible App may auto-download that update. OTA is different from data refresh. Do not touch release workflows without explicit request.
 
 For deliveries: up to five complete New/Replace files per ZIP, each full path, note source versions, real tests, unverified device behavior, safe rollback and next step. No secret/env files, signing keys, binaries or backend/database changes in source deliveries.
+
+## Mandatory Visual Parity
+
+Follow docs/ui-reference/AI_UI_GATE.md
+and docs/ui-reference/UI_HANDOFF.md
+before modifying any UI.
+
+Use measured Web styles and real assets.
+Run visual comparison before parity approval.
+Never substitute guessed layouts or icons.
