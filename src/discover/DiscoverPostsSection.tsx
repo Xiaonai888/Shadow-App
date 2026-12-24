@@ -9,6 +9,7 @@ import {useAppState} from '../core/AppState';
 import {useNavigation} from '../core/Navigation';
 import {getDiscoverFeedCache,loadDiscoverAuthorPosts,loadDiscoverReaderPosts,saveDiscoverFeedCache,type DiscoverFeedPage,type DiscoverFeedPost} from './discoverFeedApi';
 import {buildDiscoverTimeline} from './discoverTimeline';
+import {ReaderPostComposer} from './ReaderPostComposer';
 import {DiscoverPostCard} from './DiscoverPostCard';
 import type {Language} from '../ui/theme';
 const locale:Record<Language,{posts:string;login:string;signIn:string;retry:string;failed:string;empty:string;more:string;loading:string;partial:string}>={
@@ -60,6 +61,7 @@ export function DiscoverPostsSection({active}:{active:boolean}){
  },[active,account?.accountId,account?.token,author,reader,pageCount]);
  return <View style={{gap:12}}>
   <Text style={{color:theme.text,fontSize:17,fontWeight:'800'}}>{w.posts}</Text>
+  {active&&account?<ReaderPostComposer onPublished={()=>setRevision(v=>v+1)}/>:null}
   {!account?<View style={{alignItems:'center',gap:9,padding:15,borderWidth:1,borderColor:theme.border,borderRadius:12}}><Text style={{color:theme.secondary,textAlign:'center'}}>{w.login}</Text><Pressable accessibilityRole="button" onPress={()=>open('login')} style={{padding:12,borderRadius:9,backgroundColor:theme.soft}}><Text style={{color:theme.text,fontWeight:'700'}}>{w.signIn}</Text></Pressable></View>:
    loading?<ActivityIndicator color={theme.icon}/>:error?<Pressable accessibilityRole="button" onPress={retry}><Text style={{color:theme.danger}}>{w.failed} · {w.retry}</Text></Pressable>:
    <>
