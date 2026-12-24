@@ -1,0 +1,139 @@
+{
+  "repository": "Xiaonai888/Web-React-2",
+  "base": "8d92c54e0565057699272e49feeff2848f40d989",
+  "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609",
+  "commits": [
+    {
+      "commit": "2cd44787bc9b4dcb885ebea676f6e32bcc42d965",
+      "paths": [
+        "tests/storyDistributionRanking.test.mjs"
+      ]
+    },
+    {
+      "commit": "ad504e2d2be93cf5ada990b88e2c67e85d5da3f7",
+      "paths": [
+        ".github/workflows/story-distribution-ranking-test.yml"
+      ]
+    },
+    {
+      "commit": "0395e1eb3ac477024cc7ed581ea8218360fecd4a",
+      "paths": [
+        "tests/storyDistributionDelivery.test.mjs"
+      ]
+    },
+    {
+      "commit": "d833f6ed2559c6d4bd890415fb3377f70b90b5c2",
+      "paths": [
+        ".github/workflows/story-distribution-ranking-test.yml"
+      ]
+    },
+    {
+      "commit": "f0d7af9e6a423697e0aad501e93651f65ee9479c",
+      "paths": [
+        "src/services/smartDistribution/distributionDelivery.js"
+      ]
+    },
+    {
+      "commit": "b99eb14bbcbc2a2927cea05a5f5797826c93b7ba",
+      "paths": [
+        "src/services/smartDistribution/distributionAudience.js"
+      ]
+    },
+    {
+      "commit": "a02c9f7a3ead82ad7691a49f961edea91f4bb635",
+      "paths": [
+        "src/services/smartDistribution/rankDistributionPool.js"
+      ]
+    },
+    {
+      "commit": "cb143f5a50cf6d5333a45b16840ff42bae7295aa",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "d3d0a5064c601dbedbcdeef868e16e42c8b3c591",
+      "paths": [
+        "src/services/profileSwitcherCache.js"
+      ]
+    },
+    {
+      "commit": "4e343e1a6a177855104472acec48d9fbb1108e74",
+      "paths": [
+        "src/components/shared/ProfileSwitcherSheet.jsx"
+      ]
+    },
+    {
+      "commit": "d2429bf09c0557a3eb6c0cfb3042e0b435acf6cc",
+      "paths": [
+        "src/pages/Me/Me.jsx"
+      ]
+    },
+    {
+      "commit": "b799d69331052b91e3f325e9fb49fab3dbb730a4",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "0636bcc1abe527efabf7b3fe789d0d28dbd0648a",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "ea5ccdd05d680d9c338f65fb597a1d8dab777c26",
+      "paths": [
+        "src/pages/ReaderProfiles/ReaderLegalPoliciesPage.jsx"
+      ]
+    },
+    {
+      "commit": "c65ad0ca72356597e08ab24253c5799bceea48b3",
+      "paths": [
+        "src/pages/ReaderProfiles/ReaderSettingsPage.jsx"
+      ]
+    },
+    {
+      "commit": "7c584e4b49bd792ca0d1d93b63ecdabc12aaa348",
+      "paths": [
+        "src/pages/ForYou.jsx"
+      ]
+    },
+    {
+      "commit": "21363a8705560e716cb2f9864a6f76feac4f7e8f",
+      "paths": [
+        "src/pages/ReaderProfiles/ReaderSettingsPage.jsx"
+      ]
+    },
+    {
+      "commit": "5eb0272df77b09cb09907e49b0c6a52b99f90083",
+      "paths": [
+        "src/components/YouMightLikeSection.jsx"
+      ]
+    },
+    {
+      "commit": "28e1a8518d48ccf1bf20c464fe2c096d1b395609",
+      "paths": [
+        "src/pages/Me/Me.jsx"
+      ]
+    }
+  ],
+  "declarations": [],
+  "unclassifiedPaths": [
+    ".github/workflows/story-distribution-ranking-test.yml",
+    "src/components/YouMightLikeSection.jsx",
+    "src/components/shared/ProfileSwitcherSheet.jsx",
+    "src/pages/ForYou.jsx",
+    "src/pages/Me/Me.jsx",
+    "src/pages/ReaderProfiles/ReaderLegalPoliciesPage.jsx",
+    "src/pages/ReaderProfiles/ReaderSettingsPage.jsx",
+    "src/services/profileSwitcherCache.js",
+    "src/services/smartDistribution/distributionAudience.js",
+    "src/services/smartDistribution/distributionDelivery.js",
+    "src/services/smartDistribution/rankDistributionPool.js",
+    "tests/storyDistributionDelivery.test.mjs",
+    "tests/storyDistributionRanking.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}

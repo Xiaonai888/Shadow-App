@@ -1,0 +1,1201 @@
+{
+  "repository": "Xiaonai888/Shadow-Backend",
+  "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+  "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2",
+  "commits": [
+    {
+      "commit": "a332b615b780df24265ef93ad74bf6db02e4a950",
+      "paths": [
+        "tests/storyDistributionPoolCore.test.mjs"
+      ]
+    },
+    {
+      "commit": "db0f208f7de7dd17c676c67da1d8e97844bc6421",
+      "paths": [
+        ".github/workflows/story-distribution-test.yml"
+      ]
+    },
+    {
+      "commit": "4945030cd4d178c9994c70de01925158bfae7d5e",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "f5f7be8b4347b40c7ee5f3105214be58095a92a0",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "0fca4939a6f88a99bea98f1e7ec28e39c512190d",
+      "paths": [
+        "src/binance/INTEGRATION.md",
+        "src/binance/hostBridge.mjs",
+        "src/binance/hostBridge.test.mjs",
+        "src/binance/readCore.mjs"
+      ]
+    },
+    {
+      "commit": "2a2d57b0a299c1f6d014441cd32abc25f07e665d",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "5d5303e00074e95d36aafa76c7aa1b579a303481",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "d8318862ee87f8a1eaaab3a4c2479ec985406e9e",
+      "paths": [
+        "src/services/storyDistributionDailyCache.service.js"
+      ]
+    },
+    {
+      "commit": "fcc953b64289315eedca31ad22063e25a3213d74",
+      "paths": [
+        "src/services/storyDistributionLifecycle.service.js"
+      ]
+    },
+    {
+      "commit": "c8c356a45a00bbde3d29fe5b8bf5eb0cbe6e6e78",
+      "paths": [
+        "tests/storyDistributionLifecycle.test.mjs"
+      ]
+    },
+    {
+      "commit": "20f79f6290eb606e9899d634c49508d357bf7fcf",
+      "paths": [
+        "tests/storyDistributionDailyAnalysis.test.mjs"
+      ]
+    },
+    {
+      "commit": "42a6a44340902edeaf4b2aca88bae929347840d7",
+      "paths": [
+        "src/services/storyDistributionDailyAnalysis.service.js",
+        "src/services/storyDistributionDailyRunner.service.js",
+        "src/services/storyDistributionLifecycleWrite.service.js"
+      ]
+    },
+    {
+      "commit": "3a33abfb96d75e718c53cd8930fea3b932b6b096",
+      "paths": [
+        "sql/20261223_distribution_lifecycle_atomic_write.sql"
+      ]
+    },
+    {
+      "commit": "210f6886b24527dc474dfe75ce830499be2062dd",
+      "paths": [
+        "tests/storyDistributionLifecycleAtomic.test.mjs"
+      ]
+    },
+    {
+      "commit": "7d0ac7d5024bec2513b38b55398b180faee6b6a0",
+      "paths": [
+        ".github/workflows/fix-domutils.yml"
+      ]
+    },
+    {
+      "commit": "8791b9b9f9bdf5221b21ecc2fc33aeb97e74b691",
+      "paths": [
+        "src/services/storyDistributionAnalysisPage.service.js",
+        "src/services/storyDistributionAnalysisQuery.service.js"
+      ]
+    },
+    {
+      "commit": "72658b9c26e7944119d3f75258eaa8430e2abe25",
+      "paths": [
+        "src/controllers/adminDistributionDailyAnalysis.controller.js"
+      ]
+    },
+    {
+      "commit": "f1e4b8a7fa9178ae3ae26dc1167dbe99b7ddc160",
+      "paths": [
+        "tests/storyDistributionAnalysisPage.test.mjs"
+      ]
+    },
+    {
+      "commit": "2ab89727bdae2c819b58074d067ec08cb99dc23a",
+      "paths": [
+        "src/routes/adminRanking.routes.js"
+      ]
+    },
+    {
+      "commit": "b352dc746547465953f95bcf896f0e791302db29",
+      "paths": [
+        ".github/workflows/fix-domutils.yml"
+      ]
+    },
+    {
+      "commit": "e0ff6e03eaff73dfe7c6578e8123ecb278c951fb",
+      "paths": [
+        "src/services/storyDistributionCohort.service.js"
+      ]
+    },
+    {
+      "commit": "37eb71714f22cc0e305fa25279b1c3572b331dcd",
+      "paths": [
+        "sql/20261223_distribution_cohort_column.sql"
+      ]
+    },
+    {
+      "commit": "1d2c8aacbb90f457b70b0703219414abb9f9d503",
+      "paths": [
+        "tests/storyDistributionCohort.test.mjs"
+      ]
+    },
+    {
+      "commit": "0e36ff09d127149d9151f10600d0a9be354deda9",
+      "paths": [
+        "src/services/storyDistributionEventWrite.service.js"
+      ]
+    },
+    {
+      "commit": "1fc7b59985174a819e719bffb32b37528ec93db5",
+      "paths": [
+        ".github/workflows/fix-domutils.yml"
+      ]
+    },
+    {
+      "commit": "304259261c02c7755c5a6ba18b7b8f483ee036a4",
+      "paths": [
+        "package-lock.json",
+        "package.json"
+      ]
+    },
+    {
+      "commit": "9d0d06a1731853346665e47b7ebe56580f4ef5df",
+      "paths": [
+        "sql/20261223_distribution_cohort_baseline.sql"
+      ]
+    },
+    {
+      "commit": "df6c1d019a4ed23cc2191fee7e964788a331ffc3",
+      "paths": [
+        "sql/20261223_distribution_independent_baseline.sql"
+      ]
+    },
+    {
+      "commit": "468ccd972a14544ccafb4d76935eeacee567e70d",
+      "paths": [
+        "src/services/storyDistributionCohortPreview.service.js",
+        "src/services/storyDistributionCohortPreviewCache.service.js",
+        "src/services/storyDistributionCohortPreviewRead.service.js"
+      ]
+    },
+    {
+      "commit": "a2dbdd4d83924cd330ea12677a932b5dfd1baffa",
+      "paths": [
+        "tests/storyDistributionCohortPreview.test.mjs",
+        "tests/storyDistributionCohortPreviewCache.test.mjs"
+      ]
+    },
+    {
+      "commit": "b0ac80d6fa87a412ae89644025167579d237a832",
+      "paths": [
+        "src/controllers/adminDistributionDailyAnalysis.controller.js"
+      ]
+    },
+    {
+      "commit": "d8e93472f90ecc7a504354b900aedb4d88bde3ab",
+      "paths": [
+        "src/routes/adminRanking.routes.js"
+      ]
+    },
+    {
+      "commit": "6c8b46e9662424fa7590f2005071b544cf0f3c18",
+      "paths": [
+        ".github/workflows/binance-backend-test.yml"
+      ]
+    },
+    {
+      "commit": "84d064e2e6f2c4df06e5f2c8bfe0058a33ae3429",
+      "paths": [
+        "sql/20261223_distribution_daily_snapshot.sql",
+        "sql/20261223_distribution_daily_snapshot_schedule.sql"
+      ]
+    },
+    {
+      "commit": "60c63b5e278ad6976975d24a7ef82350bf0c5ddd",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "1e48ea60bf018e7dbc36506d659e60101719b42a",
+      "paths": [
+        "src/controllers/storyDistributionEvents.controller.js"
+      ]
+    },
+    {
+      "commit": "b334a9bb19ada477ce3d37f26a081d50ff96808c",
+      "paths": [
+        "src/services/storyDistributionPool.service.js"
+      ]
+    },
+    {
+      "commit": "aea066b617b248c52799e9fcfd77f5b3e2a9d8ff",
+      "paths": [
+        "src/services/smartDistribution/distributionDeliveryApi.js"
+      ]
+    },
+    {
+      "commit": "55515fc9de184913ef9a1590894401405cc8cc05",
+      "paths": [
+        ".github/workflows/binance-database-test.yml"
+      ]
+    },
+    {
+      "commit": "bceb08486508d9d0dc4a967553b6d23070d5b0b2",
+      "paths": [
+        "sql/20261223_distribution_independent_baseline.sql"
+      ]
+    },
+    {
+      "commit": "c1f7ae8446b46bb7d01bac6dfee3ad2970fad072",
+      "paths": [
+        "src/services/storyDistributionVerifiedExecution.service.js"
+      ]
+    },
+    {
+      "commit": "06e1f9d736d3d4a322fa3a1614aa1487b2651794",
+      "paths": [
+        "src/services/storyDistributionVerifiedBaseline.service.js",
+        "src/services/storyDistributionVerifiedPair.service.js",
+        "src/services/storyDistributionVerifiedRead.service.js",
+        "src/services/storyDistributionVerifiedSample.service.js"
+      ]
+    },
+    {
+      "commit": "6375c74a77eba675cc501a7072c3c157a630f170",
+      "paths": [
+        "tests/storyDistributionVerifiedPair.test.mjs"
+      ]
+    },
+    {
+      "commit": "06c129b7ae00b88c5547c44c0537053c0c4be2b8",
+      "paths": [
+        "src/services/storyDistributionVerifiedRead.service.js"
+      ]
+    },
+    {
+      "commit": "8ff25932c72ce2bf612396f7439eb276d88077bf",
+      "paths": [
+        "src/services/storyDistributionLifecycleDailyJob.service.js"
+      ]
+    },
+    {
+      "commit": "3f9f0ae1020eca779214ba4f65c2bdc82acddd33",
+      "paths": [
+        "src/services/storyDistributionJobLease.service.js",
+        "src/services/storyDistributionJobLeaseCore.service.js"
+      ]
+    },
+    {
+      "commit": "c754804b518edcd22711367300cc54e590f2e939",
+      "paths": [
+        "tests/storyDistributionJobLease.test.mjs"
+      ]
+    },
+    {
+      "commit": "4744c1eaeb31f6fe7e5205bd6863f59c021a4736",
+      "paths": [
+        "sql/20261223_distribution_job_lease.sql",
+        "sql/20261223_distribution_job_runs.sql"
+      ]
+    },
+    {
+      "commit": "80092bd45af5fc8cb0ed521fedfc451e57eb2b27",
+      "paths": [
+        "src/binance/hostBridge.test.mjs",
+        "src/binance/readCore.mjs"
+      ]
+    },
+    {
+      "commit": "f6a5ee696ed0c1d3258afbf0b1bebe292f10c7ee",
+      "paths": [
+        ".github/workflows/binance-database-test.yml"
+      ]
+    },
+    {
+      "commit": "8a1d9ba47ac57b0ae1fe16e4b711e49ae70eb453",
+      "paths": [
+        "sql/059_binance_read_gateway.sql",
+        "sql/059_verify_gateway.sql"
+      ]
+    },
+    {
+      "commit": "f4421eb83519acb7be3b9a44ef8e04188017fb70",
+      "paths": [
+        "src/services/storyDistributionLifecycleScheduler.service.js"
+      ]
+    },
+    {
+      "commit": "6012fa2083a5de1bd26117482e9409e87d59bc97",
+      "paths": [
+        "sql/20261223_distribution_job_retention.sql"
+      ]
+    },
+    {
+      "commit": "d90a8828242c00d51613ddae7ae241b4c7a18d18",
+      "paths": [
+        "src/binance/accountManager.mjs",
+        "src/binance/accountManager.test.mjs",
+        "src/binance/accountStore.mjs",
+        "src/binance/accountVault.mjs"
+      ]
+    },
+    {
+      "commit": "5126f0329bd27372aa1dc9103787ddc87aaaafb4",
+      "paths": [
+        "sql/060_binance_accounts.sql"
+      ]
+    },
+    {
+      "commit": "ee5d6d716b7a6412b7e2f208e0ac7826819c08eb",
+      "paths": [
+        "sql/20261223_distribution_cohort_baseline.sql",
+        "sql/20261223_distribution_daily_snapshot_schedule.sql",
+        "sql/20261223_distribution_independent_baseline.sql"
+      ]
+    },
+    {
+      "commit": "5c15ca64e0fc4ac95096056d45a1d8d6bbccdb83",
+      "paths": [
+        "src/services/storyDistributionVerifiedExecution.service.js"
+      ]
+    },
+    {
+      "commit": "32bbbd1f533d0aec6b58d7c12358321363299792",
+      "paths": [
+        "tests/storyDistributionObservedSafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "92ec8b67a6688ca2cc2c18ef316b9ed416a07767",
+      "paths": [
+        "src/binance/accountApi.mjs",
+        "src/binance/accountApi.test.mjs",
+        "src/binance/demoAccountProbe.mjs",
+        "src/binance/hostBridge.mjs"
+      ]
+    },
+    {
+      "commit": "331c7b45fcaa137dbc65ffc2712ef918158025ad",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "eeeea86c2719b0dcc2d73401b67e39c975ef58bf",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "2d471893f059f5dd07005d0d926f385a2595ef12",
+      "paths": [
+        "src/binance/accountApi.mjs",
+        "src/binance/accountStore.mjs",
+        "src/binance/activeAccount.mjs"
+      ]
+    },
+    {
+      "commit": "052dcc865f6d44d2328ed28170b410369ac702bc",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "e27e34e34703fec7b436f56255fcb125f59d2263",
+      "paths": [
+        "sql/063_active_account.sql"
+      ]
+    },
+    {
+      "commit": "42173620f60998e5330456f73fb3e18234deaeaf",
+      "paths": [
+        "src/binance/activeRead.test.mjs",
+        "src/binance/hostBridge.mjs"
+      ]
+    },
+    {
+      "commit": "269f3cb314a234f4a838419ddb3fc6b35934e670",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "7e7eca126f9b670a9a7f4b389ddc0a353c80044a",
+      "paths": [
+        "tests/storyDistributionDailyCache.test.mjs"
+      ]
+    },
+    {
+      "commit": "5330b887c4b302f3d99256243f21d0fe2137faae",
+      "paths": [
+        "src/binance/demoRuntimeProbe.mjs",
+        "src/binance/demoRuntimeSafety.mjs",
+        "src/binance/demoRuntimeSafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "b4edb7ee79b3890047e7e3308ce5a721828d5307",
+      "paths": [
+        "src/binance/runtimeApi.mjs",
+        "src/binance/runtimeApi.test.mjs"
+      ]
+    },
+    {
+      "commit": "cfe3c3f2b3af22634e1081a2e1bfeb5edbff1f49",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "1a3c4893e28817bdef95b6e5f602e72e38fdf542",
+      "paths": [
+        "src/binance/orderIntent.mjs",
+        "src/binance/orderReservationStore.mjs",
+        "src/binance/orderSafety.mjs",
+        "src/binance/orderSafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "a529a82dbd67bf2577f1433f2ba7f3c76b02695a",
+      "paths": [
+        "sql/069_order_reservations.sql"
+      ]
+    },
+    {
+      "commit": "231e65f5c01ec7ac971fbc9e7518db904b7ed57e",
+      "paths": [
+        "src/binance/orderRecovery.mjs",
+        "src/binance/orderRecovery.test.mjs",
+        "src/binance/orderRecoveryStore.mjs",
+        "src/binance/orderStatusProbe.mjs"
+      ]
+    },
+    {
+      "commit": "aed704d92e4033bf4f9d460c17293e010bcf7603",
+      "paths": [
+        "sql/070_order_recovery.sql"
+      ]
+    },
+    {
+      "commit": "fd8298df3cf901b87c6258ae15afeda76cafb075",
+      "paths": [
+        "src/binance/fillAccounting.mjs",
+        "src/binance/fillAccounting.test.mjs",
+        "src/binance/fillProbe.mjs",
+        "src/binance/fillReconciliation.mjs"
+      ]
+    },
+    {
+      "commit": "20b45ceba34f6347cf48ac92f84e6efaab2b90d7",
+      "paths": [
+        "sql/071_fill_accounting.sql"
+      ]
+    },
+    {
+      "commit": "49b167f2ec69bc7c187dc9b8d18c8e71266e1f96",
+      "paths": [
+        "src/binance/positionAccounting.mjs",
+        "src/binance/positionAccounting.test.mjs",
+        "src/binance/positionDecimal.mjs",
+        "src/binance/positionReplay.mjs"
+      ]
+    },
+    {
+      "commit": "dcc7fb6d5f62fc45a9f73dff57065154239d4193",
+      "paths": [
+        "src/binance/positionEventIngest.mjs",
+        "src/binance/positionLedger.test.mjs",
+        "src/binance/positionLedgerChecks.mjs",
+        "src/binance/positionReportStore.mjs"
+      ]
+    },
+    {
+      "commit": "ef2ead2417e02d95fd83c5d6dae973b4a579dfc5",
+      "paths": [
+        "sql/073_position_ledger.sql"
+      ]
+    },
+    {
+      "commit": "476314e8d49011a49224a8d091c0cd2ea41ed310",
+      "paths": [
+        "src/binance/positionOrderVerifier.mjs",
+        "src/binance/positionOrderVerifier.test.mjs"
+      ]
+    },
+    {
+      "commit": "dbb09e94e0df7186a9b3c8c64e6d190008b97254",
+      "paths": [
+        "sql/074_position_verification.sql"
+      ]
+    },
+    {
+      "commit": "3fa610a27adc6bcc7fe85194885e0519cfdecf5d",
+      "paths": [
+        "src/binance/verifiedOrderRelease.mjs",
+        "src/binance/verifiedOrderRelease.test.mjs"
+      ]
+    },
+    {
+      "commit": "fdd64e252a19e3a5146001a56c962df081ed2c8c",
+      "paths": [
+        "sql/075_verified_order_release.sql"
+      ]
+    },
+    {
+      "commit": "7bcb75d1fcfd954a86ccddd2f19dbdb21f61c2d9",
+      "paths": [
+        "src/binance/centralRecovery.mjs",
+        "src/binance/centralRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "8c56a29964e4e0f74a400979611ebd8ced7222cc",
+      "paths": [
+        "src/binance/sharedRecovery.mjs",
+        "src/binance/sharedRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "2e2c93a03db810e501b483ae2e33cbabbad7ea18",
+      "paths": [
+        "src/binance/RECOVERY_RUNTIME_INTEGRATION.md",
+        "src/binance/recoveryCredentials.mjs",
+        "src/binance/recoveryMarket.mjs",
+        "src/binance/recoveryRuntime.mjs",
+        "src/binance/recoveryRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "59133cbfba846611db28606fa6247b3bdb8c2899",
+      "paths": [
+        "src/binance/ORDER_SECURITY_GUARDS.md"
+      ]
+    },
+    {
+      "commit": "acdbb3b7a35fdd69f41529f1763150ec32bba55a",
+      "paths": [
+        "sql/079_order_security_guards.sql",
+        "sql/079_verify_order_security_guards.sql"
+      ]
+    },
+    {
+      "commit": "5b1e6c6eb9e06f256ad7535a651a8148d4ab24a9",
+      "paths": [
+        "src/binance/recoveryAction.mjs",
+        "src/binance/recoveryAction.test.mjs",
+        "src/binance/recoveryRequestGuard.mjs",
+        "src/binance/recoveryRequestGuard.test.mjs"
+      ]
+    },
+    {
+      "commit": "553cc53cde78e5a36240a75cbfb18ff705bb820d",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "7ec0678aa3f5f80efc3896c4b27f10af7dc260ae",
+      "paths": [
+        ".github/workflows/binance-final-verification.yml"
+      ]
+    },
+    {
+      "commit": "1386fb22b97c7962d73d71c30eb9e49c6918116e",
+      "paths": [
+        "sql/081_verify_binance_runtime.sql"
+      ]
+    },
+    {
+      "commit": "fd4d9fee651dd965888ebcf31982e8281ba28ef5",
+      "paths": [
+        "src/binance/FINAL_VERIFICATION.md"
+      ]
+    },
+    {
+      "commit": "290bea1cc3f6418af8727eaafeb3a4aae53d397c",
+      "paths": [
+        "src/binance/workerTick.mjs",
+        "src/binance/workerTick.test.mjs"
+      ]
+    },
+    {
+      "commit": "1618b396a28ecab7b1167cf0ea5aaa2f494eba7c",
+      "paths": [
+        "src/routes/binanceRuntimeWorker.routes.js"
+      ]
+    },
+    {
+      "commit": "a633de5436411efd2eb5e01da372aa9bac90c234",
+      "paths": [
+        "src/binance/hostBridge.test.mjs"
+      ]
+    },
+    {
+      "commit": "bb8f7b213e42dcf1e7224d3dedfae058c8cd9579",
+      "paths": [
+        "server.js"
+      ]
+    },
+    {
+      "commit": "8bfc36be369e5a58466aa74aa455bc9e04c2fa0f",
+      "paths": [
+        "src/binance/DEMO_ORDER_EXECUTION.md",
+        "src/binance/demoOrderExecution.mjs",
+        "src/binance/demoOrderExecution.test.mjs",
+        "src/binance/demoOrderSubmit.mjs",
+        "src/binance/demoOrderSubmit.test.mjs"
+      ]
+    },
+    {
+      "commit": "318c73e4870eb068227dab383ad2208765651945",
+      "paths": [
+        "App.tsx",
+        "app.json",
+        "eas.json",
+        "src/updates/AutoUpdateGate.tsx"
+      ]
+    },
+    {
+      "commit": "261c3ecdb8e1cbb2e36c9e16cdb91c877dc4e30e",
+      "paths": [
+        "App.tsx"
+      ]
+    },
+    {
+      "commit": "a4cfcbd4efe8f0417ac85ba5ebc354fd74e456d3",
+      "paths": [
+        "app.json"
+      ]
+    },
+    {
+      "commit": "9342e4c9d33711a901c7397e0fe141828db0cd40",
+      "paths": [
+        "eas.json"
+      ]
+    },
+    {
+      "commit": "b911ab7519993d3a52cad59a8cfa15f7426da238",
+      "paths": [
+        "src/updates/AutoUpdateGate.tsx"
+      ]
+    },
+    {
+      "commit": "386caf14ced061867ec01d56fa0bdd24343fa0b2",
+      "paths": [
+        "src/binance/DEMO_RISK_POLICY.md",
+        "src/binance/demoRiskPolicy.mjs",
+        "src/binance/demoRiskPolicy.test.mjs",
+        "src/binance/guardedDemoExecution.mjs",
+        "src/binance/guardedDemoExecution.test.mjs"
+      ]
+    },
+    {
+      "commit": "54a346cba054a51d6eff371ad028457abca30dd5",
+      "paths": [
+        "src/binance/DEMO_RISK_DATA.md",
+        "src/binance/demoBalanceData.mjs",
+        "src/binance/demoMarketData.mjs",
+        "src/binance/demoRiskData.test.mjs",
+        "src/binance/demoRiskSnapshot.mjs"
+      ]
+    },
+    {
+      "commit": "9a355bf42c7f1f5af9cf418ab26311df04958e66",
+      "paths": [
+        "src/binance/DEMO_RISK_STATE.md",
+        "src/binance/demoPositionProvider.mjs",
+        "src/binance/demoRiskState.mjs",
+        "src/binance/demoRiskState.test.mjs"
+      ]
+    },
+    {
+      "commit": "64be0a2b47db4cb06db454e4d69b03a93ec629c9",
+      "paths": [
+        "sql/085_demo_risk_state.sql"
+      ]
+    },
+    {
+      "commit": "09fc0ab80876c7c94193668f6b5e47724166b77c",
+      "paths": [
+        "src/binance/DEMO_ATOMIC_CONTROL.md",
+        "src/binance/demoAtomicControl.test.mjs",
+        "src/binance/demoAtomicStore.mjs",
+        "src/binance/demoControlStore.mjs"
+      ]
+    },
+    {
+      "commit": "9caab524422f2ee8aa5e12c35dc61293af89236f",
+      "paths": [
+        "sql/086_demo_atomic_control.sql"
+      ]
+    },
+    {
+      "commit": "25297196f9a514341cb4b1a815a96193ba140ddb",
+      "paths": [
+        "src/services/telegramPromotion/khmerCaptionsV2.service.js"
+      ]
+    },
+    {
+      "commit": "41d6e362badf7fea93ce240bca2b784f9e1ab1ca",
+      "paths": [
+        "src/services/telegramPromotion/khmerCaptionsV2.service.js"
+      ]
+    },
+    {
+      "commit": "37ecd8d4ebcc667b2c8b380eedaccc3ba6eebec9",
+      "paths": [
+        "src/binance/DEMO_TRADING_RUNTIME.md",
+        "src/binance/demoTradingPolicy.mjs",
+        "src/binance/demoTradingPolicy.test.mjs",
+        "src/binance/demoTradingRuntime.mjs",
+        "src/binance/demoTradingRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "852a274f795a50e28d0f447e37e4b59c011d0e32",
+      "paths": []
+    },
+    {
+      "commit": "0b415d9d7c732260f7a001640e36efe037cf742c",
+      "paths": [
+        "src/binance/DEMO_WORKER_COORDINATOR.md",
+        "src/binance/demoWorkerCoordinator.mjs",
+        "src/binance/demoWorkerCoordinator.test.mjs"
+      ]
+    },
+    {
+      "commit": "e88eccb4943cf22877b64270e83df50d982597c9",
+      "paths": [
+        "src/binance/DEMO_WORKER_CLAIM.md",
+        "src/binance/demoWorkerClaim.mjs",
+        "src/binance/demoWorkerClaim.test.mjs",
+        "src/binance/durableDemoPreview.mjs"
+      ]
+    },
+    {
+      "commit": "b43808c89412aaa8a3d9fbe2f274772af0f374eb",
+      "paths": [
+        "sql/089_demo_worker_claim.sql"
+      ]
+    },
+    {
+      "commit": "609c838b75cf85fb1eda9e0689212e60bafc1475",
+      "paths": [
+        "src/binance/decisionEngine/core/decimal.mjs",
+        "src/binance/decisionEngine/core/freshness.mjs",
+        "src/binance/decisionEngine/indicators/series.mjs",
+        "src/binance/decisionEngine/indicators/trend.mjs",
+        "src/binance/decisionEngine/market/marketTypes.mjs"
+      ]
+    },
+    {
+      "commit": "3ec7d360a96b7a91b58f4f1fefa1eb11451852f9",
+      "paths": [
+        "src/binance/decisionEngine/indicators/momentum.mjs",
+        "src/binance/decisionEngine/indicators/volatility.mjs",
+        "src/binance/decisionEngine/intelligence/liquidity.mjs",
+        "src/binance/decisionEngine/intelligence/marketFeatures.mjs",
+        "src/binance/decisionEngine/intelligence/regime.mjs"
+      ]
+    },
+    {
+      "commit": "9864967f54254467e15b51e661cb119ae63189a0",
+      "paths": [
+        "src/binance/decisionEngine/intelligence/marketIntelligence.mjs",
+        "src/binance/decisionEngine/market/candleStore.mjs",
+        "src/binance/decisionEngine/market/marketState.mjs",
+        "src/binance/decisionEngine/market/quoteStore.mjs",
+        "src/binance/decisionEngine/strategies/momentumStrategy.mjs"
+      ]
+    },
+    {
+      "commit": "81df1f9826cb167852b7ec36c4d8d983738d51d3",
+      "paths": [
+        "src/binance/decisionEngine/risk/capitalLimits.mjs",
+        "src/binance/decisionEngine/risk/riskConfig.mjs",
+        "src/binance/decisionEngine/strategies/signalEngine.mjs",
+        "src/binance/decisionEngine/strategies/strategyConfig.mjs",
+        "src/binance/decisionEngine/strategies/strategySelector.mjs"
+      ]
+    },
+    {
+      "commit": "fc4c1d79083129513107bada40ea5f37ec73b321",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "a435f766cd335a9a4a0cd38d113e1e193f4cda26",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.css"
+      ]
+    },
+    {
+      "commit": "2c2f5e653d432d0becb2adab9c36739317c7e72e",
+      "paths": [
+        "src/binance/decisionEngine/core/decisionPipeline.mjs",
+        "src/binance/decisionEngine/core/decisionPipeline.test.mjs",
+        "src/binance/decisionEngine/risk/protectivePlan.mjs",
+        "src/binance/decisionEngine/risk/riskEngine.mjs",
+        "src/binance/decisionEngine/risk/tradeCosts.mjs"
+      ]
+    },
+    {
+      "commit": "64b1803932cde9f0bd27e765333267980ccd99f8",
+      "paths": [
+        "src/telegramWithdrawal/telegramIdentity.js"
+      ]
+    },
+    {
+      "commit": "ad29dd1b787330b8754a013534bc69ae431f2537",
+      "paths": [
+        "tests/telegramWithdrawalIdentity.test.mjs"
+      ]
+    },
+    {
+      "commit": "603e772af38e070670e01ba3e4adb9f65b303b2d",
+      "paths": [
+        "src/telegramWithdrawal/receiptImage.js"
+      ]
+    },
+    {
+      "commit": "874c90bee50c36e3706a5efb0791ee953d3ecdd7",
+      "paths": [
+        "tests/telegramWithdrawalReceipt.test.mjs"
+      ]
+    },
+    {
+      "commit": "301fb255ca8bda142bbd9a2ca3abb29608755636",
+      "paths": [
+        "src/telegramWithdrawal/nativeQr.js",
+        "src/telegramWithdrawal/qrDelivery.js"
+      ]
+    },
+    {
+      "commit": "2b5072d5dcd23ba5ff70b38862c94385acf012c0",
+      "paths": [
+        "scripts/install-withdrawal-native-photo.mjs"
+      ]
+    },
+    {
+      "commit": "fa309301ade0e848faae2dcb63f5133ad83fca7c",
+      "paths": [
+        "tests/telegramWithdrawalNativeQr.test.mjs"
+      ]
+    },
+    {
+      "commit": "db4d6b837ab9b069613481cfee5d48bea8daa62e",
+      "paths": [
+        "src/binance/decisionEngine/verification/decisionFixtures.mjs",
+        "src/binance/decisionEngine/verification/dependencyAudit.mjs",
+        "src/binance/decisionEngine/verification/dependencyAudit.test.mjs",
+        "src/binance/decisionEngine/verification/pipelineControls.test.mjs",
+        "src/binance/decisionEngine/verification/riskBoundaries.test.mjs"
+      ]
+    },
+    {
+      "commit": "26856613904e976e0cd152e32c804de7261eeb9a",
+      "paths": [
+        "src/telegramWithdrawal/miniAppClient.js",
+        "src/telegramWithdrawal/miniAppPage.js",
+        "src/telegramWithdrawal/miniAppShell.routes.js",
+        "src/telegramWithdrawal/miniAppStart.js"
+      ]
+    },
+    {
+      "commit": "e1fd34490693f2998aa6f09229771ef64adf3e5e",
+      "paths": [
+        "tests/telegramWithdrawalMiniApp.test.mjs"
+      ]
+    },
+    {
+      "commit": "3a817dcd9d128cc979d30e87d9a26ff50e781ef0",
+      "paths": [
+        "src/telegramWithdrawal/reportActions.js",
+        "src/telegramWithdrawal/requestScope.js"
+      ]
+    },
+    {
+      "commit": "453b478885e19c532550c0a5dd86548eec739e67",
+      "paths": [
+        "tests/telegramWithdrawalReportActions.test.mjs",
+        "tests/telegramWithdrawalRequestScope.test.mjs"
+      ]
+    },
+    {
+      "commit": "25db255201bf6c0c0547852cfa9a72bd56cfaf00",
+      "paths": [
+        "src/telegramWithdrawal/miniAppClient.js",
+        "src/telegramWithdrawal/miniAppShell.routes.js",
+        "src/telegramWithdrawal/paymentView.js",
+        "src/telegramWithdrawal/receiptImage.js",
+        "src/telegramWithdrawal/secureApi.routes.js"
+      ]
+    },
+    {
+      "commit": "62ec3beddd792cb0533c09988d44b9c6ba2358d5",
+      "paths": [
+        "scripts/apply-telegram-withdrawal-integration.mjs",
+        "scripts/refresh-withdrawal-telegram-buttons.mjs"
+      ]
+    },
+    {
+      "commit": "710e1535b7406795e88c2f965d0adbabd2b73b4f",
+      "paths": [
+        "src/telegramWithdrawal/reportActions.js"
+      ]
+    },
+    {
+      "commit": "dfe163896848f32d74bc4a8d53076b2ab8939030",
+      "paths": [
+        "tests/telegramWithdrawalIntegration.test.mjs"
+      ]
+    },
+    {
+      "commit": "fa267c72dbecc9da28114c8120f8f99ee0c124d2",
+      "paths": [
+        ".github/workflows/telegram-withdrawal-integration.yml"
+      ]
+    }
+  ],
+  "declarations": [],
+  "unclassifiedPaths": [
+    ".github/workflows/binance-backend-test.yml",
+    ".github/workflows/binance-database-test.yml",
+    ".github/workflows/binance-final-verification.yml",
+    ".github/workflows/fix-domutils.yml",
+    ".github/workflows/story-distribution-test.yml",
+    ".github/workflows/telegram-withdrawal-integration.yml",
+    "App.tsx",
+    "app.json",
+    "eas.json",
+    "package-lock.json",
+    "package.json",
+    "scripts/apply-telegram-withdrawal-integration.mjs",
+    "scripts/install-withdrawal-native-photo.mjs",
+    "scripts/refresh-withdrawal-telegram-buttons.mjs",
+    "server.js",
+    "sql/059_binance_read_gateway.sql",
+    "sql/059_verify_gateway.sql",
+    "sql/060_binance_accounts.sql",
+    "sql/063_active_account.sql",
+    "sql/069_order_reservations.sql",
+    "sql/070_order_recovery.sql",
+    "sql/071_fill_accounting.sql",
+    "sql/073_position_ledger.sql",
+    "sql/074_position_verification.sql",
+    "sql/075_verified_order_release.sql",
+    "sql/079_order_security_guards.sql",
+    "sql/079_verify_order_security_guards.sql",
+    "sql/081_verify_binance_runtime.sql",
+    "sql/085_demo_risk_state.sql",
+    "sql/086_demo_atomic_control.sql",
+    "sql/089_demo_worker_claim.sql",
+    "sql/20261223_distribution_cohort_baseline.sql",
+    "sql/20261223_distribution_cohort_column.sql",
+    "sql/20261223_distribution_daily_snapshot.sql",
+    "sql/20261223_distribution_daily_snapshot_schedule.sql",
+    "sql/20261223_distribution_independent_baseline.sql",
+    "sql/20261223_distribution_job_lease.sql",
+    "sql/20261223_distribution_job_retention.sql",
+    "sql/20261223_distribution_job_runs.sql",
+    "sql/20261223_distribution_lifecycle_atomic_write.sql",
+    "src/binance/DEMO_ATOMIC_CONTROL.md",
+    "src/binance/DEMO_ORDER_EXECUTION.md",
+    "src/binance/DEMO_RISK_DATA.md",
+    "src/binance/DEMO_RISK_POLICY.md",
+    "src/binance/DEMO_RISK_STATE.md",
+    "src/binance/DEMO_TRADING_RUNTIME.md",
+    "src/binance/DEMO_WORKER_CLAIM.md",
+    "src/binance/DEMO_WORKER_COORDINATOR.md",
+    "src/binance/FINAL_VERIFICATION.md",
+    "src/binance/INTEGRATION.md",
+    "src/binance/ORDER_SECURITY_GUARDS.md",
+    "src/binance/RECOVERY_RUNTIME_INTEGRATION.md",
+    "src/binance/accountApi.mjs",
+    "src/binance/accountApi.test.mjs",
+    "src/binance/accountManager.mjs",
+    "src/binance/accountManager.test.mjs",
+    "src/binance/accountStore.mjs",
+    "src/binance/accountVault.mjs",
+    "src/binance/activeAccount.mjs",
+    "src/binance/activeRead.test.mjs",
+    "src/binance/centralRecovery.mjs",
+    "src/binance/centralRecovery.test.mjs",
+    "src/binance/decisionEngine/core/decimal.mjs",
+    "src/binance/decisionEngine/core/decisionPipeline.mjs",
+    "src/binance/decisionEngine/core/decisionPipeline.test.mjs",
+    "src/binance/decisionEngine/core/freshness.mjs",
+    "src/binance/decisionEngine/indicators/momentum.mjs",
+    "src/binance/decisionEngine/indicators/series.mjs",
+    "src/binance/decisionEngine/indicators/trend.mjs",
+    "src/binance/decisionEngine/indicators/volatility.mjs",
+    "src/binance/decisionEngine/intelligence/liquidity.mjs",
+    "src/binance/decisionEngine/intelligence/marketFeatures.mjs",
+    "src/binance/decisionEngine/intelligence/marketIntelligence.mjs",
+    "src/binance/decisionEngine/intelligence/regime.mjs",
+    "src/binance/decisionEngine/market/candleStore.mjs",
+    "src/binance/decisionEngine/market/marketState.mjs",
+    "src/binance/decisionEngine/market/marketTypes.mjs",
+    "src/binance/decisionEngine/market/quoteStore.mjs",
+    "src/binance/decisionEngine/risk/capitalLimits.mjs",
+    "src/binance/decisionEngine/risk/protectivePlan.mjs",
+    "src/binance/decisionEngine/risk/riskConfig.mjs",
+    "src/binance/decisionEngine/risk/riskEngine.mjs",
+    "src/binance/decisionEngine/risk/tradeCosts.mjs",
+    "src/binance/decisionEngine/strategies/momentumStrategy.mjs",
+    "src/binance/decisionEngine/strategies/signalEngine.mjs",
+    "src/binance/decisionEngine/strategies/strategyConfig.mjs",
+    "src/binance/decisionEngine/strategies/strategySelector.mjs",
+    "src/binance/decisionEngine/verification/decisionFixtures.mjs",
+    "src/binance/decisionEngine/verification/dependencyAudit.mjs",
+    "src/binance/decisionEngine/verification/dependencyAudit.test.mjs",
+    "src/binance/decisionEngine/verification/pipelineControls.test.mjs",
+    "src/binance/decisionEngine/verification/riskBoundaries.test.mjs",
+    "src/binance/demoAccountProbe.mjs",
+    "src/binance/demoAtomicControl.test.mjs",
+    "src/binance/demoAtomicStore.mjs",
+    "src/binance/demoBalanceData.mjs",
+    "src/binance/demoControlStore.mjs",
+    "src/binance/demoMarketData.mjs",
+    "src/binance/demoOrderExecution.mjs",
+    "src/binance/demoOrderExecution.test.mjs",
+    "src/binance/demoOrderSubmit.mjs",
+    "src/binance/demoOrderSubmit.test.mjs",
+    "src/binance/demoPositionProvider.mjs",
+    "src/binance/demoRiskData.test.mjs",
+    "src/binance/demoRiskPolicy.mjs",
+    "src/binance/demoRiskPolicy.test.mjs",
+    "src/binance/demoRiskSnapshot.mjs",
+    "src/binance/demoRiskState.mjs",
+    "src/binance/demoRiskState.test.mjs",
+    "src/binance/demoRuntimeProbe.mjs",
+    "src/binance/demoRuntimeSafety.mjs",
+    "src/binance/demoRuntimeSafety.test.mjs",
+    "src/binance/demoTradingPolicy.mjs",
+    "src/binance/demoTradingPolicy.test.mjs",
+    "src/binance/demoTradingRuntime.mjs",
+    "src/binance/demoTradingRuntime.test.mjs",
+    "src/binance/demoWorkerClaim.mjs",
+    "src/binance/demoWorkerClaim.test.mjs",
+    "src/binance/demoWorkerCoordinator.mjs",
+    "src/binance/demoWorkerCoordinator.test.mjs",
+    "src/binance/durableDemoPreview.mjs",
+    "src/binance/fillAccounting.mjs",
+    "src/binance/fillAccounting.test.mjs",
+    "src/binance/fillProbe.mjs",
+    "src/binance/fillReconciliation.mjs",
+    "src/binance/guardedDemoExecution.mjs",
+    "src/binance/guardedDemoExecution.test.mjs",
+    "src/binance/hostBridge.mjs",
+    "src/binance/hostBridge.test.mjs",
+    "src/binance/orderIntent.mjs",
+    "src/binance/orderRecovery.mjs",
+    "src/binance/orderRecovery.test.mjs",
+    "src/binance/orderRecoveryStore.mjs",
+    "src/binance/orderReservationStore.mjs",
+    "src/binance/orderSafety.mjs",
+    "src/binance/orderSafety.test.mjs",
+    "src/binance/orderStatusProbe.mjs",
+    "src/binance/positionAccounting.mjs",
+    "src/binance/positionAccounting.test.mjs",
+    "src/binance/positionDecimal.mjs",
+    "src/binance/positionEventIngest.mjs",
+    "src/binance/positionLedger.test.mjs",
+    "src/binance/positionLedgerChecks.mjs",
+    "src/binance/positionOrderVerifier.mjs",
+    "src/binance/positionOrderVerifier.test.mjs",
+    "src/binance/positionReplay.mjs",
+    "src/binance/positionReportStore.mjs",
+    "src/binance/readCore.mjs",
+    "src/binance/recoveryAction.mjs",
+    "src/binance/recoveryAction.test.mjs",
+    "src/binance/recoveryCredentials.mjs",
+    "src/binance/recoveryMarket.mjs",
+    "src/binance/recoveryRequestGuard.mjs",
+    "src/binance/recoveryRequestGuard.test.mjs",
+    "src/binance/recoveryRuntime.mjs",
+    "src/binance/recoveryRuntime.test.mjs",
+    "src/binance/runtimeApi.mjs",
+    "src/binance/runtimeApi.test.mjs",
+    "src/binance/sharedRecovery.mjs",
+    "src/binance/sharedRecovery.test.mjs",
+    "src/binance/verifiedOrderRelease.mjs",
+    "src/binance/verifiedOrderRelease.test.mjs",
+    "src/binance/workerTick.mjs",
+    "src/binance/workerTick.test.mjs",
+    "src/controllers/adminDistributionDailyAnalysis.controller.js",
+    "src/controllers/storyDistributionEvents.controller.js",
+    "src/routes/adminBinance.routes.js",
+    "src/routes/adminRanking.routes.js",
+    "src/routes/binanceRuntimeWorker.routes.js",
+    "src/services/smartDistribution/distributionDeliveryApi.js",
+    "src/services/storyDistributionAnalysisPage.service.js",
+    "src/services/storyDistributionAnalysisQuery.service.js",
+    "src/services/storyDistributionCohort.service.js",
+    "src/services/storyDistributionCohortPreview.service.js",
+    "src/services/storyDistributionCohortPreviewCache.service.js",
+    "src/services/storyDistributionCohortPreviewRead.service.js",
+    "src/services/storyDistributionDailyAnalysis.service.js",
+    "src/services/storyDistributionDailyCache.service.js",
+    "src/services/storyDistributionDailyRunner.service.js",
+    "src/services/storyDistributionEventWrite.service.js",
+    "src/services/storyDistributionJobLease.service.js",
+    "src/services/storyDistributionJobLeaseCore.service.js",
+    "src/services/storyDistributionLifecycle.service.js",
+    "src/services/storyDistributionLifecycleDailyJob.service.js",
+    "src/services/storyDistributionLifecycleScheduler.service.js",
+    "src/services/storyDistributionLifecycleWrite.service.js",
+    "src/services/storyDistributionPool.service.js",
+    "src/services/storyDistributionVerifiedBaseline.service.js",
+    "src/services/storyDistributionVerifiedExecution.service.js",
+    "src/services/storyDistributionVerifiedPair.service.js",
+    "src/services/storyDistributionVerifiedRead.service.js",
+    "src/services/storyDistributionVerifiedSample.service.js",
+    "src/services/telegramPromotion/khmerCaptionsV2.service.js",
+    "src/telegramWithdrawal/miniAppClient.js",
+    "src/telegramWithdrawal/miniAppPage.js",
+    "src/telegramWithdrawal/miniAppShell.routes.js",
+    "src/telegramWithdrawal/miniAppStart.js",
+    "src/telegramWithdrawal/nativeQr.js",
+    "src/telegramWithdrawal/paymentView.css",
+    "src/telegramWithdrawal/paymentView.js",
+    "src/telegramWithdrawal/qrDelivery.js",
+    "src/telegramWithdrawal/receiptImage.js",
+    "src/telegramWithdrawal/reportActions.js",
+    "src/telegramWithdrawal/requestScope.js",
+    "src/telegramWithdrawal/secureApi.routes.js",
+    "src/telegramWithdrawal/telegramIdentity.js",
+    "src/updates/AutoUpdateGate.tsx",
+    "tests/storyDistributionAnalysisPage.test.mjs",
+    "tests/storyDistributionCohort.test.mjs",
+    "tests/storyDistributionCohortPreview.test.mjs",
+    "tests/storyDistributionCohortPreviewCache.test.mjs",
+    "tests/storyDistributionDailyAnalysis.test.mjs",
+    "tests/storyDistributionDailyCache.test.mjs",
+    "tests/storyDistributionJobLease.test.mjs",
+    "tests/storyDistributionLifecycle.test.mjs",
+    "tests/storyDistributionLifecycleAtomic.test.mjs",
+    "tests/storyDistributionObservedSafety.test.mjs",
+    "tests/storyDistributionPoolCore.test.mjs",
+    "tests/storyDistributionVerifiedPair.test.mjs",
+    "tests/telegramWithdrawalIdentity.test.mjs",
+    "tests/telegramWithdrawalIntegration.test.mjs",
+    "tests/telegramWithdrawalMiniApp.test.mjs",
+    "tests/telegramWithdrawalNativeQr.test.mjs",
+    "tests/telegramWithdrawalReceipt.test.mjs",
+    "tests/telegramWithdrawalReportActions.test.mjs",
+    "tests/telegramWithdrawalRequestScope.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}

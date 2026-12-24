@@ -38,6 +38,66 @@
       ]
     },
     {
+      "id": "00cc3621e80186f18f900a7eefdcdbde7b861c5629558a2153232cadf33add3b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoOrderExecution.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "01a55610c4c0aa836f5f17f86a13f75fc7fbf591c03c739b359f0d9ba8cf888d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryRequestGuard.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "02722807cb5d166e9310c8b2029dc43a9772ce68f398c70bc358d9bf93567b37",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/indicators/momentum.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "0325787c75dadaae7a24f3aff49fec8d7e3039c67915acd7c3158fd92be23bb3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryRequestGuard.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "036b4ab0dbcb7e758bb97e939052ef2da02585e4f9f3af29f6fddfb8214f5dee",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/risk/capitalLimits.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "0457dc47e30c6c0bc5dbab85e65dfdaad0c47c338c8a0d8e6d6acd2c89aedd7e",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryStore.js",
       "status": "needs_review",
@@ -46,6 +106,66 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "054778ee3f567c22348dacba8613a4b97da400d2d193395371805b382b581c90",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/risk/tradeCosts.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "06285480d083a945a95915455bc08b2b39b749b0d5899910f661ebd23e5b5384",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/workerTick.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "06f155e3146342d62af4f985f557c7d93725f257a473b5139c52999e9f441926",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/Me/Me.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "077aea79644533f867283f4e021eefb8afb22ad49603186157eb8ef430192390",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_WORKER_COORDINATOR.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "078a2b384074098ebcb81cb0fe04a1905e606ecdc6e39b94f5fd355b6a039cea",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_RISK_POLICY.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -62,6 +182,30 @@
       ]
     },
     {
+      "id": "07fc75095fa21c2cca1abf96da291c0276e8fd04ed260494ce1d9bd97a2ea104",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionJobLease.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "085a880316a2ea293d6dc3255568d0b779f4d2067d786963f87b3cad2a3ef5e6",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionCohortPreview.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "090de13d4fcc3833a67016f5c7cb1e4ed1326c73ce74d6d3f8fb251074449588",
       "key": "path:Xiaonai888/Web-React-2:src/pages/Discover.jsx",
       "status": "needs_review",
@@ -70,6 +214,42 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "0a5ac2960a2b38d089ca8d02ee85e623bd3e7d5887d11ba63d01825c0a98c13b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/verification/decisionFixtures.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "0a7c0f9a76800a037cd1b78b2cf6f623bd7f9d46ecebf3e9acf13899cdd873ed",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/fillReconciliation.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "0b4873970aa6f138e7d95b4e965417f81a691f4d4a1f3331fe589252be36cfef",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionEventIngest.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -86,6 +266,30 @@
       ]
     },
     {
+      "id": "0caa2238bc05b1e1995133b7f336a9fe19bdb4cd9e3c001c721a56f02bd4f37f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionOrderVerifier.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "0ccf594f4e5e0794e97ea7aaae171f89f14b228ebeabf3534b469289b7146e21",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalNativeQr.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "0ce29f70b34843ff638238478d771fcfa845da007d6ba6f4fb0ec7f446b45444",
       "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionAudiencePolicy.test.mjs",
       "status": "needs_review",
@@ -94,6 +298,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "0df1c1e61ccde3996cfdfd8a539304fc7de8f8e0fe468c05f4d3ea97692e6e67",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderStatusProbe.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "0e1bf3544bb1857a0bc503f89c1f374dcf3d57303c204c234bcf269e12ce71e1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRuntimeSafety.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -130,6 +358,54 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "10399c07940c39585c1480d0db2b8e6535f4f1b49609543160310f5a36474fe7",
+      "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionAudience.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "103edb49c30f754f771ecab9ef2f4cfe10c05d030642725d8138ce01194cf52a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderSafety.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "118ad5ac130b822bc6d472adcf004ad4f37a479ae745cbef608fdd83bd48dd8d",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/085_demo_risk_state.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "11a81d1351be8bce46b6edb1968bfd2f1b6b85cd4618eed9a74e8aaeb2a4a0e8",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoWorkerCoordinator.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -194,6 +470,18 @@
       ]
     },
     {
+      "id": "1333101b2ea816babc04ef36138dd3d57d659f3fd6fbf1a1c2c29c83993256b4",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/intelligence/regime.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "1336c324faa42f7a9a949e7b2f0cc72d1b90d83d07b50608be0f650f636b2974",
       "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_daily_report.sql",
       "status": "needs_review",
@@ -202,6 +490,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "13e51866ccf5a1e31cb908c42e8a2307a29c98ec7e1451a2eb4609f16325b19a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/market/marketTypes.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "140b9a625e6d850057535fd8322ef983fc40421c2a83a6fd905b58f305f13e25",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/requestScope.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -218,6 +530,18 @@
       ]
     },
     {
+      "id": "14dec99fca54c4f0d8b450693127fca9c1f5c52f182ff5ac3c47b1d55d3f2940",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoWorkerClaim.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "15543b7fa7f32294c46ec7bfa675bc414918a31732f778786cfc6fb39a1f194f",
       "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminStoryViewsGrowth.controller.js",
       "status": "needs_review",
@@ -226,6 +550,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "15e09d8a09d60a1cd5776783e5a16c61b37223fc48b3a069c30bd801994286fd",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/075_verified_order_release.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "16298f5760d277a398caead6a610403a2d6fdd5ceb323e5e7b7e886c5ed1320d",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/telegram-withdrawal-integration.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -248,8 +596,61 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "17bdcf65a56ed61491d5dbab3f4748876c51d1ebbd0edd5b74c77ca5d41eed4f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionJobLeaseCore.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "17d3ca3b29647fd2571b1a1a968b9e2c03db6c233fd0520629ce539be14f5a95",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalReportActions.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "185beca9042a5086808637ec4369cd8dd4c5afa6c9427e1a6bbcacaf5604e54d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/core/decimal.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1a13cf7f40b6bc33dc06fba27422fdfff5d29956fff41f6a008c3722cf26a56d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/qrDelivery.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -266,10 +667,87 @@
       ]
     },
     {
+      "id": "1ae00b400f19450d3e2f1a04baa91d36bafa0f4a768e556b0bc6736da43c1230",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/core/freshness.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1b9678157966bd26c2947e6f44a1fef30cf6debb3bd1f097c42edbadda1a44a6",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalReceipt.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1cf7de5c09b5a5709cb040f45c53a48596e88c5bf07353a43691dff86a1db98c",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/073_position_ledger.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1d2cadc6f3e46336cf9ee299fc7c5d5d6faace77bb67e5619ea4a67606780160",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountVault.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1d4873eb21d9e7ed9d76346752e16cae8292baf4afe992570655d75bdde845fa",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryRuntime.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "1de4dd99f5bd616149839134675dcf90cde2bef6742ff1eb1f2886ed4109ab26",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/verification/dependencyAudit.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "1e21c38c4760eb680fa3bb9029690a431da1a54f16748faf82f2fb8ccfea2ba4",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionDailyAnalysis.service.js",
       "status": "needs_review",
       "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
         {
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
@@ -286,6 +764,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "2017da04bfc6f475299252714cb40e6afb314e41fe17aaed1cf666a9d1eb5fec",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderIntent.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -314,6 +804,18 @@
       ]
     },
     {
+      "id": "229af8d04862c6bd9354e21705d477df1dc66b243a7012409c773dadfed46735",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/durableDemoPreview.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "23a44aa60af09feabd45ddef954ba24c7501f7d38fd2950236aaa0205a23a1f1",
       "key": "path:Xiaonai888/Shadow-Backend:sql/08_verify.sql",
       "status": "needs_review",
@@ -334,6 +836,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "252e6200e76d5de74386755efc67b77d4efcdc93d9edd7f93a3663820e68dea1",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_daily_snapshot_schedule.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -362,6 +876,18 @@
       ]
     },
     {
+      "id": "263bf54ae74f159a69ed477ebd419bcbf64a6c1fdf5dd9259fe151ed1120a656",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/070_order_recovery.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "26eed999f6f53d74479b30e86ee95d16fd8a11530ce0e54dfbeb8c983c5a0abd",
       "key": "path:Xiaonai888/Web-React-2:.github/workflows/feature-sync.yml",
       "status": "needs_review",
@@ -382,6 +908,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "28ff77d47acf287568a03d232d0d871a3ea3b4db569cef55fc59c03698d1cbd2",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_ATOMIC_CONTROL.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -458,6 +996,102 @@
       ]
     },
     {
+      "id": "2d4d668ef344075a6bc4d46df0d71934e7ec4328aa01791b4abe257623da36b5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRuntimeProbe.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "2d4e0db1ea8800639345ab0f3917ec352f6577362091a74426ac65d2c9459a40",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionAccounting.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "2e737de96e428ca4bf715deaa8c69e744ac994d2c3ec48c8fccae3ca2203f557",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionLedgerChecks.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "2eab1c82748bc2b5d5554f1bc4825399e608f3b6c853533cb83540b0b4be28cc",
+      "key": "path:Xiaonai888/Shadow-Backend:App.tsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "2ec4707056c204e2c9713ffe9779aa3954e5e8b1ac0c5c967176ad122467ec21",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionCohortPreviewRead.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "31259c383bc6c48174a4d495c254f97c87b81f6a172398f40802984341b6502b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/workerTick.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "315987e4895138196748d59710aa4b82bdec3be2e2eca23a478bced0b45d9429",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/market/marketState.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "316e1911900fbcd981855345f5cb727ad2d7906e3afb097e2b0dfac133e9ce69",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/hostBridge.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "3245819d10ac9ac75ad6cf1c524df3b63f1b15023119c6c8c4ca0b5ec53b4d95",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/telegramPromotion/scheduler.service.js",
       "status": "needs_review",
@@ -470,6 +1104,18 @@
       ]
     },
     {
+      "id": "32bdd1b5aedf30d236bba07ff436b972bfcf9f47759b61f6dafcf2e2a9a8d9e1",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/063_active_account.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "32e07c0184070944486f2df3b5bb1513b8bb6a4c90d84655994ee01c51b789d0",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/rankDistributionPool.js",
       "status": "needs_review",
@@ -478,6 +1124,23 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "32f8af74da68dd80620d6eb4d4075ca7fe7a10283d663e7d6ca3b6d69dec2a85",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionVerifiedSample.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -488,8 +1151,25 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "347684972ccd3b6578efdc5523385262ee2292180e9137d1ed071475a3880347",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionObservedSafety.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -554,6 +1234,18 @@
       ]
     },
     {
+      "id": "38e7e6f9044bd65939d2b468650dd9a40c9b4246810b07545526981e1f5b6b76",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycleDailyJob.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "39c75a19d3ea6682af3f8c8dbd03acbbaeed312f69249b5f1c8a36009c5c2e61",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/useDistributionSelection.js",
       "status": "needs_review",
@@ -590,6 +1282,18 @@
       ]
     },
     {
+      "id": "3a460f3c6e1e01a29c9faf3640f64a1cfbc33755f4a27e47211f584f3be3df2b",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/089_demo_worker_claim.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "3b7ea36de6db023f03d41caae2ca0ff42cbc8d08e8e720755379c1355b11d4c0",
       "key": "path:Xiaonai888/Shadow-Backend:feature-sync/AGENTS.md",
       "status": "needs_review",
@@ -610,6 +1314,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "3b9ee4f2beb9583ee983179b8af22d0afc59446b475f58b5ea6ca4a0cd206931",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoAtomicControl.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "3ea4b8c75dc532fad96f0c9239ca11f79c0e97b9c581ad12c58db1191a9091fc",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionCohortPreview.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -638,6 +1366,30 @@
       ]
     },
     {
+      "id": "4156c8641e59a7f6564f0abf09bb483ec000c970078f58e7f458090b045f4562",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_job_lease.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "41f1fb4fa29138dc4118719a4c4141dad446c804113db67da2d7bbbfe60bd5b4",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/story-distribution-test.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "430f5aacd62b6eb82cc3bbdd6dabae9a1c7a72b495894086e5a7a57242d5d726",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionLocalReport.js",
       "status": "needs_review",
@@ -646,6 +1398,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "4404776665687a546c730575501d0d4dbe76ca07085058b5b2152c2a6e8c10bc",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/sharedRecovery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -662,6 +1426,30 @@
       ]
     },
     {
+      "id": "44c7d0df0150f68df28bcd60e9ff4f4c9e41f50af09429864123c57c3255e6ac",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/059_binance_read_gateway.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "461618da71aa8a8600d370c6c4f8fa32ba5094ef5ef4c62a391d3750f620fb80",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/telegramIdentity.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "46faec2c22439a8b8f12d15797e1508895c7455be8c408bd6a231012ecd7a5b4",
       "key": "path:Xiaonai888/Shadow-Backend:sql/57_seller_avatar_library_v1.sql",
       "status": "needs_review",
@@ -670,6 +1458,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "476570ca1bf04fbf28f7d2896fd0c7ba52ed0fbed4111b527812385a42c30d96",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderRecovery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -694,6 +1494,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "4869bdc084bb16a49b3d58cbb32ba3c5f68f5997f35e579a329d53b629b98425",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/guardedDemoExecution.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -746,6 +1558,66 @@
       ]
     },
     {
+      "id": "4fc562fa9573df2a756f5181b9c2ba48998efbd0163bc747b38ff46c7d7a9839",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/069_order_reservations.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "50af68f18e1c3f2c025ccd19572c13c5ff9fa137d05af2529500c8974bb73322",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderReservationStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "512329157e0d31b51e909fa294559207c2b289dfd739ebcf9e341426fa678ec0",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalMiniApp.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "51cfacafb008f2bdf72780d01e12299f0d9a196a6cfbb6a0422c5834cbe7e315",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/paymentView.css",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "520f9c34b57bc38299d0e8cca2c2c9cbc395995c48888169cbfdbdc3c2d4b7f0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/strategies/signalEngine.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "52841035817836488bc30819c2333761bb5b675186865adf6bb3822065bf626a",
       "key": "path:Xiaonai888/Web-React-2:apply-stage7b.mjs",
       "status": "needs_review",
@@ -758,14 +1630,115 @@
       ]
     },
     {
+      "id": "528ad071d1aa22f7af406354a7d7f60dba90ea5bcdcc72c157947aec019e633b",
+      "key": "path:Xiaonai888/Shadow-Backend:package-lock.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "535bfbbf000b2f16f788bf09eaa17c72dd7518f29a801430a91a0dff70311d3b",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_daily_snapshot.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "544c0dff57371dce5cd3132fc304212fe20e778155e0680f71b19d8cdea784cf",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryCredentials.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "54b00f04fe06cf7d92c48f8d22e6c23c4bfa5233bf00e01c3eb79500f2d70275",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/strategies/strategySelector.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "557cc7e4c40ddfc03a7e92ca449f569c2317add8d164dec2b937612b021aa5cf",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoBalanceData.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "55b8f16486a6a254033a15fc2dead037b1aaac3006a3613581026eaafc43bc7f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/intelligence/liquidity.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "55bea1fe43afac245b87b2c9bd6803bb198376cac86cb59a20ead4622f41d638",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoWorkerClaim.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "5626aba9ac52b776f354ada61cf79d5dab78df0c752597694aa6b952e8bd59c7",
       "key": "path:Xiaonai888/Shadow-Backend:server.js",
       "status": "needs_review",
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "57ce791ccaecee25b82ca356ec70b3f15dfc4b27b73dea686a3cec8d7baf0133",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalRequestScope.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -782,6 +1755,42 @@
       ]
     },
     {
+      "id": "58204a4b9ac27be4e4e770e992d81092694ac8a6d451b9d3692010826c8fb6c7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/secureApi.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "583df0b2473dd1e2e9b33f2983d2fdd97fa379dbd72817f864f83a648ba5babe",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_TRADING_RUNTIME.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "59c09195165d13792b1f47e4e9689525774b658a972c18597cb1dca8d2718888",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionVerifiedPair.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "5a9ada1bd7e709d9140f7522496d3d492a789745b753a00f1bab44729c2aeca5",
       "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_retention.sql",
       "status": "needs_review",
@@ -790,6 +1799,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5aade596e7a5d742e87bcd28ce1707a03cfa5cd30d7880409d15ac67539ea540",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/indicators/trend.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -824,6 +1845,11 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
         }
@@ -838,6 +1864,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "5edb4f8880916aed77ff4948ca092512fec300bd400a3f29c45cd31af5894ee1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionVerifiedExecution.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -878,6 +1916,30 @@
       ]
     },
     {
+      "id": "5fef6e43e8686d0789e5849e4d49a50d06306428b398a81e17ee41b5df6af58a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionLedger.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "616699b093f9d4161a6ec33dc934eb1bd4256a14717345362ac77d81a58fe3c7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionVerifiedPair.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "61dd47f6052606f96c457932e764f4d003a6d25cb41981761b9aae8ed665d9fa",
       "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeReviewQueue.test.mjs",
       "status": "needs_review",
@@ -898,6 +1960,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "645c52068674fe7ed703b3ccfccc71e3d9fd42684b330ada81cfa476709a04d1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryRuntime.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -926,6 +2000,30 @@
       ]
     },
     {
+      "id": "65cf570b382e10410448de71227db774f0e59d72508bc8c3c92735c70f57d478",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalysisQuery.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "65fef473811e863ebdf3089c4303987f34ec0fe183b5adab1a9e29070c860ac2",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalIntegration.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "6603571c76ae8cd966f5651a0843e8548a89292ddccf307f7197dcb6b403a4c0",
       "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminDistributionAnalytics.controller.js",
       "status": "needs_review",
@@ -938,6 +2036,18 @@
       ]
     },
     {
+      "id": "6635ec29dc8ee9209856f116da95bf23ed8369f28d437f81805a666b7316ef81",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskState.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "66d193af20e5fb792f2ec4c057d8305acccfd8a4f29f4bf69cac8a52dea4402b",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionTrackingAdapter.js",
       "status": "needs_review",
@@ -946,6 +2056,54 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "66f4ab282936941ba11fa4cefc89f1eae9278127d3b4cded69cb21b7a1fe8ea1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminDistributionDailyAnalysis.controller.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "67813f9dd77a03337946d6ce05c9908ca8db5f9f87068723b43d388cf49b5ab4",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/fillAccounting.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "67b2872b04004ed9fc3675f460dfb94fa7754b6e5547f102d0cdbc347663cbe7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/intelligence/marketFeatures.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "67cbfb75a0de28826cd584be33ef9b4ce1584ae5c48b37e5836cb2af8a6e6852",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionAccounting.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -986,6 +2144,42 @@
       ]
     },
     {
+      "id": "6ab787b0263abb5aa5fac37ce2839956041d1cad150a445120a8aa35ce150aa9",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionReplay.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "6aca1e7e0a6c5dec6c8325eb759cdb7218d140dbbe4e6e97091eff05769ad6af",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/074_position_verification.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "6b7228b4f2e507be85667e86adf25356d3dd3b78cf08bcc66c4e89e13562331f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountManager.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "6c628eb58735d37f6bbcf9b2f6e7966ef456a1795db1858a94123d4b44645392",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/distributionReservations.js",
       "status": "needs_review",
@@ -994,6 +2188,42 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "6cfc8af1f2b6110bcbfe74ade63759bd03741c8729d0f54b5bbf4b427b2d5467",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoAtomicStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "6d2853c97fd0a388899fedd1304c762f3af230b872676638cb9941b6ec9d1b1b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/indicators/series.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "6e73ccdb258388cb3938a131fdf047d90b531f7791eb4bad05d5c57a79a7f70b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/telegramPromotion/khmerCaptionsV2.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1022,6 +2252,18 @@
       ]
     },
     {
+      "id": "707be51fbd1e09f091eb0827cb82fd0df38e644fadeda2cce6914e220700789f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/FINAL_VERIFICATION.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "7113e45a895998b1c732888ef54b4b4819e805505d967210c2773defb3b9da3e",
       "key": "path:Xiaonai888/Web-React-2:src/components/seller/SellerStoreHeader.jsx",
       "status": "needs_review",
@@ -1046,6 +2288,18 @@
       ]
     },
     {
+      "id": "71d1adf903a65aabb04632ef3b9a9a803e28b8b2dffa2307bbd7f2671418343b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountManager.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "71e4ac063d173eeb505df00665e32713200688a76c88fb14c254a994a0dc485a",
       "key": "path:Xiaonai888/Web-React-2:src/components/YouMightLikeSection.jsx",
       "status": "needs_review",
@@ -1054,6 +2308,11 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
         }
       ]
     },
@@ -1070,6 +2329,126 @@
       ]
     },
     {
+      "id": "7213391f3c5a232dda651a7b8eccf446fdd8700d6a856be6918902a61888e6fb",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/079_order_security_guards.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "73a7386da685155bf1511bebc5d12a64f55cafb19671617ca9b5b20a2d356da5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskSnapshot.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "741a66b275093ff5a949945ada2caaf7e1cdc3f947e550273a90faa872f160e8",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/binance-final-verification.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7467a01d1b89862cfd6e360d370011dd6d25f11c48efef7c32ef772e9ab7db18",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionPoolCore.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7483d59f6902565da58c2aa63a603e5c66646d27095466e2da99ff362241a241",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_RISK_STATE.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "748c16d5c4ab444167fd08841bc4f2e26c7534797961eddd5db3c12c09905bfb",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/fix-domutils.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "75778f2c5c031f5b16fb8d37f4e7900bc020439bffb48da03802f40e8e82f063",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/centralRecovery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "764307ca0f3920a8de863f31cbcd086747b7ff7d8285ab3dbe78c489b1d98858",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/market/quoteStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7652c23e17781459e1b2ff9c5df22df018eed3c24733596e525eb6099a625b34",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/079_verify_order_security_guards.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7681c6545ff8a527e9e80762e1f99b7a9a42d6cabd74c7844cc605020b533425",
+      "key": "path:Xiaonai888/Web-React-2:tests/storyDistributionDelivery.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
       "id": "7776013cb52d385ae6bc1c1da57a22dc73449f7d4979a3bc14ab3173ad80575b",
       "key": "path:Xiaonai888/Web-React-2:src/services/profileSwitcherCache.js",
       "status": "needs_review",
@@ -1078,6 +2457,23 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "777750d94358cb27742c91ea540c2df4b64b455f391b39ba220d014f894bb220",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/miniAppShell.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1106,14 +2502,67 @@
       ]
     },
     {
+      "id": "79fcfcadd2f1ece043763be794cc3066732c11935cf82fc7344cffd148337bd7",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionJobLease.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7a1d60ec8a30e4748c73810ce4c8db28ced85d954801336770f4920f5b9b1177",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/verifiedOrderRelease.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7a9b7fe56927a1abba034e7f224281a8c4ba5d03edc1eff5b30cc9e6a33a9d8d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoTradingRuntime.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "7b9014ab6eb16afc0dc3fda459eea686a3f2450469800301456d2cef7f5977f7",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycleWrite.service.js",
       "status": "needs_review",
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "7bc23761dfcc3a9f454b9a06a059afea4ba3350065b1bc6d6fc6a4e8f7532ee3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/activeAccount.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1126,6 +2575,42 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "7c32093302a807349b6905496dcc39769c3952679a82084b6b7b623bfab96049",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/ORDER_SECURITY_GUARDS.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7cc2e28ebdf582a54e9382c211e96ddd41193e4b549409eefe232e2a149d3802",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionLifecycleScheduler.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "7d39dd0b7c76c8e3a41e0772287c9c728bfa5c43565d784ff6d1412d7ce951c1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderSafety.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1154,6 +2639,18 @@
       ]
     },
     {
+      "id": "7fc0e0d64643c0aca92a2e01e9d15cc6f89637f415224c0d76e58c716cb851e0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/risk/riskEngine.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "806797fa1de21cdf5f0ecaf1254259e77f216a4f1533088124760b2d48ab2a4c",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/shadowAi/knowledge/shadowKnowledgeFileRuntime.js",
       "status": "needs_review",
@@ -1166,6 +2663,18 @@
       ]
     },
     {
+      "id": "80ba9aaa8c625668fcedc73c21cfe56a6fe4c32b4b3759d1b9511760c2bead3e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoOrderSubmit.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "81285dcc9b06fb0aa1e6a58d3ec785cef0fd6926b3c719ee80557c1acd26e6a7",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/workKillSwitchBootstrap.service.js",
       "status": "needs_review",
@@ -1174,6 +2683,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "814d1a1a18956766976dafe62d9701287b4d67602f6ff970fa86c4312d34f114",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/nativeQr.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1202,6 +2723,18 @@
       ]
     },
     {
+      "id": "83cb4b82d11e1c3b9fb3e9b091a4706ce75b4001f9ab7ddbebfb5cc2bddff2f9",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionCohortPreviewCache.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "83e9092e43eb69565bcbd7508b7a27d32087944771be67894ff29ff56295e262",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/config.js",
       "status": "needs_review",
@@ -1220,8 +2753,37 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "846dd60dd60b7f3d503d39fa3400bcd12fd5604885bc708071e77f84dc93c860",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalysisPage.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "8522d3e8a9c2d405ec17c465fd8e56bdcdd6e028b97bdcafb25a5219a86ec496",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionCohort.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1286,6 +2848,18 @@
       ]
     },
     {
+      "id": "87a699ccb88c4e26e694a2126bb6612a5b6aa5c12aaa7c0dc08d82dd7cf3c5c3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoOrderExecution.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "87b102a3c4a7789687638ce5b815fd9b1075154125af9ce0450decf8cac457da",
       "key": "path:Xiaonai888/Web-React-2:src/components/TopNovelSection.jsx",
       "status": "needs_review",
@@ -1330,6 +2904,42 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "8a256419d5ea2582191161fe80f082d69321f400a58faea289bb66d0aac989c5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/miniAppPage.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "8a5301a52979c18094badeb68434fdd79cabc926d014f5d9264393cb45af5f0a",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/081_verify_binance_runtime.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "8d32f8944e2b6a2a9c2612ae50223dcef0d866ae2817bd8c015a164ef075c220",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/059_verify_gateway.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1442,6 +3052,18 @@
       ]
     },
     {
+      "id": "9360c3b10a42d491bd7f3a64272c74d726748108d219d129a1513637496a594f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_ORDER_EXECUTION.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "93c152c9e2868653ecaa37b235dcd411e2e0e07614430f2e2d2597f5626daade",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionAnalyticsPolicy.service.js",
       "status": "needs_review",
@@ -1454,6 +3076,54 @@
       ]
     },
     {
+      "id": "93e0289efacf0d100eef3089af40d15447b582c30b57e4465cb6ed939804facf",
+      "key": "path:Xiaonai888/Shadow-Backend:eas.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "9526a1a6e0b580ce1c04fde6d52e0c2c9fbcf62639b1603b06a7e817861ddec1",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionDailyAnalysis.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "9647926aba0429cab60f3ab6e22f5e80f199c43d9e6226d992537bc61877738a",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionLifecycleAtomic.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "96e5bba313b9f6e527d77e30d9c92b02cf3d7252a8838cdc4e0bad931e72b363",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/reportActions.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "970354800c79d18c78a92ddce8e963706412f777d8f7b5221fe2347bf52899d5",
       "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminDistributionAnalytics.routes.js",
       "status": "needs_review",
@@ -1462,6 +3132,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "975046d280551ead455d8c59624eccb034a8e86cafe7540dbeeffb986f6bb4b6",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoTradingPolicy.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1490,6 +3172,30 @@
       ]
     },
     {
+      "id": "99e3d676dee44fcecc44d8ad06b63d2100bbd30c97e791d9635783ff67b44067",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/guardedDemoExecution.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "9a4946bf2e5b66aa2ab648e32065a51d5ed48352f8e5a51abd022de9b01c8b2e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/hostBridge.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "9ae6074c48afb12cd76697b54945879f4a211322cb68b1d5f444432f5560fb31",
       "key": "path:Xiaonai888/Shadow-Backend:src/controllers/authorStorePdf.controller.js",
       "status": "needs_review",
@@ -1508,6 +3214,11 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
         }
@@ -1522,6 +3233,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9b8e9f1c29c894280ab417ef5f158dce7e55bc0494c23802df0145c7f737dda7",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/verifiedOrderRelease.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1556,8 +3279,25 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "9d108134365fa49437ed9bc0e3b743da7a261986757fcc6b047ea2dba8a5398d",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_cohort_column.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1586,6 +3326,42 @@
       ]
     },
     {
+      "id": "9f413367fe6a81f0f1f3ac21eddddce54d804ced3420f0e9a12582bfd401415c",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionLifecycle.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "9f483fd0b6f607f7a0ca9e3ab2b002297dae45fcfb7f87132911098d28044030",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/verification/pipelineControls.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "9fe891f5155a41f445eb8190e864ed6361cf21352d2aa100a3d38c6383996943",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/paymentView.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "a01c0a9e2bf935110a6e4154df3fae76e2e106135bd510d6d1a2644ddb08c407",
       "key": "path:Xiaonai888/Web-React-2:src/pages/MangaPage.jsx",
       "status": "needs_review",
@@ -1610,14 +3386,67 @@
       ]
     },
     {
+      "id": "a2569ee42f03772873f1c92837b548a462689f5edcb7638b70506ac7794e056c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/readCore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "a286edc094f867a8c6c33e1373e6cdbb1cc9ced7e613ede002117d6041aecc36",
       "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_lifecycle_atomic_write.sql",
       "status": "needs_review",
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "a2b84f3ce5b3ae991142d444b242d9193743c14222ac51d9a1c99d58413fb5a6",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionAnalysisPage.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "a3f15f8adf963ead2d649a2653acc5856a612e1e0955e408ed1fc61d7da2cb02",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/miniAppStart.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "a42e8a3170f575504bd76bbab65fa0e9b50d3e57741abc23081db50b5121148d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/RECOVERY_RUNTIME_INTEGRATION.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1678,6 +3507,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "a7296f5eed669e5aadf53bf11e1da8177b68ef8c1f9ac6ec65bede2e72e9b0bf",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_job_retention.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1754,6 +3595,66 @@
       ]
     },
     {
+      "id": "ad1d03eda7be58df34bdef19776908a7274a98f5bc3c59639d8c1a86015e1227",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskData.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ad38be02fa6daad51aee35b4d130ba1b203ff1479b1aad9126c14c9505ba261a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/risk/protectivePlan.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ad6e993c53b6533795f5bd89fab6f315c628220e3396ba1b9014608dff8f9f8d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoWorkerCoordinator.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "adbc83b5d299e6eadb6d9e717d92f44ab9ddc668cf9a920470abfc91c25c4752",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/060_binance_accounts.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "add91ab07cb4b13559b2dd2ab2e6d3ca9b0434a53a15e0ca30bfad846aefc333",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountApi.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "adf60d38206e7e83ee9cffe98d6ed5db484c2444d1fabe7e3f7e349d27d5e794",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryIdentity.js",
       "status": "needs_review",
@@ -1774,6 +3675,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "ae495c4fb888f9ca1284a2d608a2711a1af67730197f502e63c9dde976fdac83",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/indicators/volatility.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1808,6 +3721,11 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
         }
@@ -1822,6 +3740,11 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
         }
       ]
     },
@@ -1834,6 +3757,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "b376a3bbcd89e320e3d2f7aafcfc9b7c30aad589ec38f824985ad7409c767e56",
+      "key": "path:Xiaonai888/Shadow-Backend:src/updates/AutoUpdateGate.tsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1874,6 +3809,18 @@
       ]
     },
     {
+      "id": "b8687b140dab5a44b3f2d10ccf2b2e1de56f5313f724b4fb961240f53f9d51d2",
+      "key": "path:Xiaonai888/Shadow-Backend:app.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "b875bfa1b42aaffbfaa035e18e12c29eef16794ffa42b23b4e01ae6dcaeaebae",
       "key": "path:Xiaonai888/Shadow-Backend:feature-sync/api-changes.json",
       "status": "needs_review",
@@ -1894,6 +3841,35 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "b90a018e20c976977f43e69bb6bc349587d9915bd85d2b882624d9cfc77ca1b2",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/binance-backend-test.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "b99f3211275b79018a77dd6c1006bf5c0fc77780da580813d93db06ccbc291b3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionVerifiedRead.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1928,8 +3904,97 @@
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "be8f59a012bf67900fc2650c95ca1c34abb8d36188897ce87091ede5cd2c2080",
+      "key": "path:Xiaonai888/Web-React-2:.github/workflows/story-distribution-ranking-test.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "bf0b491919acfcc473a1b42e021b01aa2ca38c9bc317eb77518bb07c00ba61b4",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "c032ea1bf51a2c7c4df280fc5c5638b7a049ec24127e853a648f60f281e0fd2b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryAction.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "c21d913198e8c8db855ecf1067d162a146544041bb738c7ad41428f2eff82f18",
+      "key": "path:Xiaonai888/Shadow-Backend:scripts/refresh-withdrawal-telegram-buttons.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "c3179dcbed85e4d3d00efaef08460aa9048e1140e999b5ff9222ee1fb7cdbfa8",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/accountApi.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "c63d1f688372b059c906c114b93720ea741ee99a6b2fcd771d9cc953a2a66cb0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoControlStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "c6b2086560ad373e411b6dbedafadcb9586a6d5fa4a5636f0501e4512d2edd9a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRuntimeSafety.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1958,6 +4023,42 @@
       ]
     },
     {
+      "id": "c7f40f58c509db8f296a3e4501a9ea219be7964d10955dd24137c02bbbbabe19",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/ReaderProfiles/ReaderSettingsPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "c816a95d2ce2e67eb9eb3b8df55d6b07c207c942c520c9843626ebc38629ac68",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/market/candleStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "cb32bdb5ee76addbe7af80defd455145a59e688da23c23b02f78f3bc00dc55b0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskPolicy.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "cc59380a6e2c09b5a597b71d138e0d34970b05ec8db1f16ed8c5053853cfe925",
       "key": "path:Xiaonai888/Shadow-Backend:src/routes/authorCharacter.routes.js",
       "status": "needs_review",
@@ -1966,6 +4067,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "cd343040b6745df85ce3cff5b5097ac59b95bf591fcca69fb371fcbb4f35c776",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryMarket.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -1982,6 +4095,42 @@
       ]
     },
     {
+      "id": "ce56c3889cba3246d4c328ca35763d86d9a388d615a161359e72db41999324f2",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_job_runs.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ceab83112fdca3e43a922a109f65983865a2b0503ef1ca063c1eb150ba85902f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/risk/riskConfig.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "d0cc78494f1bc7b1c8dbd7baa1b18ddf3b9b6bd67b458501ecd57bb5dc186a8f",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderRecovery.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "d0cdc2affc2aff5cc887e2e30d5ce620bf12e6e2b6cfb5ffd96ea4df4be234b1",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/recommendationSession.js",
       "status": "needs_review",
@@ -1990,6 +4139,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "d1eb54995e115b7f0fd6d99300b18b944ee9001178331a0e5c1ce8d06e244c71",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/recoveryAction.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2018,6 +4179,18 @@
       ]
     },
     {
+      "id": "d46a1fc0c7cba53b7ce9a9c83bd09138748dfe2bdfdddb600378d64113b6e0ee",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/INTEGRATION.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "d491f07a0bdaa5af1aefdc6708b58bd14db463b801c6bd17451fd56077bae617",
       "key": "path:Xiaonai888/Shadow-Backend:sql/06_verify.sql",
       "status": "needs_review",
@@ -2026,6 +4199,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d4eb5d09eea9670f2cfc6da1796275a94233530796d8a503b88c26635a4c7276",
+      "key": "path:Xiaonai888/Shadow-Backend:package.json",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "d57db5617d40820304b72e8afbfeb2972e78309584033a7ccce24ea400c34d02",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskState.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2042,6 +4239,30 @@
       ]
     },
     {
+      "id": "d6e5adcbadc32372d65920d0828e111b08281e9bbc6e51875d9e86aa4a4679e0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/verification/dependencyAudit.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "d711a5fec31cdea28fdf1a77a5cf4b483f2e2a72baf6268281ddd367b890206d",
+      "key": "path:Xiaonai888/Web-React-2:tests/storyDistributionRanking.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
       "id": "d7150ef255076320660bc471afb04244efd1e815b80b34082322df4d8b907cc1",
       "key": "path:Xiaonai888/Shadow-Backend:tests/shadowKnowledgeWorkGuard.test.mjs",
       "status": "needs_review",
@@ -2050,6 +4271,18 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "d76f8e87c1201a5be6c4e7bd066a24a2473155539fccb9fe784f2165329e1edb",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/receiptImage.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2066,6 +4299,42 @@
       ]
     },
     {
+      "id": "d7eff13f65ca6d0bfc26ae0b79e22f7ed10eb760b50345b3f337cc904e68e7ea",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/strategies/strategyConfig.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "db2af2ed243a473f88fbc0e1390a1f4c1392c5c4695dfab39ddb3c59b8a12b48",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/centralRecovery.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "db4f5dd44a6dd942a6481e920867b8ae0542c7aaabb67f81cdb77c6ab030cd7d",
+      "key": "path:Xiaonai888/Web-React-2:src/pages/ReaderProfiles/ReaderLegalPoliciesPage.jsx",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
       "id": "db5bbcebce828a96cd0c1c520692ad6125e1d9e6ea3d8f3090c6f0d681db4d67",
       "key": "path:Xiaonai888/Shadow-Backend:tests/episodeViewRecovery.test.mjs",
       "status": "needs_review",
@@ -2078,6 +4347,18 @@
       ]
     },
     {
+      "id": "dc853ea3111411639ecf7be277d6e1e3d9f92690b8b5442e4dacf1c7699b59e1",
+      "key": "path:Xiaonai888/Shadow-Backend:src/telegramWithdrawal/miniAppClient.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "dcb4b664f6415004d9e39a74b05e9e057db00b8d9258a152ddd115541e4e9094",
       "key": "path:Xiaonai888/Shadow-Backend:src/controllers/adminCommunity.controller.js",
       "status": "needs_review",
@@ -2086,6 +4367,30 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "de1bb75559b51e3fd2c18f07921d48ead005a1aab6a75acf071fd818798180e0",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoPositionProvider.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "de998085a9d612d6ecd8f764fa72d60451712f237415fa2c7ad7e6c9d740f9ba",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/core/decisionPipeline.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2114,6 +4419,30 @@
       ]
     },
     {
+      "id": "dfabd4cb87fde139d30935970effe1da2826002d3eae093d8d65739a64195fd2",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/fillProbe.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e05397b88aabf4cba76bb41bc3b5152c3fde800d565b3119d575658728b2dc42",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/binanceRuntimeWorker.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "e10cf9018fab777f517163e9c4edf100484e94ce5ae24196ea372c9dc79c03f8",
       "key": "path:Xiaonai888/Web-React-2:src/pages/ForYou.jsx",
       "status": "needs_review",
@@ -2122,6 +4451,47 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        },
+        {
+          "repository": "Xiaonai888/Web-React-2",
+          "base": "8d92c54e0565057699272e49feeff2848f40d989",
+          "head": "28e1a8518d48ccf1bf20c464fe2c096d1b395609"
+        }
+      ]
+    },
+    {
+      "id": "e11df70a5576a823b638c09e88d5bb292fa00763e01357fdd7a85b1c3ca333fb",
+      "key": "path:Xiaonai888/Shadow-Backend:src/routes/adminBinance.routes.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e14befd837fb6bada78c1b23366785461496365a5fe1843bb18c649a3d3d9dda",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoTradingPolicy.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e16bd64cf3479e2c63871e52de83e03647de744ebaaa3750a937f05220be8267",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/core/decisionPipeline.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2134,6 +4504,66 @@
           "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "e25fb9920824c163845251077970a0a6b6e1bcff6b93beaae07072b7fa098ce5",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoTradingRuntime.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e457adaf9b92a84b6d64494cf56ccb267baa1d3c1f5ece4c0845d6f60968f388",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/sharedRecovery.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e551747e8f7543a6cbdbfbfc9a0e73ee82a8b8fb939527ba552e87cd814ddc2d",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/086_demo_atomic_control.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e56e0b13ba3802cbfb48b4b07e02e1edb29084ca36e6af640f25eb0d40f4638a",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoMarketData.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e5c04d723eb4023e93dec56b56fa1194275595f32c3fb94ee974a289aa0fd61c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/runtimeApi.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2174,6 +4604,18 @@
       ]
     },
     {
+      "id": "e79ac70a2533a6353b00162bea8bc444d68b379efd14aafa3e89cfe6c98d7d36",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/runtimeApi.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "e7a7c487e603b000722faf6121a43b30864c39585e01a8986fc108dd4219f011",
       "key": "path:Xiaonai888/Web-React-2:src/services/smartDistribution/allocation.js",
       "status": "needs_review",
@@ -2198,6 +4640,30 @@
       ]
     },
     {
+      "id": "e81f251fb29cab2510d3c3003fdcc90ec01a3b81a00b34498cfb9f71cef5540d",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/orderRecoveryStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e8728409e5d7ac7431ce9258ff5d828f202e006d76ef54ef8bfa90a4e33b8746",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_RISK_DATA.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "e8f4b2ab00d9936c660a882fafcdc620af750bb5c217dcb80d2a279d9f89a34d",
       "key": "path:Xiaonai888/Web-React-2:src/components/author/characters/CharacterHint",
       "status": "needs_review",
@@ -2206,6 +4672,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "e904dd23e42fdda0e6f5fa72478edc6bef31412b10a1c108673e9d8b083db413",
+      "key": "path:Xiaonai888/Shadow-Backend:src/services/storyDistributionVerifiedBaseline.service.js",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2222,6 +4700,42 @@
       ]
     },
     {
+      "id": "e960fe0259584c81c9a1aaaf74ee9624ce1fac3b2c390f811178f2303a00912d",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionCohortPreviewCache.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "e9fb1db093f979f267d484d54c670bcbd11a30e9ef27a428daf822f7578581a3",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoAccountProbe.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ea0c1d30affe72f1aa43354b204e7a8a1b6a388f74f7bebe3a2ea2d8d8a2b12b",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/strategies/momentumStrategy.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "eb4c9e4b71a3ad71677dfe12eb73a59d0aafc741fc2279cbd036446f80e401b5",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryPolicy.js",
       "status": "needs_review",
@@ -2234,6 +4748,66 @@
       ]
     },
     {
+      "id": "eb68d258fe44a8a82fbed3e06115dcb17e909c2920fda9d0dbb620cc43fc366c",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/telegramWithdrawalIdentity.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ebcee05bd9ea96e6ee98a752741c426bc95342ebe71935520a627fca444de3cd",
+      "key": "path:Xiaonai888/Shadow-Backend:scripts/apply-telegram-withdrawal-integration.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ec4ab6249aba80bbbfa24ab1391d64141f76f4268ee279a57e749433593583f9",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoRiskPolicy.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ec524fb3b757c566e823e560858b7b1eae2090693cf74adcd4ee95c0887e4ec2",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/DEMO_WORKER_CLAIM.md",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ed05714549189e15c567ba54a421d15bc2ac6e5c49423a40623d84725041b622",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionReportStore.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "ee8b6d572cf01f592b2f52a9eb3fc35e8024fd1a7d10a305a4fa3e79ce8c49ad",
       "key": "path:Xiaonai888/Web-React-2:src/components/TrendingNowSection.jsx",
       "status": "needs_review",
@@ -2242,6 +4816,66 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "ef2fe90e5b619ee6aadebc1bac0cfc43cfb89e5af49cd88aabbfd84ec9f5c7de",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionOrderVerifier.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "ef98c0f5127fa43cb12c87f35e3b04b781470975833edd596b38abdb99d6b374",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/positionDecimal.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "efed7730d083d5a8fe636892a9ffc0f5cd6b02335ae2dba27970b1d9e8e20b8d",
+      "key": "path:Xiaonai888/Shadow-Backend:scripts/install-withdrawal-native-photo.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "f0136fb551826527f13e432c3ba9e3a673635f82fa6c21c3b809069fde11ff29",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_independent_baseline.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "f06bcdfd63c3db9d014a8ff3fdbd598b5e3eb872d744738e59cbe2860ed36b6f",
+      "key": "path:Xiaonai888/Shadow-Backend:tests/storyDistributionCohort.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2294,14 +4928,79 @@
       ]
     },
     {
+      "id": "f30d0cb439f5a547a5b9ca3869a5edd9ffa122d7a6b44610801eda86b10fcc3b",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/071_fill_accounting.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "f4685292f6b6b2f170d96356c9f58cbc83313bf76f7dc857d712bfd24428c140",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/intelligence/marketIntelligence.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "f575010dd9ca32b64924516104ed52233d6e065cc8043bac206fc54576920f17",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/fillAccounting.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "f62b067503fa482886253ca63d6145f2a4bec876ee9049870a843a975bce66f3",
       "key": "path:Xiaonai888/Shadow-Backend:src/services/smartDistribution/distributionDeliveryApi.js",
       "status": "needs_review",
       "evidence": [
         {
           "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        },
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
           "base": "fc66b636447bc327c8929e174a221fe79403fa70",
           "head": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2"
+        }
+      ]
+    },
+    {
+      "id": "f68217d87ae33e500e24c7d1a8e835be3e86d2d5e801def4d6ee8a8977410b3c",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/activeRead.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "f818a2f606824738a602ff028a5b830f6762baeb93f424e412d547496928043b",
+      "key": "path:Xiaonai888/Shadow-Backend:sql/20261223_distribution_cohort_baseline.sql",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
@@ -2330,6 +5029,30 @@
       ]
     },
     {
+      "id": "fad82734d7732d5d8c6ae069f85bb7441d42401e2f7a705a0de8fa3822eda65e",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/decisionEngine/verification/riskBoundaries.test.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
+      "id": "fd1ee449f0ae1f76b8b81db8550f4df1b2eb902075f0866bc9061d10f425c2c8",
+      "key": "path:Xiaonai888/Shadow-Backend:src/binance/demoOrderSubmit.mjs",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
+        }
+      ]
+    },
+    {
       "id": "fd4135bcd4695f7cc9cc9ace66ef05352047294204b616f496f8819c1cbdd852",
       "key": "path:Xiaonai888/Web-React-2:apply-stage5.mjs",
       "status": "needs_review",
@@ -2338,6 +5061,18 @@
           "repository": "Xiaonai888/Web-React-2",
           "base": "4dd788cd92ea9feea5b1c4b65970b6bc6ace2256",
           "head": "8d92c54e0565057699272e49feeff2848f40d989"
+        }
+      ]
+    },
+    {
+      "id": "fd7fd0377bcbc591eb2c854ba4ca8a91d67c84d17d59ce2ce43375c0c5104687",
+      "key": "path:Xiaonai888/Shadow-Backend:.github/workflows/binance-database-test.yml",
+      "status": "needs_review",
+      "evidence": [
+        {
+          "repository": "Xiaonai888/Shadow-Backend",
+          "base": "d77c773c3ef43fed02b4353dcf6af5d410ca2dc2",
+          "head": "fa267c72dbecc9da28114c8120f8f99ee0c124d2"
         }
       ]
     },
