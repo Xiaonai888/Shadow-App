@@ -1,0 +1,46 @@
+name: Shadow Web UI Measure
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Clone and build Web
+        run: |
+          git clone --depth 1 --branch main https://github.com/Xiaonai888/Web-React-2.git "$RUNNER_TEMP/shadow-web"
+          cd "$RUNNER_TEMP/shadow-web"
+          npm ci
+          npm run build
+      - name: Install isolated browser tooling
+        run: |
+          mkdir -p "$RUNNER_TEMP/ui-tool"
+          cp scripts/ui-reference/measure.mjs "$RUNNER_TEMP/ui-tool/"
+          cd "$RUNNER_TEMP/ui-tool"
+          npm install --no-save --ignore-scripts playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Measure guest Web locally
+        run: |
+          mkdir -p ui-measure-output
+          git -C "$RUNNER_TEMP/shadow-web" rev-parse HEAD > ui-measure-output/web-commit.txt
+          cd "$RUNNER_TEMP/shadow-web"
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:4173/me >/dev/null && break; sleep 1; done
+          node "$RUNNER_TEMP/ui-tool/measure.mjs" "$GITHUB_WORKSPACE/ui-measure-output"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shadow-web-ui-measure
+          path: ui-measure-output/
+          if-no-files-found: error
+          retention-days: 14
