@@ -1,0 +1,6 @@
+import React from 'react';
+import {Pressable,Text,TextInput,View} from 'react-native';
+import {useAppState} from '../core/AppState';
+export function AuthorStoriesHeader({title,searchLabel,searchOpen,query,onQuery,onToggle}:{title:string;searchLabel:string;searchOpen:boolean;query:string;onQuery:(s:string)=>void;onToggle:()=>void}){
+ const {theme}=useAppState();return <View style={{minHeight:62,flexDirection:'row',alignItems:'center',borderBottomWidth:1,borderColor:theme.border,backgroundColor:theme.surface,paddingHorizontal:14}}>{searchOpen?<TextInput autoFocus accessibilityLabel={searchLabel} placeholder={searchLabel} placeholderTextColor={theme.muted} value={query} onChangeText={onQuery} style={{flex:1,minHeight:42,borderRadius:22,borderWidth:1,borderColor:theme.border,paddingHorizontal:16,color:theme.text}}/>:<><View style={{width:42}}/><Text style={{flex:1,textAlign:'center',fontSize:15,fontWeight:'600',color:theme.text}}>{title}</Text></>}<Pressable accessibilityRole="button" accessibilityLabel={searchOpen?'Close':searchLabel} onPress={onToggle} style={{width:42,height:44,alignItems:'center',justifyContent:'center'}}><Text style={{fontSize:24,color:theme.text}}>{searchOpen?'×':'⌕'}</Text></Pressable></View>;
+}
