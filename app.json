@@ -32,6 +32,16 @@
       "eas": {
         "projectId": "3e14c300-3656-424f-909f-470c08d867e8"
       }
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Shadow needs access to photos you select for a Reader Post.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
