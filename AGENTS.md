@@ -159,3 +159,17 @@ of native implementation or device verification.
 
 Preserve the working synchronization foundation and
 continue improving it incrementally.
+
+## Mandatory UI Reference System
+
+Before any UI implementation, read:
+- docs/ui-reference/AI_UI_GATE.md
+- docs/ui-reference/UI_HANDOFF.md
+- docs/ui-reference/VISUAL_AUDIT.md
+
+Use current Web measurements, verified design
+tokens, real assets and shared native components.
+
+Never guess UI dimensions or redesign Web layouts.
+Missing native evidence means NOT VERIFIED.
+Keep OTA publication manual and owner-controlled.
