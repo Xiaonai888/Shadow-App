@@ -1,0 +1,2 @@
+# UI migration handoff
+Read AI_UI_GATE.md before every UI task. Record route, Web/App commit, reference run, visual audit run, matching state and viewport, native screenshot evidence, differences, type/bundle results, interaction checks, owner review and rollback commit. Current scope: Mine guest English light only. Native visual parity remains unverified. Extend measurements per route/state before migration. Existing feature-sync and manual OTA remain unchanged.
