@@ -38,8 +38,8 @@ export function AuthorDashboardScreen({account}:{account:Account}){
  const counters=[
   {label:t.published,value:owned.items.filter(x=>x.status==='published').length,symbol:'▤'},
   {label:t.draft,value:owned.items.filter(x=>x.status==='draft').length,symbol:'▧'},
-  {label:t.views,value:owned.items.reduce((sum,x)=>sum+x.views,0),symbol:'◉'},
-  {label:t.likes,value:owned.items.reduce((sum,x)=>sum+x.likes,0),symbol:'♥'},
+  {label:t.views,value:owned.items.reduce<number>((sum,x)=>sum+x.views,0),symbol:'◉'},
+  {label:t.likes,value:owned.items.reduce<number>((sum,x)=>sum+x.likes,0),symbol:'♥'},
  ];
  return <View style={{backgroundColor:theme.page}}>
   <AuthorDashboardHero name={author?.name||''} avatar={author?.avatar} title={t.title} subtitle={t.keep} greeting={t.greeting}/>

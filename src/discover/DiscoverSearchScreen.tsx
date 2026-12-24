@@ -32,7 +32,7 @@ export function DiscoverSearchScreen(){
  const [tab,setTab]=useState<DiscoverSearchType>('all');
  const [result,setResult]=useState<DiscoverSearchData|null>(null);
  const [busy,setBusy]=useState(false),[failed,setFailed]=useState(false),[revision,setRevision]=useState(0);
- const searchRef=useRef<TextInput>(null);
+ const searchRef=useRef<React.ElementRef<typeof TextInput>>(null);
  useEffect(()=>{const timer=setTimeout(()=>setSettled(term.trim()),420);return()=>clearTimeout(timer);},[term]);
  useEffect(()=>{
   const query=settled.trim();
