@@ -41,3 +41,19 @@ Use this format at the beginning and end of **each** scoped App change. The actu
 ## One-line instructions to the next AI
 
 > Read current Web, App, Backend and `shadow-sync-memory` sources before editing. Follow `AGENTS.md`, `src/AGENTS.md` and `docs/SHADOW_WEB_APP_PARITY.md`. Treat the current Web mobile UI as source of truth, do not redesign. Preserve existing security, cache and feature-sync systems. Deliver complete 3–5 files as a tested ZIP. Keep OTA owner-manual; do not publish.
+
+## Required UI Evidence Checklist
+
+- [ ] Current Web and App commits recorded.
+- [ ] Route-specific UI reference inspected.
+- [ ] Measured design tokens reviewed.
+- [ ] Real fonts and icons inspected.
+- [ ] Shared native components reused.
+- [ ] TypeScript and bundle checks executed.
+- [ ] Web and native screenshots compared.
+- [ ] Remaining differences documented.
+- [ ] Device interactions verified.
+- [ ] Owner approval recorded.
+
+Unchecked items remain NOT VERIFIED.
+Never publish OTA automatically.
