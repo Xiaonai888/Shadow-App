@@ -174,7 +174,10 @@ export function ReelsScreen({active}:{active:boolean}){
  const action=(label:string,fn:()=>void)=><Pressable accessibilityRole="button" accessibilityLabel={label} onPress={fn} style={{paddingHorizontal:16,paddingVertical:11,borderRadius:18,backgroundColor:'#27272a'}}><Text style={{color:'white',fontWeight:'600',fontSize:13}}>{label}</Text></Pressable>;
  return <View style={{flex:1,backgroundColor:'#09090b'}}>
   <View style={{minHeight:50,flexDirection:'row',justifyContent:'space-between',alignItems:'center',paddingHorizontal:15,backgroundColor:'#111114'}}>
-   <Pressable accessibilityRole="button" accessibilityLabel="Reels settings" onPress={()=>setSettings(true)} style={{width:58,paddingVertical:10}}><Text style={{color:'white',fontSize:23}}>⚙</Text></Pressable>
+   <View style={{width:69,flexDirection:'row',alignItems:'center',gap:7}}>
+    <Pressable accessibilityRole="button" accessibilityLabel={language==='km'?'ស្វែងរក':'Search'} onPress={()=>{setCommentsVideo(null);setEchoVideo(null);setSettings(false);open('search');}} style={{minWidth:34,minHeight:44,justifyContent:'center'}}><Text style={{color:'white',fontSize:23}}>⌕</Text></Pressable>
+    <Pressable accessibilityRole="button" accessibilityLabel="Reels settings" onPress={()=>setSettings(true)} style={{minWidth:28,minHeight:44,justifyContent:'center'}}><Text style={{color:'white',fontSize:21}}>⚙</Text></Pressable>
+   </View>
    <View style={{flexDirection:'row',gap:22,alignItems:'center'}}>
     {(['following','forYou'] as const).map(k=><Pressable key={k} accessibilityRole="tab" accessibilityState={{selected:tab===k}} onPress={()=>switchTab(k)} style={{minHeight:45,justifyContent:'center',borderBottomWidth:tab===k?2:0,borderBottomColor:'#fff'}}><Text style={{color:tab===k?'white':'#a1a1aa',fontSize:16,fontWeight:tab===k?'700':'500'}}>{w[k]}</Text></Pressable>)}
    </View>
