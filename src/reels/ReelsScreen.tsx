@@ -12,6 +12,7 @@ import {loadReels,type Reel} from './reelsApi';
 import {ReelsEngagement} from './ReelsEngagement';
 import {ReelsCommentsSheet} from './ReelsCommentsSheet';
 import {fetchFollowedAuthors,changeAuthorFollow,validAuthorUsername} from './reelsFollowingApi';
+import {ReelsSettingsSheet} from './ReelsSettingsSheet';
 import {ReelsEchoSheet} from './ReelsEchoSheet';
 import {reportFastReelView} from './reelsViewApi';
 
@@ -28,6 +29,7 @@ const wording={
 export function ReelsScreen({active}:{active:boolean}){
  const {language,t}=useAppState(),w=wording[language];
  const {account}=useAccount(),{open,openPublicAuthor}=useNavigation();
+ const [settings,setSettings]=useState(false),[speed,setSpeed]=useState(1),[autoNext,setAutoNext]=useState(false);
  const [tab,setTab]=useState<Tab>('forYou');
  const [commentsVideo,setCommentsVideo]=useState<string|null>(null);
  const [echoVideo,setEchoVideo]=useState<string|null>(null);
@@ -137,7 +139,7 @@ export function ReelsScreen({active}:{active:boolean}){
  }
  function refresh(){
   if(request.current||Date.now()-lastManual.current<manualCooldown)return;
-  lastManual.current=Date.now();offset.current=0;setCurrentIndex(0);setItems([]);setHasMore(true);setError(false);lastRequest.current=0;
+  lastManual.current=Date.now();listRef.current?.scrollToOffset({offset:0,animated:false});offset.current=0;setCurrentIndex(0);setItems([]);setHasMore(true);setError(false);lastRequest.current=0;
   if(tab==='following'&&account){setFollowingLoaded(false);followingLoadedAt.current=0;setFollowingError('');}
   void load(true);
  }
@@ -172,7 +174,7 @@ export function ReelsScreen({active}:{active:boolean}){
  const action=(label:string,fn:()=>void)=><Pressable accessibilityRole="button" accessibilityLabel={label} onPress={fn} style={{paddingHorizontal:16,paddingVertical:11,borderRadius:18,backgroundColor:'#27272a'}}><Text style={{color:'white',fontWeight:'600',fontSize:13}}>{label}</Text></Pressable>;
  return <View style={{flex:1,backgroundColor:'#09090b'}}>
   <View style={{minHeight:50,flexDirection:'row',justifyContent:'space-between',alignItems:'center',paddingHorizontal:15,backgroundColor:'#111114'}}>
-   <View style={{width:58}}/>
+   <Pressable accessibilityRole="button" accessibilityLabel="Reels settings" onPress={()=>setSettings(true)} style={{width:58,paddingVertical:10}}><Text style={{color:'white',fontSize:23}}>⚙</Text></Pressable>
    <View style={{flexDirection:'row',gap:22,alignItems:'center'}}>
     {(['following','forYou'] as const).map(k=><Pressable key={k} accessibilityRole="tab" accessibilityState={{selected:tab===k}} onPress={()=>switchTab(k)} style={{minHeight:45,justifyContent:'center',borderBottomWidth:tab===k?2:0,borderBottomColor:'#fff'}}><Text style={{color:tab===k?'white':'#a1a1aa',fontSize:16,fontWeight:tab===k?'700':'500'}}>{w[k]}</Text></Pressable>)}
    </View>
@@ -183,13 +185,13 @@ export function ReelsScreen({active}:{active:boolean}){
    <FlatList ref={listRef} data={visible} keyExtractor={x=>x.id} style={{flex:1}} pagingEnabled
     snapToInterval={height} decelerationRate="fast" getItemLayout={(_,i)=>({length:height,offset:height*i,index:i})}
     initialNumToRender={1} maxToRenderPerBatch={2} windowSize={3} removeClippedSubviews={false}
-    extraData={{currentIndex,canPlay,muted,following,followBusy}}
+    extraData={{currentIndex,canPlay,muted,following,followBusy,speed,autoNext}}
     onScrollBeginDrag={startDrag} onScrollEndDrag={finishDrag} onMomentumScrollEnd={scrolled}
     onEndReached={()=>{if(hasMore&&visible.length>0&&!loading&&items.length<MAX_ITEMS)void load();}}
     onEndReachedThreshold={0.4}
     renderItem={({item,index})=><View style={{height,backgroundColor:'#060607'}}>
       {canPlay&&index===currentIndex?
-       <ReelsYouTubePlayer key={item.id} reel={item} muted={muted} onMutedChange={setMuted} language={language} onPlaying={()=>onActualPlayback(item.id)} onQualifiedWatch={(seconds,duration)=>onQualifiedPlayback(item.id,seconds,duration)}/>:
+       <ReelsYouTubePlayer key={item.id} reel={item} muted={muted} onMutedChange={setMuted} language={language} speed={speed} onEnded={()=>{if(autoNext&&index+1<visible.length){setCurrentIndex(index+1);listRef.current?.scrollToOffset({offset:(index+1)*height,animated:true});}}} onPlaying={()=>onActualPlayback(item.id)} onQualifiedWatch={(seconds,duration)=>onQualifiedPlayback(item.id,seconds,duration)}/>:
        <View style={{flex:1,justifyContent:'center',backgroundColor:'#050505'}}><Image source={{uri:item.thumbnail}} resizeMode="contain" style={{width:'100%',height:'100%'}}/><View style={{position:'absolute',alignSelf:'center',borderRadius:40,padding:13,backgroundColor:'rgba(0,0,0,0.6)'}}><Text style={{color:'white',fontSize:22}}>▶</Text></View></View>}
       <View style={{backgroundColor:'#111114',paddingHorizontal:14,paddingVertical:8,minHeight:68,justifyContent:'center',gap:4}}>
        <View style={{flexDirection:'row',alignItems:'center',gap:8}}>
@@ -211,6 +213,7 @@ export function ReelsScreen({active}:{active:boolean}){
     ListFooterComponent={visible.length>0&&(hasMore||loading||error)?<View style={{minHeight:96,justifyContent:'center',alignItems:'center',gap:8}}>{loading?<ActivityIndicator color="white"/>:action(error?w.retry:w.more,()=>void load(error))}</View>:null}/>
   </View>
   <ReelsCommentsSheet videoId={commentsVideo} account={account} language={language} onClose={()=>setCommentsVideo(null)} onLogin={()=>open('login')}/>
+  <ReelsSettingsSheet visible={settings&&active&&foreground} language={language} speed={speed} onSpeed={setSpeed} autoNext={autoNext} onAutoNext={setAutoNext} youtubeId={visible[currentIndex]?.youtubeId} onClose={()=>setSettings(false)}/>
   <ReelsEchoSheet videoId={echoVideo} account={account} language={language} onClose={()=>setEchoVideo(null)} onLogin={()=>open('login')}/>
  </View>;
 }

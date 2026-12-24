@@ -21,6 +21,7 @@ function htmlFor(id:string){
  const iframe=document.getElementById('shadow-youtube');
  function tell(kind,detail){if(window.ReactNativeWebView)window.ReactNativeWebView.postMessage(JSON.stringify({kind:kind,detail:detail==null?null:detail}));}
  function command(name,args){try{iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:name,args:args||[]}),target);}catch(e){}}
+ window.shadowRate=function(rate){if([0.5,1,1.5,2].indexOf(rate)>=0)command("setPlaybackRate",[rate]);};
  window.shadowCommand=function(name){if(['mute','unMute','playVideo','pauseVideo'].indexOf(name)>=0)command(name,[]);};
  function listen(){try{iframe.contentWindow.postMessage(JSON.stringify({event:'listening',id:'shadow-youtube'}),target);}catch(e){}}
  iframe.addEventListener('load',function(){listen();setTimeout(listen,250);setTimeout(listen,1000);tell('frame');});
@@ -39,12 +40,15 @@ function htmlFor(id:string){
 })();
 </script></body></html>`;
 }
-export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,onQualifiedWatch}:{reel:Reel;muted:boolean;onMutedChange:(value:boolean)=>void;language:string;onPlaying?:()=>void;onQualifiedWatch?:(seconds:number,duration:number)=>void}){
+export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,onQualifiedWatch,speed=1,onEnded}:{reel:Reel;muted:boolean;onMutedChange:(value:boolean)=>void;language:string;speed?:number;onEnded?:()=>void;onPlaying?:()=>void;onQualifiedWatch?:(seconds:number,duration:number)=>void}){
   const ref=useRef<WebView>(null);
   const [state,setState]=useState<PlayerState>('loading');
   const [failed,setFailed]=useState(false);
   const mutedRef=useRef(muted);mutedRef.current=muted;
   const playedRef=useRef(false);
+  const endedRef=useRef(false);
+  const rate=useCallback(()=>{ref.current?.injectJavaScript(`window.shadowRate&&window.shadowRate(${[0.5,1,1.5,2].includes(speed)?speed:1});true;`);},[speed]);
+  useEffect(()=>{rate();},[rate]);
   const playingRef=useRef(false);
   const qualifiedRef=useRef(false);
   const previousTime=useRef<number|null>(null),previousAt=useRef(0);
@@ -66,7 +70,7 @@ export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,
     const now=Date.now(),prev=previousTime.current,elapsed=previousAt.current?Math.max(0,(now-previousAt.current)/1000):0;
     previousTime.current=position;previousAt.current=now;
     const advance=prev===null?0:position-prev;
-    const allowance=Math.max(1,Math.min(3,elapsed*1.5+0.75));
+    const allowance=Math.max(1,Math.min(3,elapsed*Math.min(2,speed)+0.75));
     if(prev===null||advance<=0||advance>allowance)return; // Seeking must never count skipped positions.
     let start=Math.max(0,prev),end=Math.min(duration,position);if(end<=start)return;
     const merged:Array<[number,number]>=[];
@@ -80,11 +84,11 @@ export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,
     try{
       const m=JSON.parse(event.nativeEvent.data);
       if(m.kind==='ready'){
-        setState('ready');command(mutedRef.current?'mute':'unMute');command('playVideo');
+        setState('ready');rate();command(mutedRef.current?'mute':'unMute');command('playVideo');
       }else if(m.kind==='error'){setState('error');setFailed(true);}
       else if(m.kind==='state'){
-        if(m.detail===1){playingRef.current=true;setState('playing');if(!playedRef.current){playedRef.current=true;onPlaying?.();}}
-        else if(m.detail===2||m.detail===0){playingRef.current=false;previousTime.current=null;setState('paused');}
+        if(m.detail===1){endedRef.current=false;playingRef.current=true;setState('playing');if(!playedRef.current){playedRef.current=true;onPlaying?.();}}
+        else if(m.detail===2||m.detail===0){playingRef.current=false;previousTime.current=null;setState('paused');if(m.detail===0&&!endedRef.current){endedRef.current=true;onEnded?.();}}
         else if(m.detail===3){playingRef.current=false;previousTime.current=null;setState('loading');}
       }else if(m.kind==='progress'){progress(m.detail);}
     }catch{ /* Ignore unsolicited/invalid iframe messages. */ }
