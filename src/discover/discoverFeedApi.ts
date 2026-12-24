@@ -14,7 +14,7 @@ export type PostKind='author_post'|'reader_post';
 export type DiscoverFeedPost={
  id:string;kind:PostKind;content:string;images:string[];ownerName:string;ownerUsername:string;
  avatar:string|null;createdAt:string;likes:number;comments:number;echoes:number;
- followed:boolean;isOwner:boolean;priority:number;isEcho:boolean;postType:string;
+ followed:boolean;isOwner:boolean;priority:number;isEcho:boolean;postType:string;myReaction?:string|null;
 };
 export type DiscoverFeedPage={posts:DiscoverFeedPost[];nextCursor:string|null;hasMore:boolean};
 type CacheEntry={expires:number;reader:DiscoverFeedPost[];author:DiscoverFeedPage};
@@ -39,7 +39,7 @@ function normalize(value:unknown,kind:PostKind):DiscoverFeedPost|null{
   followed:raw.is_following===true||owner.is_following===true,
   isOwner:raw.is_owner===true||owner.is_owner===true,
   priority:number(raw.feed_priority),isEcho:raw.is_echo===true,
-  postType:safeText(raw.post_type,32),
+  postType:safeText(raw.post_type,32),myReaction:safeText(raw.my_reaction,32)||null,
  };
 }
 function normalizeList(v:unknown,kind:PostKind,max:number){

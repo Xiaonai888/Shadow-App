@@ -43,6 +43,7 @@ export function DiscoverPostsSection({active}:{active:boolean}){
   }).finally(()=>{if(request.current===controller){request.current=null;setLoading(false);}});
   return()=>{controller.abort();loadMoreRequest.current?.abort();};
  },[active,activeAccount,account?.token,revision]);
+ useEffect(()=>{if(active&&account&&!loading&&!error&&!partial&&(reader.length||author.posts.length))saveDiscoverFeedCache(account,reader,author);},[reader,author]);
  const timeline=useMemo(()=>buildDiscoverTimeline(author.posts,reader),[author,reader]);
  const retry=useCallback(()=>{if(Date.now()-lastManual.current<15000)return;lastManual.current=Date.now();setRevision(v=>v+1);},[]);
  const loadMore=useCallback(()=>{
@@ -63,7 +64,7 @@ export function DiscoverPostsSection({active}:{active:boolean}){
    loading?<ActivityIndicator color={theme.icon}/>:error?<Pressable accessibilityRole="button" onPress={retry}><Text style={{color:theme.danger}}>{w.failed} · {w.retry}</Text></Pressable>:
    <>
     {partial?<Pressable accessibilityRole="button" onPress={retry}><Text style={{color:theme.danger,fontSize:12}}>{w.partial} · {w.retry}</Text></Pressable>:null}
-    {timeline.length===0?<Text style={{color:theme.muted,fontSize:12}}>{w.empty}</Text>:timeline.map(post=><DiscoverPostCard key={`${post.kind}:${post.id}`} post={post}/>)}
+    {timeline.length===0?<Text style={{color:theme.muted,fontSize:12}}>{w.empty}</Text>:timeline.map(post=><DiscoverPostCard key={`${post.kind}:${post.id}`} post={post} update={patch=>{if(post.kind==='reader_post')setReader(old=>old.map(x=>x.id===post.id?{...x,...patch}:x));else setAuthor(old=>({...old,posts:old.posts.map(x=>x.id===post.id?{...x,...patch}:x)}));}}/>)}
     {author.hasMore&&pageCount<5?<Pressable accessibilityRole="button" disabled={moreLoading} onPress={loadMore} style={{padding:13,alignItems:'center',backgroundColor:theme.surface,borderWidth:1,borderColor:theme.border,borderRadius:10}}>{moreLoading?<ActivityIndicator color={theme.icon}/>:<Text style={{color:theme.link,fontWeight:'700'}}>{w.more}</Text>}</Pressable>:null}
    </>}
  </View>;
