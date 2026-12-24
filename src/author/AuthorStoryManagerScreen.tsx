@@ -19,13 +19,13 @@ const ROOT = 'https://shadow-backend-kucw.onrender.com/api/stories/';
 const TTL_MS = 2 * 60 * 1000;
 const LIMIT = 20;
 type Tab = 'published'|'draft'|'deleted';
-type ManagerStory = {id:string;title:string;cover:string;type:string;status:string;updated:string};
-type ManagerEpisode = {
+export type ManagerStory = {id:string;title:string;cover:string;type:string;status:string;updated:string};
+export type ManagerEpisode = {
   id:string;number:number;title:string;status:string;views:number;likes:number;
   comments:number;words:number;pages:number;earnings:number;scheduled:string;
   published:string;updated:string;free:boolean;adult:boolean;
 };
-type DeletedEpisode = {id:string;number:number;title:string;expires:string;days:number};
+export type DeletedEpisode = {id:string;number:number;title:string;expires:string;days:number};
 type ManagerBundle = {story:ManagerStory;episodes:ManagerEpisode[];deleted:DeletedEpisode[]};
 type State = {scope:string;loading:boolean;error:boolean;data:ManagerBundle|null};
 let cache = new Map<string,{expires:number;data:ManagerBundle}>();

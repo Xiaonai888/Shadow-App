@@ -3,7 +3,7 @@
  */
 import React,{useCallback,useEffect,useMemo,useRef,useState} from 'react';
 import {ActivityIndicator,Linking,Pressable,Text,View} from 'react-native';
-import WebView,{type WebViewMessageEvent} from 'react-native-webview';
+import WebView,{type WebViewMessageEvent,type WebViewProps} from 'react-native-webview';
 import type {Reel} from './reelsApi';
 
 const PARENT_ORIGIN='https://shadow-backend-kucw.onrender.com';
@@ -41,7 +41,7 @@ function htmlFor(id:string){
 </script></body></html>`;
 }
 export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,onQualifiedWatch,speed=1,onEnded}:{reel:Reel;muted:boolean;onMutedChange:(value:boolean)=>void;language:string;speed?:number;onEnded?:()=>void;onPlaying?:()=>void;onQualifiedWatch?:(seconds:number,duration:number)=>void}){
-  const ref=useRef<WebView>(null);
+  const ref=useRef<WebView<WebViewProps>>(null);
   const [state,setState]=useState<PlayerState>('loading');
   const [failed,setFailed]=useState(false);
   const mutedRef=useRef(muted);mutedRef.current=muted;
@@ -97,7 +97,7 @@ export function ReelsYouTubePlayer({reel,muted,onMutedChange,language,onPlaying,
   const isKm=language==='km';
   return <View style={{flex:1,backgroundColor:'#050505'}}>
     <View style={{flex:1,minHeight:210}}>
-      <WebView ref={ref} key={reel.id} source={{html,baseUrl:PARENT_ORIGIN+'/'}}
+      <WebView<WebViewProps> ref={ref} key={reel.id} source={{html,baseUrl:PARENT_ORIGIN+'/'}}
         javaScriptEnabled domStorageEnabled allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false}
         allowsFullscreenVideo={false} setSupportMultipleWindows={false} javaScriptCanOpenWindowsAutomatically={false}
         sharedCookiesEnabled={false} thirdPartyCookiesEnabled={false} cacheEnabled={false}

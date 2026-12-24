@@ -20,7 +20,7 @@ export function useOwnedStories(account:Account){
     });
     return()=>controller.abort();
   },[account.accountId,account.token,revision]);
-  const current=state?.owner===account.accountId&&state.token===account.token?state:{items:[],loading:true,error:false};
+  const current:Pick<State,'items'|'loading'|'error'>=state?.owner===account.accountId&&state.token===account.token?state:{items:[],loading:true,error:false};
   return {...current,refresh(){
     if(current.loading||Date.now()-lastRefresh.current<60000)return;
     lastRefresh.current=Date.now();forceNext.current=true;setRevision(x=>x+1);
