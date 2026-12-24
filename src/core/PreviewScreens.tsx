@@ -1,5 +1,6 @@
 import {DiscoverScreen} from '../discover/DiscoverScreen';
 import {ReelsScreen} from '../reels/ReelsScreen';
+import {PublicAuthorPageScreen} from '../author/PublicAuthorPageScreen';
 import {ChatStoryHomeScreen} from '../home/ChatStoryHomeScreen';
 import React,{useEffect} from 'react';
 import {MangaHomeScreen} from '../home/MangaHomeScreen';
@@ -54,6 +55,7 @@ export function ShadowShell(){
  {stack.some(item=>item.name==='reels')&&<View style={{flex:1,display:reels?'flex':'none'}}><ReelsScreen active={reels}/></View>}
  {stack.some(item=>item.name==='discover')&&<View style={{flex:1,display:discover?'flex':'none'}}><DiscoverScreen active={discover}/></View>}
  {searchMounted&&<View style={{flex:1,display:route.name==='search'?'flex':'none'}}><SearchScreen key={searchType} type={searchType} onOpenStory={openStory}/></View>}
+ {route.name==='authorPublic'&&<PublicAuthorPageScreen key={route.username} username={route.username} active={true}/>}
  {storyRoute&&<View style={{flex:1,display:route.name==='story'?'flex':'none'}}><StoryDetailScreen storyId={storyRoute.storyId} onOpenEpisode={item=>openEpisode(storyRoute.storyId,item.id)}/></View>}
  {route.name==='episode'&&<EpisodeReaderScreen key={route.episodeId} account={account} storyId={route.storyId} episodeId={route.episodeId} onLogin={()=>open('login')}/>}
  {mineMounted&&<View style={{flex:1,display:mine?'flex':'none'}}>{ready?<AccountProfileScreen key={account?.accountId??'guest'} onSignedOut={()=>navigateFooter('/me')}/>:<ActivityIndicator color={theme.icon}/>}</View>}
