@@ -31,7 +31,7 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Resolve missing Expo native dependencies
         run: |
-          missing=$(node -e 'const p=require("./package.json").dependencies; console.log(["expo-secure-store","expo-crypto","expo-image-picker","expo-image-manipulator","expo-file-system"].filter(n=>!p[n]).join(" "))')
+          missing=$(node -e 'const p=require("./package.json").dependencies; console.log(["expo-secure-store","expo-crypto","expo-image-picker","expo-image-manipulator","expo-file-system","react-native-webview"].filter(n=>!p[n]).join(" "))')
           if [ -n "$missing" ]; then
             npx --no-install expo install $missing --npm
           fi
