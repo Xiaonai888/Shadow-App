@@ -3,7 +3,7 @@
     "name": "Shadow",
     "slug": "shadow-app",
     "owner": "shadow-platform",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "orientation": "default",
     "userInterfaceStyle": "light",
     "icon": "./assets/shadow-icon.png",
@@ -21,8 +21,8 @@
       }
     },
     "runtimeVersion": {
-      "policy": "appVersion"
-    },
+  "policy": "fingerprint"
+},
     "updates": {
       "url": "https://u.expo.dev/3e14c300-3656-424f-909f-470c08d867e8",
       "checkAutomatically": "NEVER",
