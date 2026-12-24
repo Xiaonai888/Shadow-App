@@ -1,0 +1,45 @@
+name: Shadow UI Reference Export
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export-ui-reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Test exporter
+        run: node --test scripts/ui-reference/export.test.mjs
+
+      - name: Clone Shadow Web
+        run: |
+          git clone --depth 1 --branch main \
+            https://github.com/Xiaonai888/Web-React-2.git \
+            "$RUNNER_TEMP/shadow-web"
+
+      - name: Export UI reference
+        run: |
+          node scripts/ui-reference/export.mjs \
+            "$RUNNER_TEMP/shadow-web" \
+            "$GITHUB_WORKSPACE" \
+            ui-reference-output/mine.json
+
+      - name: Upload UI reference
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-ui-reference
+          path: ui-reference-output/
+          retention-days: 14
+          if-no-files-found: error
