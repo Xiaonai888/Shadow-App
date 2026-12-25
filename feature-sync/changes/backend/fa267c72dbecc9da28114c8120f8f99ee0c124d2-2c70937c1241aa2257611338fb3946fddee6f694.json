@@ -1,0 +1,1757 @@
+{
+  "repository": "Xiaonai888/Shadow-Backend",
+  "base": "fa267c72dbecc9da28114c8120f8f99ee0c124d2",
+  "head": "2c70937c1241aa2257611338fb3946fddee6f694",
+  "commits": [
+    {
+      "commit": "579ce3e3317845e6c0cb192626ab608a2c0f224b",
+      "paths": [
+        "src/routes/authorStore.routes.js",
+        "src/services/withdrawalTelegramReport.service.js"
+      ]
+    },
+    {
+      "commit": "c31800c27d49bfa80de9249ad56ba690b6ff2304",
+      "paths": [
+        "src/binance/decisionEngine/runtime/INTEGRATION.md",
+        "src/binance/decisionEngine/runtime/decisionIdentity.mjs",
+        "src/binance/decisionEngine/runtime/decisionIdentity.test.mjs",
+        "src/binance/decisionEngine/runtime/runtimePreview.mjs",
+        "src/binance/decisionEngine/runtime/runtimePreview.test.mjs"
+      ]
+    },
+    {
+      "commit": "b669e343ab3314d571953e3d29292365b624ea35",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTIVE_LIFECYCLE.md",
+        "src/binance/decisionEngine/runtime/protectiveExitPreview.mjs",
+        "src/binance/decisionEngine/runtime/protectiveExitPreview.test.mjs",
+        "src/binance/decisionEngine/runtime/protectiveFixtures.mjs",
+        "src/binance/decisionEngine/runtime/protectiveState.mjs"
+      ]
+    },
+    {
+      "commit": "38f03a3df22dc7db3791eb863b54313ec8027501",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTIVE_STORAGE.md",
+        "src/binance/decisionEngine/runtime/protectiveDraftStore.mjs",
+        "src/binance/decisionEngine/runtime/protectiveDraftStore.test.mjs"
+      ]
+    },
+    {
+      "commit": "a8c2ce469bb3fe0876e64c3c630a3970ca3ccd1c",
+      "paths": [
+        "sql/098_demo_protective_drafts.sql",
+        "sql/098_verify_demo_protective_drafts.sql"
+      ]
+    },
+    {
+      "commit": "f471de18ff62be8866c98f84af947e4236d4bf1d",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTED_RESERVATION.md",
+        "src/binance/decisionEngine/runtime/protectedDemoReservation.mjs",
+        "src/binance/decisionEngine/runtime/protectedDemoReservation.test.mjs"
+      ]
+    },
+    {
+      "commit": "83c3b8ed8145d11a3fa797beb058880f424d855b",
+      "paths": [
+        "sql/099_protected_demo_reservation.sql",
+        "sql/099_verify_protected_demo_reservation.sql"
+      ]
+    },
+    {
+      "commit": "7e408ed7d6b0bada0f89f208a32f905e08e761cf",
+      "paths": [
+        "scripts/apply-telegram-withdrawal-integration.mjs",
+        "scripts/register-withdrawal-telegram-webhook.mjs"
+      ]
+    },
+    {
+      "commit": "99b005ac1ae76c26908b37ec30a11ead05d3f596",
+      "paths": [
+        "src/services/withdrawalTelegramReport.service.js"
+      ]
+    },
+    {
+      "commit": "0fa8f94c00d3ca337a84c54fc81c4aa68d2146ea",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTIVE_FILL_RECONCILIATION.md",
+        "src/binance/decisionEngine/runtime/protectiveFillEvidence.mjs",
+        "src/binance/decisionEngine/runtime/protectiveFillEvidence.test.mjs",
+        "src/binance/decisionEngine/runtime/protectiveReconciliationReader.mjs",
+        "src/binance/decisionEngine/runtime/protectiveReconciliationReader.test.mjs"
+      ]
+    },
+    {
+      "commit": "1efad7a7b375fcc1ff64599f6dc6eb6d963da0b1",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTIVE_STATE_BINDING.md",
+        "src/binance/decisionEngine/runtime/protectiveStateBinding.mjs",
+        "src/binance/decisionEngine/runtime/protectiveStateBinding.test.mjs"
+      ]
+    },
+    {
+      "commit": "a182dafbc25f31ef770b069d86ad590a8ff0c95a",
+      "paths": [
+        "sql/101_demo_protective_state.sql",
+        "sql/101_verify_demo_protective_state.sql"
+      ]
+    },
+    {
+      "commit": "8b6005651b029ad24950bc62679790ddc5e8f383",
+      "paths": [
+        "src/binance/decisionEngine/runtime/EXIT_RECOVERY.md",
+        "src/binance/decisionEngine/runtime/exitRecoveryGate.mjs",
+        "src/binance/decisionEngine/runtime/exitRecoveryGate.test.mjs",
+        "src/binance/decisionEngine/runtime/exitRevision.mjs",
+        "src/binance/decisionEngine/runtime/exitRevision.test.mjs"
+      ]
+    },
+    {
+      "commit": "ec2fcc5ee553f8d3375bcf5bdc6948b09663c251",
+      "paths": [
+        "src/services/telegramPromotion/khmerCaptionsV2.service.js"
+      ]
+    },
+    {
+      "commit": "aa578e579986330025c2d0955896f5ce269191c3",
+      "paths": [
+        "src/binance/decisionEngine/market/closedCandleLoader.mjs",
+        "src/binance/decisionEngine/market/marketDataAdapter.mjs",
+        "src/binance/decisionEngine/market/marketDataAdapter.test.mjs",
+        "src/binance/decisionEngine/runtime/marketScanner.mjs",
+        "src/binance/decisionEngine/runtime/marketScanner.test.mjs"
+      ]
+    },
+    {
+      "commit": "f64075674fdf840cecabda3bf566acb75194a165",
+      "paths": [
+        "src/services/telegramPromotion/khmerCaptionsV2.service.js"
+      ]
+    },
+    {
+      "commit": "e2fb4b3594bb9c5f5ac146db0a3a56cdfe6ad66d",
+      "paths": [
+        "src/binance/decisionEngine/runtime/RESEARCH_SCAN_PREVIEW_BRIDGE.md",
+        "src/binance/decisionEngine/runtime/researchScanPreviewBridge.mjs",
+        "src/binance/decisionEngine/runtime/researchScanPreviewBridge.test.mjs",
+        "src/binance/decisionEngine/runtime/researchScanReport.mjs",
+        "src/binance/decisionEngine/runtime/researchScanReport.test.mjs"
+      ]
+    },
+    {
+      "commit": "89a491518ea08d240ad2b07acad197420abea035",
+      "paths": [
+        "src/binance/decisionEngine/runtime/RESEARCH_DURABLE_TICK_ASSEMBLY.md",
+        "src/binance/decisionEngine/runtime/durableResearchPreviewTick.mjs",
+        "src/binance/decisionEngine/runtime/durableResearchPreviewTick.test.mjs",
+        "src/binance/decisionEngine/runtime/researchRuntimeAssembly.mjs",
+        "src/binance/decisionEngine/runtime/researchRuntimeAssembly.test.mjs"
+      ]
+    },
+    {
+      "commit": "ecfded06e8ff4f6829b4f2e828b2c018ac3d5f0f",
+      "paths": [
+        "src/binance/decisionEngine/runtime/PROTECTIVE_EXIT_RESERVATION.md",
+        "src/binance/decisionEngine/runtime/protectiveExitReservation.mjs",
+        "src/binance/decisionEngine/runtime/protectiveExitReservation.test.mjs"
+      ]
+    },
+    {
+      "commit": "33f3362c729add5cbe220f8aba329033b149f5a1",
+      "paths": [
+        "sql/107_demo_protective_exit_reservation.sql",
+        "sql/107_verify_demo_protective_exit_reservation.sql"
+      ]
+    },
+    {
+      "commit": "0bd22008c63650175dab5613ea0b4d385097dd9c",
+      "paths": [
+        "src/binance/demoAtomicStore.mjs",
+        "src/binance/demoOrderExecution.mjs",
+        "src/binance/demoTradingRuntime.mjs",
+        "src/binance/guardedDemoExecution.mjs",
+        "src/binance/orderSafety.mjs"
+      ]
+    },
+    {
+      "commit": "d7b4eca7e16099cdea5209b59517119b96a1821a",
+      "paths": [
+        "src/binance/decisionEngine/runtime/protectiveExitReservation.mjs",
+        "src/binance/decisionEngine/runtime/protectiveExitReservation.test.mjs",
+        "src/binance/demoAtomicStore.mjs",
+        "src/binance/demoMarketData.mjs",
+        "src/binance/demoTradingRuntime.mjs"
+      ]
+    },
+    {
+      "commit": "d311f7ac7929c7e00c0e45a6130d6ca0675ee737",
+      "paths": [
+        "src/binance/recoveryEvidenceGate.mjs",
+        "src/binance/recoveryEvidenceGate.test.mjs",
+        "src/binance/recoveryReleaseInvariant.mjs",
+        "src/binance/recoveryReleaseInvariant.test.mjs",
+        "src/binance/recoverySafetyRegression.test.mjs"
+      ]
+    },
+    {
+      "commit": "023a052baf6e009939899247d6fd37a88cc110f2",
+      "paths": [
+        "src/binance/sharedRecovery.mjs",
+        "src/binance/sharedRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "18165b580a1b678c99d16505fd58bffca1404bf8",
+      "paths": [
+        "sql/111_binance_pending_recovery_evidence.sql",
+        "sql/111_verify_binance_pending_recovery_evidence.sql"
+      ]
+    },
+    {
+      "commit": "7e007068160ff43d310f8f1dab44ee6b88486e49",
+      "paths": [
+        "src/binance/decisionEngine/runtime/protectiveExitOutcome.mjs",
+        "src/binance/decisionEngine/runtime/protectiveExitOutcome.test.mjs"
+      ]
+    },
+    {
+      "commit": "05ffc36f3ca57037f87aafe3a212b7f6d63b8deb",
+      "paths": [
+        "sql/113_protective_exit_recovery.sql",
+        "sql/113_verify_protective_exit_recovery.sql"
+      ]
+    },
+    {
+      "commit": "9fc937fc283306eb063b497413945e4c43774a77",
+      "paths": [
+        "sql/114_protective_arm_state.sql",
+        "sql/114_verify_protective_arm_state.sql"
+      ]
+    },
+    {
+      "commit": "9f8ac195d2ca273521b93e6dd9373c9b81e18fd4",
+      "paths": [
+        "src/binance/decisionEngine/runtime/executionReviewSafety.test.mjs",
+        "src/binance/decisionEngine/runtime/independentExecutionReview.mjs",
+        "src/binance/decisionEngine/runtime/independentExecutionReview.test.mjs",
+        "src/binance/decisionEngine/runtime/quoteProvenance.mjs",
+        "src/binance/decisionEngine/runtime/quoteProvenance.test.mjs"
+      ]
+    },
+    {
+      "commit": "4e0d71dfebdfb0ed08c42da16daa4b8f619d4738",
+      "paths": [
+        "src/services/telegramPromotion/khmerCaptionsV2.service.js"
+      ]
+    },
+    {
+      "commit": "eab5c946f770e4b5feaa14817038aec76ae915c2",
+      "paths": [
+        "src/binance/decisionEngine/runtime/researchDecisionScope.mjs",
+        "src/binance/decisionEngine/runtime/researchDecisionScope.test.mjs",
+        "src/binance/decisionEngine/runtime/riskBoundResearchAdapter.mjs",
+        "src/binance/decisionEngine/runtime/riskBoundResearchAdapter.test.mjs",
+        "src/binance/decisionEngine/runtime/riskBoundResearchBoundary.test.mjs"
+      ]
+    },
+    {
+      "commit": "545f92a533af74767786dde3b370667704d327b1",
+      "paths": [
+        "src/binance/decisionEngine/runtime/protectiveArmRevision.mjs",
+        "src/binance/decisionEngine/runtime/protectiveExitFinalization.mjs",
+        "src/binance/decisionEngine/runtime/protectiveRecoveryContinuation.mjs",
+        "src/binance/decisionEngine/runtime/protectiveRecoveryContinuation.test.mjs",
+        "src/binance/decisionEngine/runtime/protectiveRecoverySafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "d6195bf329f8f4f4875f9a8ec815255948337e84",
+      "paths": [
+        "src/binance/recoveryRuntime.mjs",
+        "src/binance/sharedRecovery.mjs",
+        "src/binance/sharedRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "ffc9da795975dbe550cdfed8548a027df0d9c2c8",
+      "paths": [
+        "sql/118_atomic_protective_recovery.sql",
+        "sql/118_verify_atomic_protective_recovery.sql"
+      ]
+    },
+    {
+      "commit": "075cd2a60409fb775676dcd1fa7876aa3b8857a5",
+      "paths": [
+        "src/binance/decisionEngine/runtime/protectiveArmedReservationContract.test.mjs",
+        "src/binance/decisionEngine/runtime/protectiveArmedRevisionSafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "689357bd90c3b714c51a7f79b41bb5df2a17a725",
+      "paths": [
+        "sql/119_audit_protective_revision_state.sql",
+        "sql/119_require_armed_exit_revision.sql",
+        "sql/119_verify_require_armed_exit_revision.sql"
+      ]
+    },
+    {
+      "commit": "ddc144acd6f2d2b99dc882b1407984151d778328",
+      "paths": [
+        "src/binance/accountFoundationContract.test.mjs",
+        "src/binance/accountStore.mjs",
+        "src/binance/accountStore.test.mjs"
+      ]
+    },
+    {
+      "commit": "d5869125258bfdcdd4605177b70776a13ddd3ef5",
+      "paths": [
+        "sql/120_account_foundation_guard.sql",
+        "sql/120_verify_account_foundation_guard.sql"
+      ]
+    },
+    {
+      "commit": "ef21b6aadb78860baf7a6c8435d5a7b2837d7468",
+      "paths": [
+        "src/binance/accountFoundationFlowRegression.test.mjs",
+        "src/binance/accountFoundationMultiWorker.test.mjs",
+        "src/binance/accountFoundationSecurityRegression.test.mjs"
+      ]
+    },
+    {
+      "commit": "315ec3980557d0e5d4a59bb67aaa650a08721ddb",
+      "paths": [
+        "sql/121_staging_account_limit_transaction.sql",
+        "sql/121_staging_account_switch_guard_transaction.sql"
+      ]
+    },
+    {
+      "commit": "69e9ab9994d9733c72ee5ef5f2652be55787d9d6",
+      "paths": [
+        "src/binance/accountFoundationFinalGate.test.mjs",
+        "src/binance/accountStore.mjs",
+        "src/binance/accountStore.test.mjs"
+      ]
+    },
+    {
+      "commit": "2a845446eb94a147815a408ea4cfbfaab310a6c0",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "8e32cd842122e26b976d9fbba6d00c2ae0cbc406",
+      "paths": [
+        "sql/122_account_foundation_final_audit_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "cb1cf3352ac0b3f646130b4a9eb0cd5c56077be2",
+      "paths": [
+        "src/binance/demoAtomicControl.test.mjs"
+      ]
+    },
+    {
+      "commit": "8ef8695c7fa159ecf6563a07d3167a977ada2eb7",
+      "paths": [
+        "src/binance/decisionEngine/runtime/marketScanner.mjs",
+        "src/binance/decisionEngine/runtime/marketScanner.test.mjs",
+        "src/binance/decisionEngine/runtime/marketScannerStopRace.test.mjs",
+        "src/binance/decisionEngine/runtime/researchRuntimeAssembly.test.mjs"
+      ]
+    },
+    {
+      "commit": "a2fa4095ee6afa4d106dd40686cf3fac0656250d",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "b7c309e389ab182d1a65ba54874ef6bfa912ef27",
+      "paths": [
+        ".github/workflows/binance-final-verification.yml"
+      ]
+    },
+    {
+      "commit": "858ebfe76a081bba6b69bcad944db4df71aca6cc",
+      "paths": [
+        "src/binance/decisionEngine/verification/dependencyAudit.mjs",
+        "src/binance/decisionEngine/verification/dependencyAudit.test.mjs"
+      ]
+    },
+    {
+      "commit": "d7e968af7bb78f22e36a1d56514dae3022dcf2ed",
+      "paths": [
+        "src/services/socialMedia/facebookOAuth.service.js"
+      ]
+    },
+    {
+      "commit": "10b7eb7a6a6eb68de080a5d818b1e07a74493c12",
+      "paths": [
+        "src/services/socialMedia/socialOAuthAdmin.service.js"
+      ]
+    },
+    {
+      "commit": "d4f8050f6c6c75e0c763769cdf77ccb00d43e4e7",
+      "paths": [
+        "src/binance/decisionEngine/runtime/reconciliationEvidenceGate.mjs",
+        "src/binance/decisionEngine/runtime/reservationEvidenceGate.mjs",
+        "src/binance/decisionEngine/verification/decisionEvidenceGate.mjs",
+        "src/binance/decisionEngine/verification/phaseFiveSevenGates.test.mjs",
+        "src/binance/decisionEngine/verification/riskEvidenceGate.mjs"
+      ]
+    },
+    {
+      "commit": "e4f76102aff4210c8b4246b78b6c0aade38355f3",
+      "paths": [
+        "src/binance/demoProtection.test.mjs",
+        "src/binance/demoProtectionCoordinator.mjs",
+        "src/binance/demoProtectionPolicy.mjs",
+        "src/binance/demoProtectionTrigger.mjs",
+        "src/binance/protectionDecimal.mjs"
+      ]
+    },
+    {
+      "commit": "7080a508df08e8056f2caa7de04de621010e697c",
+      "paths": [
+        "scripts/binance-account-foundation-postgres.sh"
+      ]
+    },
+    {
+      "commit": "0fcdb5620f50aa93f45e358e544f6e42c5cc0285",
+      "paths": [
+        ".github/workflows/binance-account-foundation-postgres.yml"
+      ]
+    },
+    {
+      "commit": "e681915c62957ca2e7e04ca043f66f904aa2ff47",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "fe3aa61443b588231e3dcddc9ca0c3481689c0aa",
+      "paths": [
+        "sql/126_account_disconnect_active_guard.sql",
+        "sql/126_staging_account_disconnect_active_guard.sql"
+      ]
+    },
+    {
+      "commit": "93eac55d4bf2d253f04eb91ba40c69f07b3146f1",
+      "paths": [
+        "src/binance/decisionEngine/runtime/reconciledFillSummary.mjs",
+        "src/binance/decisionEngine/runtime/reconciledOrderAudit.mjs",
+        "src/binance/decisionEngine/runtime/reconciledOrderAudit.test.mjs",
+        "src/binance/decisionEngine/runtime/reconciledOrderAuditReader.mjs",
+        "src/binance/decisionEngine/runtime/reconciledReservationScope.mjs"
+      ]
+    },
+    {
+      "commit": "0d4cf0b61670490949150f30eb99db0b37d8b755",
+      "paths": []
+    },
+    {
+      "commit": "e16e9cba1dacca4b7d86457e4247e1cf3a7ecd7b",
+      "paths": [
+        "src/binance/demoProtectionDurable.test.mjs",
+        "src/binance/demoProtectionDurableReader.mjs",
+        "src/binance/demoProtectionMonitor.mjs"
+      ]
+    },
+    {
+      "commit": "cf58cc66614c14c6ac6a9c9b1a57f674d552feff",
+      "paths": [
+        "sql/124_demo_protection_snapshot.sql",
+        "sql/124_verify_demo_protection_snapshot.sql"
+      ]
+    },
+    {
+      "commit": "8b5d4d8778a7355ccc45101c0aae08ff4b0288cd",
+      "paths": [
+        ".github/workflows/binance-account-foundation-postgres.yml"
+      ]
+    },
+    {
+      "commit": "99598685e7c4d6b825f85ec956325feec259b92a",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "e8a4955907301691ba036447099c4ee94be3d7b7",
+      "paths": [
+        "src/telegramWithdrawal/miniAppShell.routes.js",
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "4867d39a603ecac303681c65556b4e9f9326ed85",
+      "paths": [
+        "src/binance/decisionEngine/risk/quoteBoundProtectiveInput.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundResearchAdapter.mjs",
+        "src/binance/decisionEngine/runtime/researchMarketSnapshot.mjs",
+        "src/binance/decisionEngine/verification/quoteBoundDecisionAudit.mjs",
+        "src/binance/decisionEngine/verification/quoteBoundResearch.test.mjs"
+      ]
+    },
+    {
+      "commit": "6e3fa16edce9cb02bc7b7bafa5037e2abd3a613b",
+      "paths": [
+        "src/binance/decisionEngine/runtime/quoteBoundBatchRuntime.mjs",
+        "src/binance/decisionEngine/runtime/researchBatchReport.mjs",
+        "src/binance/decisionEngine/runtime/researchBatchSafety.test.mjs",
+        "src/binance/decisionEngine/runtime/researchBatchScope.mjs",
+        "src/binance/decisionEngine/runtime/researchScopeCache.mjs"
+      ]
+    },
+    {
+      "commit": "4760ee138a70267648e367332019d774c0a6bde3",
+      "paths": [
+        "src/binance/decisionEngine/runtime/quoteBoundBatchRuntime.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundBatchRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "561be15f21b595e9ac736b6a6d47cd3d73a11a2e",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "ddd80a4b9c014884a13eb36a58bf6ec16b83c7f8",
+      "paths": [
+        "src/binance/decisionEngine/runtime/preparedQuoteBoundRuntime.mjs",
+        "src/binance/decisionEngine/runtime/preparedQuoteBoundRuntime.test.mjs",
+        "src/binance/decisionEngine/runtime/preparedResearchBatch.mjs",
+        "src/binance/decisionEngine/runtime/researchAccountSnapshot.mjs",
+        "src/binance/decisionEngine/runtime/researchScopePreloader.mjs"
+      ]
+    },
+    {
+      "commit": "66a3909a980e0282a04dd628d9eae7ea4ce0b47d",
+      "paths": [
+        "src/binance/demoProtectionRuntimeAssembly.mjs",
+        "src/binance/demoProtectionRuntimeAssembly.test.mjs",
+        "src/binance/demoProtectionRuntimeGate.mjs",
+        "src/binance/demoProtectionRuntimeGate.test.mjs"
+      ]
+    },
+    {
+      "commit": "84e0a3c5af443e8b3afe49e46b4743051ed7cb55",
+      "paths": [
+        ".github/workflows/binance-protection-runtime-check.yml"
+      ]
+    },
+    {
+      "commit": "a81c0108a231f7255ab596da314911cf13684719",
+      "paths": [
+        "src/binance/decisionEngine/runtime/durableResearchPreviewTick.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDurableIntegration.test.mjs"
+      ]
+    },
+    {
+      "commit": "e8740010458574d4b55bde17e783b6efed2eb053",
+      "paths": [
+        "scripts/binance-testnet-market-check.mjs"
+      ]
+    },
+    {
+      "commit": "65cf4d9a027460b9908df56dc19f01ed04bea4f8",
+      "paths": [
+        ".github/workflows/binance-market-scanner-verification.yml"
+      ]
+    },
+    {
+      "commit": "55cd96488336a3a17a754954121b7dfda5d08ec3",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "3ba1b569d693e61d082056586c1e4c2675caae72",
+      "paths": [
+        "src/binance/researchAccountBalanceReader.mjs",
+        "src/binance/researchAccountEvidenceReader.mjs",
+        "src/binance/researchAccountEvidenceReader.test.mjs",
+        "src/binance/researchAccountValuation.mjs"
+      ]
+    },
+    {
+      "commit": "5d5a1fe43d4363d2e0c2ae078e9bf39801092c90",
+      "paths": [
+        "sql/20261225_binance_research_account_ledger_snapshot.sql"
+      ]
+    },
+    {
+      "commit": "a8fbfdf1ec37718ea06a550ad3ef4022bc83a9e6",
+      "paths": [
+        "src/binance/demoTrailingPreview.mjs",
+        "src/binance/demoTrailingPreview.test.mjs",
+        "src/binance/demoTrailingPreviewStore.mjs"
+      ]
+    },
+    {
+      "commit": "0dd43700588289ac0f2bac7484b1e32d9b43bf2f",
+      "paths": [
+        "sql/127_demo_trailing_preview.sql",
+        "sql/127_verify_demo_trailing_preview.sql"
+      ]
+    },
+    {
+      "commit": "c7e143b6dec9d913ad25aaacca20ab04210cb1ec",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_UNIFIED.md",
+        "src/binance/demoProtectionUnifiedAssembly.mjs",
+        "src/binance/demoProtectionUnifiedAssembly.test.mjs",
+        "src/binance/demoProtectionUnifiedRuntime.mjs",
+        "src/binance/demoProtectionUnifiedRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "f0fa666fca09d4983e321ed3a506ff4e846796ba",
+      "paths": [
+        "src/binance/researchAccountPreviewRuntime.mjs",
+        "src/binance/researchAccountPreviewRuntime.test.mjs",
+        "src/binance/researchAccountScopeReader.mjs",
+        "src/binance/researchPreviewPolicy.mjs"
+      ]
+    },
+    {
+      "commit": "b09bfc0624e43cb5cb0b9a6f66843b215b6af6ea",
+      "paths": [
+        "sql/20261225_verify_binance_research_account_ledger_snapshot.sql"
+      ]
+    },
+    {
+      "commit": "ba7dc46828b5e3a0f574cfe28effc9adafe7bddb",
+      "paths": [
+        "src/binance/DEMO_WORKER_ORCHESTRATION.md",
+        "src/binance/demoWorkerOrchestration.mjs",
+        "src/binance/demoWorkerOrchestration.test.mjs",
+        "src/binance/demoWorkerOrchestrationAssembly.mjs",
+        "src/binance/demoWorkerPolicy.mjs"
+      ]
+    },
+    {
+      "commit": "5e3a3fca2152d1101dd3ba0d39903114dcf65ca3",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "1ccc59541a336f0c0d62a7b15dc0832e5596680d",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "b53ee84a7131fdb6d05526c0418ea4c80efa7adf",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "5bc6298886483795df9b9af9c2c38cfbfaa4388f",
+      "paths": [
+        "src/telegramWithdrawal/paymentView.js"
+      ]
+    },
+    {
+      "commit": "bfe1a24347f642167013c45ab1e74cfdcd81be86",
+      "paths": [
+        "scripts/BINANCE_MARKET_PROBE_DIAGNOSTICS.md",
+        "scripts/binance-market-probe-diagnostics.mjs",
+        "scripts/binance-market-probe-diagnostics.test.mjs",
+        "scripts/binance-market-probe-report.mjs"
+      ]
+    },
+    {
+      "commit": "7703a7d522cd914795046e844b0a5b5e55e0d213",
+      "paths": [
+        ".github/workflows/binance-market-probe-diagnostics.yml"
+      ]
+    },
+    {
+      "commit": "a4d304b3c6663d949a51a05ccfd97ff51b5cfce7",
+      "paths": [
+        "scripts/binance-market-probe-report.mjs"
+      ]
+    },
+    {
+      "commit": "9d458f8f56805c0856977d218d3d1b931f0dd263",
+      "paths": [
+        ".github/workflows/binance-market-probe-diagnostics.yml"
+      ]
+    },
+    {
+      "commit": "1b239bb86c080c61a0e1c6c88e3bf5bf921f4906",
+      "paths": [
+        "src/binance/demoPortfolioRisk.mjs",
+        "src/binance/demoRiskFilterValidation.mjs",
+        "src/binance/demoRiskFinalReview.mjs",
+        "src/binance/demoRiskFinalReview.test.mjs",
+        "src/binance/demoRiskPolicyValidation.mjs"
+      ]
+    },
+    {
+      "commit": "ab807c4a88c726c6d004f695ff5d306502d0a8b5",
+      "paths": [
+        "src/binance/DEMO_RISK_EVIDENCE.md",
+        "src/binance/demoRiskEvidenceAggregate.mjs",
+        "src/binance/demoRiskPortfolioProvider.mjs",
+        "src/binance/demoRiskReservationReview.mjs",
+        "src/binance/demoRiskReservationReview.test.mjs"
+      ]
+    },
+    {
+      "commit": "14ff2cb81d9d6068a4b83a6e02d7ecc04657a151",
+      "paths": [
+        "src/binance/decisionEngine/verification/dependencyAudit.mjs"
+      ]
+    },
+    {
+      "commit": "40222b74348ef03bbcabdcc9581c5b124ebba3f2",
+      "paths": [
+        "src/binance/DEMO_RISK_PRE_SUBMIT.md",
+        "src/binance/demoRiskEvidenceReader.mjs",
+        "src/binance/demoRiskPreSubmitGate.mjs",
+        "src/binance/demoRiskPreSubmitGate.test.mjs",
+        "src/binance/demoRiskReservedEvidenceReader.mjs"
+      ]
+    },
+    {
+      "commit": "85d0e4ef5a9b66418c243d1548d08c5c47000f34",
+      "paths": [
+        "sql/128_demo_risk_quote_evidence.sql",
+        "sql/129_demo_portfolio_evidence.sql",
+        "sql/130_demo_reserved_risk_evidence.sql",
+        "sql/131_verify_demo_risk_evidence_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "ebfff3c3e8ebfdc8927181321a1808cf35af4119",
+      "paths": [
+        "tests/demoRiskEvidenceStaging.test.mjs"
+      ]
+    },
+    {
+      "commit": "33f532a211db14e44eea510aea43149aa8f3efbf",
+      "paths": [
+        "src/binance/DEMO_RISK_QUOTE_PREVIEW.md",
+        "src/binance/demoRiskAtomicPreview.mjs",
+        "src/binance/demoRiskQuoteBatchPreview.mjs",
+        "src/binance/demoRiskQuotePreview.mjs",
+        "src/binance/demoRiskQuotePreview.test.mjs"
+      ]
+    },
+    {
+      "commit": "d372b6fda79c858c02ba6a40f6451973e57f808a",
+      "paths": [
+        "src/binance/demoRiskAtomicReader.mjs",
+        "src/binance/demoRiskAtomicReader.test.mjs"
+      ]
+    },
+    {
+      "commit": "cd74717efa1d2a3b51e42a499316db35e92d3379",
+      "paths": [
+        "sql/132_demo_risk_atomic_limits.sql",
+        "sql/133_demo_risk_atomic_check.sql",
+        "sql/134_verify_demo_risk_atomic_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "6ddf84aa8cf6d4bbaf637eaca09b79413047d741",
+      "paths": [
+        "src/binance/DEMO_RISK_PROTECTED_RESERVATION.md",
+        "src/binance/demoRiskProtectedReservation.mjs",
+        "src/binance/demoRiskProtectedReservation.test.mjs"
+      ]
+    },
+    {
+      "commit": "c37f17d039802d9f6d30dfe2d9ae67ad91f5ff1b",
+      "paths": [
+        "sql/135_demo_risk_protected_reservation.sql",
+        "sql/136_verify_demo_risk_protected_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "728564458e09dc05de9d741de67bba7e7de1d642",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_HOST_BRIDGE.md",
+        "src/binance/demoProtectionHostAssembly.mjs",
+        "src/binance/demoProtectionHostBridge.mjs",
+        "src/binance/demoProtectionHostBridge.test.mjs"
+      ]
+    },
+    {
+      "commit": "ff507813f36084bcead60b20e308450b1b85ce85",
+      "paths": [
+        ".github/workflows/binance-protection-host-bridge.yml"
+      ]
+    },
+    {
+      "commit": "d44173d8f0234f19df5ebc15738364faf6867cec",
+      "paths": [
+        "src/binance/demoRiskInventoryQuoteCollector.mjs",
+        "src/binance/demoRiskInventoryQuoteCollector.test.mjs",
+        "src/binance/demoRiskInventoryReader.mjs"
+      ]
+    },
+    {
+      "commit": "a49f246e2e6620e68a58324312ffc33e544749d2",
+      "paths": [
+        "sql/137_demo_risk_position_inventory.sql",
+        "sql/138_verify_demo_risk_inventory_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "4f423b27b982f1154e41d80ed6621ee91916724d",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_HOST_LIFECYCLE.md",
+        "src/binance/demoProtectionHostConfig.mjs",
+        "src/binance/demoProtectionHostLifecycle.mjs",
+        "src/binance/demoProtectionHostLifecycle.test.mjs"
+      ]
+    },
+    {
+      "commit": "eed8039c0b5453f3c15d76c51cb3293379e4980d",
+      "paths": [
+        ".github/workflows/binance-protection-host-lifecycle.yml"
+      ]
+    },
+    {
+      "commit": "384bf9b7a80768f15730dbf20308365a18cc8e1d",
+      "paths": [
+        "src/binance/DEMO_RISK_EVIDENCE_DIAGNOSTIC.md",
+        "src/binance/demoRiskEvidenceCoverage.mjs",
+        "src/binance/demoRiskEvidenceDiagnostic.mjs",
+        "src/binance/demoRiskEvidenceDiagnostic.test.mjs",
+        "src/binance/demoRiskEvidenceValuation.mjs"
+      ]
+    },
+    {
+      "commit": "83400d4ce772a4361e5065f885ad4416c7655da4",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_HOST_COMPOSITION.md",
+        "src/binance/demoProtectionHostComposition.integration.test.mjs",
+        "src/binance/demoProtectionHostComposition.mjs",
+        "src/binance/demoProtectionHostComposition.test.mjs"
+      ]
+    },
+    {
+      "commit": "15e89ac06e795e1d509cdf4ee8a6f2d429b9be5f",
+      "paths": [
+        ".github/workflows/binance-protection-host-composition.yml"
+      ]
+    },
+    {
+      "commit": "50ddf59b716b4687fcb39a3e8348afe94237953e",
+      "paths": [
+        "src/binance/DEMO_RISK_RUNTIME_ASSEMBLY.md",
+        "src/binance/demoRiskRuntimeAssembly.mjs",
+        "src/binance/demoRiskRuntimeChecks.mjs",
+        "src/binance/demoRiskRuntimeChecks.test.mjs",
+        "src/binance/demoRiskRuntimeScope.mjs"
+      ]
+    },
+    {
+      "commit": "3a3881fbe0bfce84b9b004326a0f8db54c1e9acf",
+      "paths": [
+        "src/binance/DEMO_AUTHENTICATED_PREVIEW_HOST.md",
+        "src/binance/demoAuthenticatedPreviewHost.mjs",
+        "src/binance/demoAuthenticatedPreviewHost.test.mjs",
+        "src/binance/demoPreviewHostAssembly.mjs",
+        "src/binance/demoPreviewHostHandler.mjs"
+      ]
+    },
+    {
+      "commit": "48ea122dafb7471226c3c996513fb6415d36f1a8",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_PREVIEW_MOUNT.md",
+        "src/binance/demoProtectionPreviewAction.mjs",
+        "src/binance/demoProtectionPreviewAction.test.mjs",
+        "src/binance/demoProtectionPreviewMount.mjs"
+      ]
+    },
+    {
+      "commit": "39ca3e7c90aa7e4aa120e7efe2bd29bcd834b4b3",
+      "paths": [
+        ".github/workflows/binance-protection-preview-action.yml"
+      ]
+    },
+    {
+      "commit": "06f77d089ce41874403f828e3c4627eab05209ab",
+      "paths": [
+        "src/binance/DEMO_RISK_RUNTIME_REGRESSION.md",
+        "src/binance/demoRiskReservedEvidence.regression.test.mjs",
+        "src/binance/demoRiskRuntimeAssembly.regression.test.mjs",
+        "src/binance/demoRiskRuntimeScope.regression.test.mjs",
+        "src/binance/demoRiskRuntimeSubmission.regression.test.mjs"
+      ]
+    },
+    {
+      "commit": "13a24901ea95fd918e0181f5da3efece426e08ba",
+      "paths": [
+        "src/binance/DEMO_RESEARCH_WORKER_HOST.md",
+        "src/binance/demoResearchWorkerAssembly.mjs",
+        "src/binance/demoResearchWorkerHandler.mjs",
+        "src/binance/demoResearchWorkerHost.mjs",
+        "src/binance/demoResearchWorkerHost.test.mjs"
+      ]
+    },
+    {
+      "commit": "b212f3f8e743bd797a3a7729f503f48789e88f19",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_SERVER_WIRING.md",
+        "src/binance/demoProtectionServerWiring.contract.test.mjs",
+        "src/binance/demoProtectionServerWiring.mjs",
+        "src/binance/demoProtectionServerWiring.test.mjs"
+      ]
+    },
+    {
+      "commit": "46a1a1a19c90ed3a7a1a68b1967caf9498892868",
+      "paths": [
+        ".github/workflows/binance-protection-server-wiring.yml"
+      ]
+    },
+    {
+      "commit": "7c5ae858ce620f2addc946846f52db9bdadc747c",
+      "paths": [
+        "src/binance/demoTradingRuntime.mjs"
+      ]
+    },
+    {
+      "commit": "7995821f9ffd026cb378cfcbab0fd6f6724c04de",
+      "paths": [
+        "src/binance/DEMO_WORKER_SCHEDULE.md",
+        "src/binance/demoWorkerScheduleLifecycle.mjs",
+        "src/binance/demoWorkerSchedulePolicy.mjs",
+        "src/binance/demoWorkerScheduledDispatch.mjs",
+        "src/binance/demoWorkerScheduledDispatch.test.mjs"
+      ]
+    },
+    {
+      "commit": "d78b08a5820155b16e37b54c8fe526083f16c043",
+      "paths": [
+        "src/binance/demoAtomicStore.mjs"
+      ]
+    },
+    {
+      "commit": "44bc9151cf47658ae4d183b4eb6f6f42b8ec325c",
+      "paths": [
+        "src/binance/DEMO_PROTECTION_FUNCTIONAL_TEST.md",
+        "src/binance/demoProtectionFixedFunctional.test.mjs",
+        "src/binance/demoProtectionFunctionalFixture.mjs",
+        "src/binance/demoProtectionTrailingFunctional.test.mjs"
+      ]
+    },
+    {
+      "commit": "18c78854157130d5b53b79ba348bf5034c931d0d",
+      "paths": [
+        ".github/workflows/binance-protection-functional-fixtures.yml"
+      ]
+    },
+    {
+      "commit": "b6c48d358fb1c6ad06de884c33ecb354dde6dfe0",
+      "paths": [
+        "src/binance/demoAtomicControl.test.mjs"
+      ]
+    },
+    {
+      "commit": "ad13c06cb73a40075f45ad4c45d6470a05ca15eb",
+      "paths": [
+        "src/binance/DEMO_SCHEDULED_RESEARCH_RUNTIME.md",
+        "src/binance/demoScheduledResearchAssembly.mjs",
+        "src/binance/demoScheduledResearchRuntime.mjs",
+        "src/binance/demoScheduledResearchRuntime.test.mjs",
+        "src/binance/demoScheduledResearchShutdown.mjs"
+      ]
+    },
+    {
+      "commit": "17a334ed31216e86e2c322fe9b7764f19c6d5098",
+      "paths": [
+        "src/binance/demoProtectionBatchFinalAudit.test.mjs",
+        "src/binance/demoProtectionConcurrencyBoundaries.test.mjs",
+        "src/binance/demoProtectionFailureMatrix.test.mjs",
+        "src/binance/demoProtectionNoExecutionContract.test.mjs",
+        "src/binance/demoProtectionSecurityContract.test.mjs"
+      ]
+    },
+    {
+      "commit": "f43efca461fc31e41ecf5658bc9dc6a91a300933",
+      "paths": [
+        "src/binance/demoRiskFinalReview.mjs",
+        "src/binance/demoRiskPortfolioProvider.mjs",
+        "src/binance/demoRiskRuntimeAssembly.regression.test.mjs",
+        "src/binance/demoTradingPolicy.mjs",
+        "src/binance/demoTradingPolicy.test.mjs"
+      ]
+    },
+    {
+      "commit": "885c5185c6d60126a764b61432c0a52d682c2266",
+      "paths": [
+        "src/binance/DEMO_SCHEDULED_RESEARCH_INTEGRATION_TEST.md",
+        "src/binance/demoScheduledResearchFailure.integration.test.mjs",
+        "src/binance/demoScheduledResearchIntegration.test.mjs",
+        "src/binance/demoScheduledResearchIntegrationFixture.mjs",
+        "src/binance/demoScheduledResearchShutdown.integration.test.mjs"
+      ]
+    },
+    {
+      "commit": "26d58c9f4499f367b0d1030e30e5c106411636aa",
+      "paths": [
+        "src/routes/adminBinance.routes.js"
+      ]
+    },
+    {
+      "commit": "8e3edda3e9b7ca64252cd6e8eb4205c4fb2ee37a",
+      "paths": [
+        "src/services/withdrawalTelegramReport.service.js"
+      ]
+    },
+    {
+      "commit": "605550b6f7fa231edb7fb505d5e2946013d6c90c",
+      "paths": [
+        "src/binance/demoPolicyBoundResearchHost.mjs",
+        "src/binance/demoPolicyBoundScheduledResearch.mjs",
+        "src/binance/demoPolicyBoundScheduledResearch.test.mjs",
+        "src/binance/demoResearchPolicyGate.mjs",
+        "src/binance/demoResearchPolicyGate.test.mjs"
+      ]
+    },
+    {
+      "commit": "deca52b28bfa7ec771227120295462ff8e579220",
+      "paths": [
+        "sql/139_harden_position_full_fill_verifier.sql",
+        "sql/140_verify_position_full_fill_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "49201f14330d09bca366f73ebd72374f79ca5afe",
+      "paths": [
+        "src/binance/POSITION_FILL_FINAL_AUDIT.md",
+        "src/binance/positionFullFillAudit.mjs",
+        "src/binance/positionFullFillAudit.test.mjs"
+      ]
+    },
+    {
+      "commit": "f717c5a55eef6b8c8585452dde069e21c24c8746",
+      "paths": [
+        "src/binance/demoProtectionHttpAuthorization.integration.test.mjs",
+        "src/binance/demoProtectionHttpContract.integration.test.mjs",
+        "src/binance/demoProtectionHttpFixture.mjs",
+        "src/binance/demoProtectionHttpRateLimit.integration.test.mjs",
+        "src/binance/demoProtectionHttpSafety.integration.test.mjs"
+      ]
+    },
+    {
+      "commit": "b86fd9f0ee3ee4dd196909567fabb2d6b3c27d45",
+      "paths": []
+    },
+    {
+      "commit": "f2d24a9d2caa38e3f070d2f59d8f1edf2dcdf0b2",
+      "paths": [
+        "src/binance/positionFullFillStagingBatch.mjs",
+        "src/binance/positionFullFillStagingBatch.test.mjs",
+        "src/binance/positionFullFillStagingReadback.mjs",
+        "src/binance/positionFullFillStagingReadback.security.test.mjs",
+        "src/binance/positionFullFillStagingReadback.test.mjs"
+      ]
+    },
+    {
+      "commit": "f814da70e14f1f2042cc0b2e51e6ea685b14219f",
+      "paths": [
+        "src/binance/demoResearchLedgerAuthority.mjs",
+        "src/binance/demoResearchLedgerAuthority.test.mjs",
+        "src/binance/demoResearchObservationBridge.mjs",
+        "src/binance/demoResearchObservationBridge.test.mjs",
+        "src/binance/demoVerifiedPolicyScheduledResearch.mjs"
+      ]
+    },
+    {
+      "commit": "4ada6f9e1e56ed4dfdded34cdc201855468f5498",
+      "paths": [
+        "src/binance/RECOVERY_INTEGRATION_STAGING.md",
+        "src/binance/recoveryIntegrationFixture.mjs",
+        "src/binance/recoveryIntegrationOutage.test.mjs",
+        "src/binance/recoveryIntegrationRetry.test.mjs",
+        "src/binance/recoveryIntegrationScope.test.mjs"
+      ]
+    },
+    {
+      "commit": "4a195f235e8fb0d0351c26df21fb93f447cd3305",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "2624543d8a5ec4166ed2e4f8ab52b3be5c2f428b",
+      "paths": [
+        "src/binance/DEMO_TRUSTED_POLICY_TICK.md",
+        "src/binance/demoPolicyRefreshTick.mjs",
+        "src/binance/demoPolicyRefreshTick.test.mjs",
+        "src/binance/demoTrustedPolicySnapshot.mjs",
+        "src/binance/demoTrustedPolicySnapshot.test.mjs"
+      ]
+    },
+    {
+      "commit": "6e69ffba7754e7af49ca6a192a605f3c35a82513",
+      "paths": [
+        "src/binance/DEMO_REFRESH_SCHEDULED_RUNTIME.md",
+        "src/binance/demoRefreshScheduledAssembly.mjs",
+        "src/binance/demoRefreshScheduledRuntime.mjs",
+        "src/binance/demoRefreshScheduledRuntime.test.mjs",
+        "src/binance/demoRefreshScheduledShutdown.test.mjs"
+      ]
+    },
+    {
+      "commit": "7cb1a5e38c59c6b1d7520c1b0cecfa7d0771fedf",
+      "paths": [
+        "src/binance/DEMO_WORKER_PROCESS_OWNER.md",
+        "src/binance/demoWorkerProcessAssembly.mjs",
+        "src/binance/demoWorkerProcessFailure.test.mjs",
+        "src/binance/demoWorkerProcessOwner.mjs",
+        "src/binance/demoWorkerProcessOwner.test.mjs"
+      ]
+    },
+    {
+      "commit": "26ac3f05cb8712277564cef933af845772134343",
+      "paths": [
+        "src/binance/DEMO_WORKER_STARTUP.md",
+        "src/binance/demoWorkerStartup.mjs",
+        "src/binance/demoWorkerStartup.test.mjs",
+        "src/binance/demoWorkerStartupConfig.mjs",
+        "src/binance/demoWorkerStartupConfig.test.mjs"
+      ]
+    },
+    {
+      "commit": "d0b5da6c342ab4f6c2ae5b65bd781fdd1e084f46",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_BOUND.md",
+        "src/binance/demoRiskLimitBound.mjs",
+        "src/binance/demoRiskLimitBound.test.mjs",
+        "src/binance/demoRiskLimitBudget.mjs",
+        "src/binance/demoRiskLimitBudget.test.mjs"
+      ]
+    },
+    {
+      "commit": "7f183260aabb463982d56d804c4174df30302bb2",
+      "paths": [
+        "tests/binance-protection-postgres-check.sh",
+        "tests/binance-protection-postgres-fixture.sql",
+        "tests/binance-protection-postgres-permissions.sql",
+        "tests/binance-protection-postgres-snapshot.sql",
+        "tests/binance-protection-postgres-trailing.sql"
+      ]
+    },
+    {
+      "commit": "f739bdd723232e9c84906de53ef452c239d4194f",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_RESERVATION_DRAFT.md",
+        "src/binance/demoRiskLimitReservationDraft.mjs",
+        "src/binance/demoRiskLimitReservationDraft.test.mjs",
+        "src/binance/demoRiskLimitReservationMatch.mjs",
+        "src/binance/demoRiskLimitReservationMatch.test.mjs"
+      ]
+    },
+    {
+      "commit": "8daa6722600334fb73a0857a81a658092ab9bb1a",
+      "paths": [
+        "src/binance/DEMO_WORKER_SERVICE.md",
+        "src/binance/demoWorkerServiceAssembly.mjs",
+        "src/binance/demoWorkerServiceLifecycle.mjs",
+        "src/binance/demoWorkerServiceLifecycle.test.mjs",
+        "src/binance/demoWorkerServiceShutdown.test.mjs"
+      ]
+    },
+    {
+      "commit": "b2f019055e5324e9fb4e8b40934a599f22bef9a9",
+      "paths": [
+        "141_demo_limit_reservation_columns.sql",
+        "142_demo_limit_metadata_immutable.sql",
+        "143_demo_limit_reservation_readback.sql",
+        "144_verify_demo_limit_metadata_READ_ONLY.sql",
+        "145_verify_demo_limit_legacy_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "c6fc4dd360f2aa68372ad101841687bc13cdd2e9",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_READBACK.md",
+        "src/binance/demoRiskLimitReadback.mjs",
+        "src/binance/demoRiskLimitReadback.test.mjs",
+        "src/binance/demoRiskLimitReservationGate.mjs",
+        "src/binance/demoRiskLimitReservationGate.test.mjs"
+      ]
+    },
+    {
+      "commit": "831a8c584da482a9387f5ebf2ddb4ca555fac9c6",
+      "paths": [
+        "src/binance/DEMO_ASYNC_POLICY_RUNTIME.md",
+        "src/binance/demoAsyncPolicyRefresh.mjs",
+        "src/binance/demoAsyncPolicyRefresh.test.mjs",
+        "src/binance/demoAsyncPolicyRuntime.mjs",
+        "src/binance/demoAsyncPolicyShutdown.test.mjs"
+      ]
+    },
+    {
+      "commit": "360ae8c1810719bbb9201cb7cc499a5445404520",
+      "paths": [
+        ".github/workflows/binance-protection-postgres.yml"
+      ]
+    },
+    {
+      "commit": "f4de99d714d684384c02752dc00eff7974c7fdbb",
+      "paths": [
+        "sql/146_demo_limit_budget_check.sql",
+        "sql/147_demo_limit_reservation_preflight.sql",
+        "sql/148_verify_demo_limit_budget_READ_ONLY.sql",
+        "sql/149_verify_demo_limit_permissions_READ_ONLY.sql",
+        "sql/150_verify_demo_limit_denial_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "eb191c1492832c72d5a4835f76de7ef9c363c145",
+      "paths": [
+        "src/binance/DEMO_DATABASE_POLICY_READER.md",
+        "src/binance/demoDatabasePolicyReader.mjs",
+        "src/binance/demoDatabasePolicyReader.scope.test.mjs",
+        "src/binance/demoDatabasePolicyReader.test.mjs",
+        "src/binance/demoDatabasePolicyRuntime.mjs"
+      ]
+    },
+    {
+      "commit": "a0a6abf7c005c84880fe278d6419482f2c2fc7b3",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_PREFLIGHT.md",
+        "src/binance/demoRiskLimitPreflight.mjs",
+        "src/binance/demoRiskLimitPreflight.test.mjs",
+        "src/binance/demoRiskLimitPreflightReview.mjs",
+        "src/binance/demoRiskLimitPreflightReview.test.mjs"
+      ]
+    },
+    {
+      "commit": "2c70937c1241aa2257611338fb3946fddee6f694",
+      "paths": [
+        "src/binance/decisionEngine/market/marketProbeAdapter.mjs",
+        "src/binance/decisionEngine/market/marketProbeStatus.mjs",
+        "src/binance/decisionEngine/market/marketProbeStatus.test.mjs",
+        "src/binance/decisionEngine/market/marketProbeTransport.mjs",
+        "src/binance/decisionEngine/market/marketProbeTransport.test.mjs"
+      ]
+    }
+  ],
+  "declarations": [
+    {
+      "changeId": "BINANCE_ACCOUNT_FOUNDATION_122_FAIL_CLOSED",
+      "featureId": "BINANCE_ACCOUNT_FOUNDATION",
+      "kind": "bugfix",
+      "appImpact": "review",
+      "summary": "Fail closed on invalid, missing or mismatched account-selection RPC responses; reject invalid selected IDs without a database call; validate bounded account list and disconnect target. Existing GET/POST account routes, request/response fields, owner authorization, Passkey, rate limits, demo-only scope, encryption and SQL permissions are unchanged. Successful account selection still returns {id}; bad DB results become existing SERVICE_UNAVAILABLE (503) instead of false success. Admin and App consumers need compatibility review; no Trading flags are changed.",
+      "paths": [
+        "src/binance/accountStore.mjs",
+        "src/binance/accountStore.test.mjs",
+        "src/binance/accountFoundationFinalGate.test.mjs",
+        "sql/122_account_foundation_final_audit_READ_ONLY.sql"
+      ],
+      "tests": "22/22 local Node 22 offline tests passed including existing Batch 121 mocked flows (2026-12-24); no PostgreSQL concurrent test, SQL audit, real Spot Testnet credentials or deployed HTTP tests performed. Keep trading disabled pending isolated staging verification.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_MARKET_SCANNER_123_STOP_RACE",
+      "featureId": "BINANCE_MARKET_SCANNER",
+      "kind": "bugfix",
+      "appImpact": "review",
+      "summary": "Recheck the existing runtime enabled gate after awaited Testnet market-data fetch and after synchronous data ingestion/research so an owner stop during an in-flight fetch cannot ingest, research or report a new candidate. Return the existing STOPPED research-only result, disconnect the market session, preserve five-minute cooldown, 20-pair and 300-candle limits, bounded reports and existing preview API. No change to trading, database, permissions, network retries, scheduling or feature flags.",
+      "paths": [
+        "src/binance/decisionEngine/runtime/marketScanner.mjs",
+        "src/binance/decisionEngine/runtime/marketScanner.test.mjs",
+        "src/binance/decisionEngine/runtime/marketScannerStopRace.test.mjs",
+        "src/binance/decisionEngine/runtime/researchRuntimeAssembly.test.mjs"
+      ],
+      "tests": "14/14 focused Node 22 offline scanner, async stop-race and preview assembly tests passed locally against manually copied current GitHub dependencies; syntax checks passed. No full repository CI, actual Testnet or deployed integration performed.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_ACCOUNT_FOUNDATION_126_DISCONNECT_SELECTION",
+      "featureId": "BINANCE_ACCOUNT_FOUNDATION",
+      "kind": "bugfix",
+      "appImpact": "review",
+      "summary": "SQL 079 previously prevented disconnecting an account with unresolved reservations but the successful ordinary disconnect left its selected account ID in binance_bot_active_account. Add an AFTER UPDATE trigger using the existing serialized account change transaction to clear only the disconnected account's active pointer. The idempotent migration repairs an already-invalid pointer only when the existing guard permits it. No account, credential, reservation or balance deletion in the migration; existing account API method, path, authorization, Passkey, rate limits, response fields, account cap, Spot Demo scope, guards and flags stay unchanged. Admin/App callers use the same API; no client change intended. A new manual workflow exercises real disposable PostgreSQL, not production Supabase or Binance.",
+      "paths": [
+        "sql/126_account_disconnect_active_guard.sql",
+        "sql/126_staging_account_disconnect_active_guard.sql",
+        "scripts/binance-account-foundation-postgres.sh",
+        ".github/workflows/binance-account-foundation-postgres.yml"
+      ],
+      "tests": "35/35 focused existing account, active read and host bridge Node 24 tests passed before and after candidate files; shell syntax and workflow YAML parsing passed locally against pinned GitHub commit 10b7eb7a6a6eb68de080a5d818b1e07a74493c12. PostgreSQL is unavailable in the local executor; new real PostgreSQL workflow, staging migration and genuine Testnet/HTTP verification remain pending. No production mutation or order execution performed.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_ACCOUNT_FOUNDATION_127_WORKFLOW_CONTEXT",
+      "featureId": "BINANCE_ACCOUNT_FOUNDATION",
+      "kind": "bugfix",
+      "appImpact": "none",
+      "summary": "Repair the manual Account Foundation PostgreSQL verification workflow: resolve the disposable service port in the SQL verification step environment, where GitHub Actions supports the job context, instead of the unsupported job-wide env scope. Existing manual trigger, read-only repository permissions, isolated local PostgreSQL, migration, test script, account API, authentication, safeguards, and feature flags are unchanged.",
+      "paths": [
+        ".github/workflows/binance-account-foundation-postgres.yml"
+      ],
+      "tests": "GitHub run 51706649212 at fe3aa61443b588231e3dcddc9ca0c3481689c0aa failed before jobs started. Context scope verified against official GitHub Actions documentation; local YAML parsed, exact scope moved and no other workflow structure changed; 35/35 existing account/active read/host bridge tests passed before and after; shell syntax passed. Actual new GitHub workflow and PostgreSQL test remain pending.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_MARKET_SCANNER_128_CONCRETE_TESTNET_RUNTIME",
+      "featureId": "BINANCE_MARKET_SCANNER",
+      "kind": "feature",
+      "appImpact": "none",
+      "summary": "Wire the existing Spot Testnet market-data adapter and real MarketState into the existing on-demand quote-bound batch runtime by default; preserve explicit paired injection, default disabled control gate, bounded ten-symbol preview and five-minute scanner cooldown. Gate every concrete HTTPS fetch before and after the request, preventing a second read following a stop. Existing research scope, decision pipeline, report shape, HTTP API, permissions, SQL, scheduling and execution flags are unchanged. Server-only trusted scope providers remain required; no worker registration or order permission.",
+      "paths": [
+        "src/binance/decisionEngine/runtime/quoteBoundBatchRuntime.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundBatchRuntime.test.mjs"
+      ],
+      "tests": "41/41 focused existing market/scan/preview/quote-bound tests passed on pinned 6e3fa16edce9cb02bc7b7bafa5037e2abd3a613b; 47/47 after change including 6 real-composition tests with mocked HTTP. Syntax passed. Independent baseline dependency audit reports unresolved cross-root import in reconciledOrderAuditReader.mjs; unrelated code preserved. Other broad tests require additional source/SQL dependencies not copied. No actual Binance calls, worker mounting, staging or execution performed.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_MARKET_SCANNER_129_DURABLE_REPORT_GATE",
+      "featureId": "BINANCE_MARKET_SCANNER",
+      "kind": "bugfix",
+      "appImpact": "none",
+      "summary": "Repair concrete quote-bound scanner report compatibility with existing durable research preview. The sanitizer deliberately omits reason, whereas the durable consumer required it. Accept absent reason and preserve the existing durable output shape with neutral RESEARCH_ONLY; explicitly malformed reasons and existing execution/size checks still fail closed. Add manual verification with offline concrete runtime/claim integration tests and a bounded public Spot Testnet read probe (one BTCUSDT hourly 50-candle batch and book quote). No scheduler, HTTP change, account credentials, SQL, production mutation, execution approval or trading flags.",
+      "paths": [
+        "src/binance/decisionEngine/runtime/durableResearchPreviewTick.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDurableIntegration.test.mjs",
+        "scripts/binance-testnet-market-check.mjs",
+        ".github/workflows/binance-market-scanner-verification.yml"
+      ],
+      "tests": "Pinned GitHub commit 561be15f21b595e9ac736b6a6d47cd3d73a11a2e. Existing 12/12 focused preview tests passed; new real-composition regression reproduced PREVIEW_FAILED before repair. 58/58 focused tests passed after repair including mocked HTTP/durable claim and bounded probe; node syntax, YAML and ledger validation passed locally. Public Testnet workflow, deployed worker, real database claim and genuine exchange-event provenance not verified. Existing unrelated dependency-audit baseline issue left unchanged.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "BINANCE_PROTECTION_PREVIEW_ROUTE_01",
+      "featureId": "BINANCE_PROTECTION_PREVIEW",
+      "kind": "feature",
+      "appImpact": "review",
+      "summary": "Register the existing explicit, read-only Spot Demo protection preview at POST /api/binance/runtime/protection/preview. Request accepts only accountId, reservationId, symbol and pin; response is a status or error with researchOnly:true and executionAllowed:false. Requires verified owner admin session, existing x-binance-grant, fresh Passkey PIN, matching active Demo account, and both existing demo and preview flags. Preview defaults OFF, no-store, independent pre-auth IP limit 6/min and authenticated owner limit 3/min, security safe mode denied, one in-flight preview and bounded cooldown. Fixed stop-loss/take-profit and trailing output are research/receipt previews only; no exchange-event verification, exit reservation, order submission or scheduler. Existing account, recovery, risk, position/fill, Reader and App contracts are not modified by the route/HTTP verification batch. Admin-only additive API; reconcile feature ID and consumer coverage before enabling. No additional SQL or environment configuration is introduced by this batch.",
+      "paths": [
+        "src/routes/adminBinance.routes.js",
+        "src/binance/demoProtectionBatchFinalAudit.test.mjs",
+        "src/binance/demoProtectionConcurrencyBoundaries.test.mjs",
+        "src/binance/demoProtectionDurableReader.mjs",
+        "src/binance/demoProtectionFailureMatrix.test.mjs",
+        "src/binance/demoProtectionHostAssembly.mjs",
+        "src/binance/demoProtectionHostBridge.mjs",
+        "src/binance/demoProtectionHostComposition.mjs",
+        "src/binance/demoProtectionHostConfig.mjs",
+        "src/binance/demoProtectionHostLifecycle.mjs",
+        "src/binance/demoProtectionHttpAuthorization.integration.test.mjs",
+        "src/binance/demoProtectionHttpContract.integration.test.mjs",
+        "src/binance/demoProtectionHttpFixture.mjs",
+        "src/binance/demoProtectionHttpRateLimit.integration.test.mjs",
+        "src/binance/demoProtectionHttpSafety.integration.test.mjs",
+        "src/binance/demoProtectionMonitor.mjs",
+        "src/binance/demoProtectionNoExecutionContract.test.mjs",
+        "src/binance/demoProtectionPreviewAction.mjs",
+        "src/binance/demoProtectionPreviewMount.mjs",
+        "src/binance/demoProtectionRuntimeGate.mjs",
+        "src/binance/demoProtectionSecurityContract.test.mjs",
+        "src/binance/demoProtectionServerWiring.mjs",
+        "src/binance/demoProtectionUnifiedAssembly.mjs",
+        "src/binance/demoProtectionUnifiedRuntime.mjs",
+        "src/binance/demoTrailingPreview.mjs",
+        "src/binance/demoTrailingPreviewStore.mjs"
+      ],
+      "tests": "Pinned GitHub commit f717c5a55eef6b8c8585452dde069e21c24c8746; 5 HTTP verification files matched the delivered source. 42/42 focused tests passed locally on Node 24.24.0, Express 4.22.3 and express-rate-limit 8.7.1 (23 prior protection checks plus 19 real loopback HTTP tests using real router, security gate, rate-limit and protection composition; mocked session, grant, Passkey, active account, database and Binance HTTP boundaries). Syntax checked. Route commit 26d58c9f4499f367b0d1030e30e5c106411636aa had all five available workflows succeed including route rate-limit check; latest HTTP verification commit had all four available workflows succeed. No deployed Admin session, real Supabase, Testnet or production/order execution verification; keep preview disabled until controlled staging verification.",
+      "status": "needs_review"
+    }
+  ],
+  "unclassifiedPaths": [
+    ".github/workflows/binance-final-verification.yml",
+    ".github/workflows/binance-market-probe-diagnostics.yml",
+    ".github/workflows/binance-protection-functional-fixtures.yml",
+    ".github/workflows/binance-protection-host-bridge.yml",
+    ".github/workflows/binance-protection-host-composition.yml",
+    ".github/workflows/binance-protection-host-lifecycle.yml",
+    ".github/workflows/binance-protection-postgres.yml",
+    ".github/workflows/binance-protection-preview-action.yml",
+    ".github/workflows/binance-protection-runtime-check.yml",
+    ".github/workflows/binance-protection-server-wiring.yml",
+    "141_demo_limit_reservation_columns.sql",
+    "142_demo_limit_metadata_immutable.sql",
+    "143_demo_limit_reservation_readback.sql",
+    "144_verify_demo_limit_metadata_READ_ONLY.sql",
+    "145_verify_demo_limit_legacy_READ_ONLY.sql",
+    "feature-sync/api-changes.json",
+    "scripts/BINANCE_MARKET_PROBE_DIAGNOSTICS.md",
+    "scripts/apply-telegram-withdrawal-integration.mjs",
+    "scripts/binance-market-probe-diagnostics.mjs",
+    "scripts/binance-market-probe-diagnostics.test.mjs",
+    "scripts/binance-market-probe-report.mjs",
+    "scripts/register-withdrawal-telegram-webhook.mjs",
+    "sql/098_demo_protective_drafts.sql",
+    "sql/098_verify_demo_protective_drafts.sql",
+    "sql/099_protected_demo_reservation.sql",
+    "sql/099_verify_protected_demo_reservation.sql",
+    "sql/101_demo_protective_state.sql",
+    "sql/101_verify_demo_protective_state.sql",
+    "sql/107_demo_protective_exit_reservation.sql",
+    "sql/107_verify_demo_protective_exit_reservation.sql",
+    "sql/111_binance_pending_recovery_evidence.sql",
+    "sql/111_verify_binance_pending_recovery_evidence.sql",
+    "sql/113_protective_exit_recovery.sql",
+    "sql/113_verify_protective_exit_recovery.sql",
+    "sql/114_protective_arm_state.sql",
+    "sql/114_verify_protective_arm_state.sql",
+    "sql/118_atomic_protective_recovery.sql",
+    "sql/118_verify_atomic_protective_recovery.sql",
+    "sql/119_audit_protective_revision_state.sql",
+    "sql/119_require_armed_exit_revision.sql",
+    "sql/119_verify_require_armed_exit_revision.sql",
+    "sql/120_account_foundation_guard.sql",
+    "sql/120_verify_account_foundation_guard.sql",
+    "sql/121_staging_account_limit_transaction.sql",
+    "sql/121_staging_account_switch_guard_transaction.sql",
+    "sql/124_demo_protection_snapshot.sql",
+    "sql/124_verify_demo_protection_snapshot.sql",
+    "sql/127_demo_trailing_preview.sql",
+    "sql/127_verify_demo_trailing_preview.sql",
+    "sql/128_demo_risk_quote_evidence.sql",
+    "sql/129_demo_portfolio_evidence.sql",
+    "sql/130_demo_reserved_risk_evidence.sql",
+    "sql/131_verify_demo_risk_evidence_READ_ONLY.sql",
+    "sql/132_demo_risk_atomic_limits.sql",
+    "sql/133_demo_risk_atomic_check.sql",
+    "sql/134_verify_demo_risk_atomic_READ_ONLY.sql",
+    "sql/135_demo_risk_protected_reservation.sql",
+    "sql/136_verify_demo_risk_protected_READ_ONLY.sql",
+    "sql/137_demo_risk_position_inventory.sql",
+    "sql/138_verify_demo_risk_inventory_READ_ONLY.sql",
+    "sql/139_harden_position_full_fill_verifier.sql",
+    "sql/140_verify_position_full_fill_READ_ONLY.sql",
+    "sql/146_demo_limit_budget_check.sql",
+    "sql/147_demo_limit_reservation_preflight.sql",
+    "sql/148_verify_demo_limit_budget_READ_ONLY.sql",
+    "sql/149_verify_demo_limit_permissions_READ_ONLY.sql",
+    "sql/150_verify_demo_limit_denial_READ_ONLY.sql",
+    "sql/20261225_binance_research_account_ledger_snapshot.sql",
+    "sql/20261225_verify_binance_research_account_ledger_snapshot.sql",
+    "src/binance/DEMO_ASYNC_POLICY_RUNTIME.md",
+    "src/binance/DEMO_AUTHENTICATED_PREVIEW_HOST.md",
+    "src/binance/DEMO_DATABASE_POLICY_READER.md",
+    "src/binance/DEMO_PROTECTION_FUNCTIONAL_TEST.md",
+    "src/binance/DEMO_PROTECTION_HOST_BRIDGE.md",
+    "src/binance/DEMO_PROTECTION_HOST_COMPOSITION.md",
+    "src/binance/DEMO_PROTECTION_HOST_LIFECYCLE.md",
+    "src/binance/DEMO_PROTECTION_PREVIEW_MOUNT.md",
+    "src/binance/DEMO_PROTECTION_SERVER_WIRING.md",
+    "src/binance/DEMO_PROTECTION_UNIFIED.md",
+    "src/binance/DEMO_REFRESH_SCHEDULED_RUNTIME.md",
+    "src/binance/DEMO_RESEARCH_WORKER_HOST.md",
+    "src/binance/DEMO_RISK_EVIDENCE.md",
+    "src/binance/DEMO_RISK_EVIDENCE_DIAGNOSTIC.md",
+    "src/binance/DEMO_RISK_LIMIT_BOUND.md",
+    "src/binance/DEMO_RISK_LIMIT_PREFLIGHT.md",
+    "src/binance/DEMO_RISK_LIMIT_READBACK.md",
+    "src/binance/DEMO_RISK_LIMIT_RESERVATION_DRAFT.md",
+    "src/binance/DEMO_RISK_PRE_SUBMIT.md",
+    "src/binance/DEMO_RISK_PROTECTED_RESERVATION.md",
+    "src/binance/DEMO_RISK_QUOTE_PREVIEW.md",
+    "src/binance/DEMO_RISK_RUNTIME_ASSEMBLY.md",
+    "src/binance/DEMO_RISK_RUNTIME_REGRESSION.md",
+    "src/binance/DEMO_SCHEDULED_RESEARCH_INTEGRATION_TEST.md",
+    "src/binance/DEMO_SCHEDULED_RESEARCH_RUNTIME.md",
+    "src/binance/DEMO_TRUSTED_POLICY_TICK.md",
+    "src/binance/DEMO_WORKER_ORCHESTRATION.md",
+    "src/binance/DEMO_WORKER_PROCESS_OWNER.md",
+    "src/binance/DEMO_WORKER_SCHEDULE.md",
+    "src/binance/DEMO_WORKER_SERVICE.md",
+    "src/binance/DEMO_WORKER_STARTUP.md",
+    "src/binance/POSITION_FILL_FINAL_AUDIT.md",
+    "src/binance/RECOVERY_INTEGRATION_STAGING.md",
+    "src/binance/accountFoundationContract.test.mjs",
+    "src/binance/accountFoundationFlowRegression.test.mjs",
+    "src/binance/accountFoundationMultiWorker.test.mjs",
+    "src/binance/accountFoundationSecurityRegression.test.mjs",
+    "src/binance/decisionEngine/market/closedCandleLoader.mjs",
+    "src/binance/decisionEngine/market/marketDataAdapter.mjs",
+    "src/binance/decisionEngine/market/marketDataAdapter.test.mjs",
+    "src/binance/decisionEngine/market/marketProbeAdapter.mjs",
+    "src/binance/decisionEngine/market/marketProbeStatus.mjs",
+    "src/binance/decisionEngine/market/marketProbeStatus.test.mjs",
+    "src/binance/decisionEngine/market/marketProbeTransport.mjs",
+    "src/binance/decisionEngine/market/marketProbeTransport.test.mjs",
+    "src/binance/decisionEngine/risk/quoteBoundProtectiveInput.mjs",
+    "src/binance/decisionEngine/runtime/EXIT_RECOVERY.md",
+    "src/binance/decisionEngine/runtime/INTEGRATION.md",
+    "src/binance/decisionEngine/runtime/PROTECTED_RESERVATION.md",
+    "src/binance/decisionEngine/runtime/PROTECTIVE_EXIT_RESERVATION.md",
+    "src/binance/decisionEngine/runtime/PROTECTIVE_FILL_RECONCILIATION.md",
+    "src/binance/decisionEngine/runtime/PROTECTIVE_LIFECYCLE.md",
+    "src/binance/decisionEngine/runtime/PROTECTIVE_STATE_BINDING.md",
+    "src/binance/decisionEngine/runtime/PROTECTIVE_STORAGE.md",
+    "src/binance/decisionEngine/runtime/RESEARCH_DURABLE_TICK_ASSEMBLY.md",
+    "src/binance/decisionEngine/runtime/RESEARCH_SCAN_PREVIEW_BRIDGE.md",
+    "src/binance/decisionEngine/runtime/decisionIdentity.mjs",
+    "src/binance/decisionEngine/runtime/decisionIdentity.test.mjs",
+    "src/binance/decisionEngine/runtime/durableResearchPreviewTick.test.mjs",
+    "src/binance/decisionEngine/runtime/executionReviewSafety.test.mjs",
+    "src/binance/decisionEngine/runtime/exitRecoveryGate.mjs",
+    "src/binance/decisionEngine/runtime/exitRecoveryGate.test.mjs",
+    "src/binance/decisionEngine/runtime/exitRevision.mjs",
+    "src/binance/decisionEngine/runtime/exitRevision.test.mjs",
+    "src/binance/decisionEngine/runtime/independentExecutionReview.mjs",
+    "src/binance/decisionEngine/runtime/independentExecutionReview.test.mjs",
+    "src/binance/decisionEngine/runtime/preparedQuoteBoundRuntime.mjs",
+    "src/binance/decisionEngine/runtime/preparedQuoteBoundRuntime.test.mjs",
+    "src/binance/decisionEngine/runtime/preparedResearchBatch.mjs",
+    "src/binance/decisionEngine/runtime/protectedDemoReservation.mjs",
+    "src/binance/decisionEngine/runtime/protectedDemoReservation.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveArmRevision.mjs",
+    "src/binance/decisionEngine/runtime/protectiveArmedReservationContract.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveArmedRevisionSafety.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveDraftStore.mjs",
+    "src/binance/decisionEngine/runtime/protectiveDraftStore.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitFinalization.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitOutcome.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitOutcome.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitPreview.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitPreview.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitReservation.mjs",
+    "src/binance/decisionEngine/runtime/protectiveExitReservation.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveFillEvidence.mjs",
+    "src/binance/decisionEngine/runtime/protectiveFillEvidence.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveFixtures.mjs",
+    "src/binance/decisionEngine/runtime/protectiveReconciliationReader.mjs",
+    "src/binance/decisionEngine/runtime/protectiveReconciliationReader.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveRecoveryContinuation.mjs",
+    "src/binance/decisionEngine/runtime/protectiveRecoveryContinuation.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveRecoverySafety.test.mjs",
+    "src/binance/decisionEngine/runtime/protectiveState.mjs",
+    "src/binance/decisionEngine/runtime/protectiveStateBinding.mjs",
+    "src/binance/decisionEngine/runtime/protectiveStateBinding.test.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundResearchAdapter.mjs",
+    "src/binance/decisionEngine/runtime/quoteProvenance.mjs",
+    "src/binance/decisionEngine/runtime/quoteProvenance.test.mjs",
+    "src/binance/decisionEngine/runtime/reconciledFillSummary.mjs",
+    "src/binance/decisionEngine/runtime/reconciledOrderAudit.mjs",
+    "src/binance/decisionEngine/runtime/reconciledOrderAudit.test.mjs",
+    "src/binance/decisionEngine/runtime/reconciledOrderAuditReader.mjs",
+    "src/binance/decisionEngine/runtime/reconciledReservationScope.mjs",
+    "src/binance/decisionEngine/runtime/reconciliationEvidenceGate.mjs",
+    "src/binance/decisionEngine/runtime/researchAccountSnapshot.mjs",
+    "src/binance/decisionEngine/runtime/researchBatchReport.mjs",
+    "src/binance/decisionEngine/runtime/researchBatchSafety.test.mjs",
+    "src/binance/decisionEngine/runtime/researchBatchScope.mjs",
+    "src/binance/decisionEngine/runtime/researchDecisionScope.mjs",
+    "src/binance/decisionEngine/runtime/researchDecisionScope.test.mjs",
+    "src/binance/decisionEngine/runtime/researchMarketSnapshot.mjs",
+    "src/binance/decisionEngine/runtime/researchRuntimeAssembly.mjs",
+    "src/binance/decisionEngine/runtime/researchScanPreviewBridge.mjs",
+    "src/binance/decisionEngine/runtime/researchScanPreviewBridge.test.mjs",
+    "src/binance/decisionEngine/runtime/researchScanReport.mjs",
+    "src/binance/decisionEngine/runtime/researchScanReport.test.mjs",
+    "src/binance/decisionEngine/runtime/researchScopeCache.mjs",
+    "src/binance/decisionEngine/runtime/researchScopePreloader.mjs",
+    "src/binance/decisionEngine/runtime/reservationEvidenceGate.mjs",
+    "src/binance/decisionEngine/runtime/riskBoundResearchAdapter.mjs",
+    "src/binance/decisionEngine/runtime/riskBoundResearchAdapter.test.mjs",
+    "src/binance/decisionEngine/runtime/riskBoundResearchBoundary.test.mjs",
+    "src/binance/decisionEngine/runtime/runtimePreview.mjs",
+    "src/binance/decisionEngine/runtime/runtimePreview.test.mjs",
+    "src/binance/decisionEngine/verification/decisionEvidenceGate.mjs",
+    "src/binance/decisionEngine/verification/dependencyAudit.mjs",
+    "src/binance/decisionEngine/verification/dependencyAudit.test.mjs",
+    "src/binance/decisionEngine/verification/phaseFiveSevenGates.test.mjs",
+    "src/binance/decisionEngine/verification/quoteBoundDecisionAudit.mjs",
+    "src/binance/decisionEngine/verification/quoteBoundResearch.test.mjs",
+    "src/binance/decisionEngine/verification/riskEvidenceGate.mjs",
+    "src/binance/demoAsyncPolicyRefresh.mjs",
+    "src/binance/demoAsyncPolicyRefresh.test.mjs",
+    "src/binance/demoAsyncPolicyRuntime.mjs",
+    "src/binance/demoAsyncPolicyShutdown.test.mjs",
+    "src/binance/demoAtomicControl.test.mjs",
+    "src/binance/demoAtomicStore.mjs",
+    "src/binance/demoAuthenticatedPreviewHost.mjs",
+    "src/binance/demoAuthenticatedPreviewHost.test.mjs",
+    "src/binance/demoDatabasePolicyReader.mjs",
+    "src/binance/demoDatabasePolicyReader.scope.test.mjs",
+    "src/binance/demoDatabasePolicyReader.test.mjs",
+    "src/binance/demoDatabasePolicyRuntime.mjs",
+    "src/binance/demoMarketData.mjs",
+    "src/binance/demoOrderExecution.mjs",
+    "src/binance/demoPolicyBoundResearchHost.mjs",
+    "src/binance/demoPolicyBoundScheduledResearch.mjs",
+    "src/binance/demoPolicyBoundScheduledResearch.test.mjs",
+    "src/binance/demoPolicyRefreshTick.mjs",
+    "src/binance/demoPolicyRefreshTick.test.mjs",
+    "src/binance/demoPortfolioRisk.mjs",
+    "src/binance/demoPreviewHostAssembly.mjs",
+    "src/binance/demoPreviewHostHandler.mjs",
+    "src/binance/demoProtection.test.mjs",
+    "src/binance/demoProtectionCoordinator.mjs",
+    "src/binance/demoProtectionDurable.test.mjs",
+    "src/binance/demoProtectionFixedFunctional.test.mjs",
+    "src/binance/demoProtectionFunctionalFixture.mjs",
+    "src/binance/demoProtectionHostBridge.test.mjs",
+    "src/binance/demoProtectionHostComposition.integration.test.mjs",
+    "src/binance/demoProtectionHostComposition.test.mjs",
+    "src/binance/demoProtectionHostLifecycle.test.mjs",
+    "src/binance/demoProtectionPolicy.mjs",
+    "src/binance/demoProtectionPreviewAction.test.mjs",
+    "src/binance/demoProtectionRuntimeAssembly.mjs",
+    "src/binance/demoProtectionRuntimeAssembly.test.mjs",
+    "src/binance/demoProtectionRuntimeGate.test.mjs",
+    "src/binance/demoProtectionServerWiring.contract.test.mjs",
+    "src/binance/demoProtectionServerWiring.test.mjs",
+    "src/binance/demoProtectionTrailingFunctional.test.mjs",
+    "src/binance/demoProtectionTrigger.mjs",
+    "src/binance/demoProtectionUnifiedAssembly.test.mjs",
+    "src/binance/demoProtectionUnifiedRuntime.test.mjs",
+    "src/binance/demoRefreshScheduledAssembly.mjs",
+    "src/binance/demoRefreshScheduledRuntime.mjs",
+    "src/binance/demoRefreshScheduledRuntime.test.mjs",
+    "src/binance/demoRefreshScheduledShutdown.test.mjs",
+    "src/binance/demoResearchLedgerAuthority.mjs",
+    "src/binance/demoResearchLedgerAuthority.test.mjs",
+    "src/binance/demoResearchObservationBridge.mjs",
+    "src/binance/demoResearchObservationBridge.test.mjs",
+    "src/binance/demoResearchPolicyGate.mjs",
+    "src/binance/demoResearchPolicyGate.test.mjs",
+    "src/binance/demoResearchWorkerAssembly.mjs",
+    "src/binance/demoResearchWorkerHandler.mjs",
+    "src/binance/demoResearchWorkerHost.mjs",
+    "src/binance/demoResearchWorkerHost.test.mjs",
+    "src/binance/demoRiskAtomicPreview.mjs",
+    "src/binance/demoRiskAtomicReader.mjs",
+    "src/binance/demoRiskAtomicReader.test.mjs",
+    "src/binance/demoRiskEvidenceAggregate.mjs",
+    "src/binance/demoRiskEvidenceCoverage.mjs",
+    "src/binance/demoRiskEvidenceDiagnostic.mjs",
+    "src/binance/demoRiskEvidenceDiagnostic.test.mjs",
+    "src/binance/demoRiskEvidenceReader.mjs",
+    "src/binance/demoRiskEvidenceValuation.mjs",
+    "src/binance/demoRiskFilterValidation.mjs",
+    "src/binance/demoRiskFinalReview.mjs",
+    "src/binance/demoRiskFinalReview.test.mjs",
+    "src/binance/demoRiskInventoryQuoteCollector.mjs",
+    "src/binance/demoRiskInventoryQuoteCollector.test.mjs",
+    "src/binance/demoRiskInventoryReader.mjs",
+    "src/binance/demoRiskLimitBound.mjs",
+    "src/binance/demoRiskLimitBound.test.mjs",
+    "src/binance/demoRiskLimitBudget.mjs",
+    "src/binance/demoRiskLimitBudget.test.mjs",
+    "src/binance/demoRiskLimitPreflight.mjs",
+    "src/binance/demoRiskLimitPreflight.test.mjs",
+    "src/binance/demoRiskLimitPreflightReview.mjs",
+    "src/binance/demoRiskLimitPreflightReview.test.mjs",
+    "src/binance/demoRiskLimitReadback.mjs",
+    "src/binance/demoRiskLimitReadback.test.mjs",
+    "src/binance/demoRiskLimitReservationDraft.mjs",
+    "src/binance/demoRiskLimitReservationDraft.test.mjs",
+    "src/binance/demoRiskLimitReservationGate.mjs",
+    "src/binance/demoRiskLimitReservationGate.test.mjs",
+    "src/binance/demoRiskLimitReservationMatch.mjs",
+    "src/binance/demoRiskLimitReservationMatch.test.mjs",
+    "src/binance/demoRiskPolicyValidation.mjs",
+    "src/binance/demoRiskPortfolioProvider.mjs",
+    "src/binance/demoRiskPreSubmitGate.mjs",
+    "src/binance/demoRiskPreSubmitGate.test.mjs",
+    "src/binance/demoRiskProtectedReservation.mjs",
+    "src/binance/demoRiskProtectedReservation.test.mjs",
+    "src/binance/demoRiskQuoteBatchPreview.mjs",
+    "src/binance/demoRiskQuotePreview.mjs",
+    "src/binance/demoRiskQuotePreview.test.mjs",
+    "src/binance/demoRiskReservationReview.mjs",
+    "src/binance/demoRiskReservationReview.test.mjs",
+    "src/binance/demoRiskReservedEvidence.regression.test.mjs",
+    "src/binance/demoRiskReservedEvidenceReader.mjs",
+    "src/binance/demoRiskRuntimeAssembly.mjs",
+    "src/binance/demoRiskRuntimeAssembly.regression.test.mjs",
+    "src/binance/demoRiskRuntimeChecks.mjs",
+    "src/binance/demoRiskRuntimeChecks.test.mjs",
+    "src/binance/demoRiskRuntimeScope.mjs",
+    "src/binance/demoRiskRuntimeScope.regression.test.mjs",
+    "src/binance/demoRiskRuntimeSubmission.regression.test.mjs",
+    "src/binance/demoScheduledResearchAssembly.mjs",
+    "src/binance/demoScheduledResearchFailure.integration.test.mjs",
+    "src/binance/demoScheduledResearchIntegration.test.mjs",
+    "src/binance/demoScheduledResearchIntegrationFixture.mjs",
+    "src/binance/demoScheduledResearchRuntime.mjs",
+    "src/binance/demoScheduledResearchRuntime.test.mjs",
+    "src/binance/demoScheduledResearchShutdown.integration.test.mjs",
+    "src/binance/demoScheduledResearchShutdown.mjs",
+    "src/binance/demoTradingPolicy.mjs",
+    "src/binance/demoTradingPolicy.test.mjs",
+    "src/binance/demoTradingRuntime.mjs",
+    "src/binance/demoTrailingPreview.test.mjs",
+    "src/binance/demoTrustedPolicySnapshot.mjs",
+    "src/binance/demoTrustedPolicySnapshot.test.mjs",
+    "src/binance/demoVerifiedPolicyScheduledResearch.mjs",
+    "src/binance/demoWorkerOrchestration.mjs",
+    "src/binance/demoWorkerOrchestration.test.mjs",
+    "src/binance/demoWorkerOrchestrationAssembly.mjs",
+    "src/binance/demoWorkerPolicy.mjs",
+    "src/binance/demoWorkerProcessAssembly.mjs",
+    "src/binance/demoWorkerProcessFailure.test.mjs",
+    "src/binance/demoWorkerProcessOwner.mjs",
+    "src/binance/demoWorkerProcessOwner.test.mjs",
+    "src/binance/demoWorkerScheduleLifecycle.mjs",
+    "src/binance/demoWorkerSchedulePolicy.mjs",
+    "src/binance/demoWorkerScheduledDispatch.mjs",
+    "src/binance/demoWorkerScheduledDispatch.test.mjs",
+    "src/binance/demoWorkerServiceAssembly.mjs",
+    "src/binance/demoWorkerServiceLifecycle.mjs",
+    "src/binance/demoWorkerServiceLifecycle.test.mjs",
+    "src/binance/demoWorkerServiceShutdown.test.mjs",
+    "src/binance/demoWorkerStartup.mjs",
+    "src/binance/demoWorkerStartup.test.mjs",
+    "src/binance/demoWorkerStartupConfig.mjs",
+    "src/binance/demoWorkerStartupConfig.test.mjs",
+    "src/binance/guardedDemoExecution.mjs",
+    "src/binance/orderSafety.mjs",
+    "src/binance/positionFullFillAudit.mjs",
+    "src/binance/positionFullFillAudit.test.mjs",
+    "src/binance/positionFullFillStagingBatch.mjs",
+    "src/binance/positionFullFillStagingBatch.test.mjs",
+    "src/binance/positionFullFillStagingReadback.mjs",
+    "src/binance/positionFullFillStagingReadback.security.test.mjs",
+    "src/binance/positionFullFillStagingReadback.test.mjs",
+    "src/binance/protectionDecimal.mjs",
+    "src/binance/recoveryEvidenceGate.mjs",
+    "src/binance/recoveryEvidenceGate.test.mjs",
+    "src/binance/recoveryIntegrationFixture.mjs",
+    "src/binance/recoveryIntegrationOutage.test.mjs",
+    "src/binance/recoveryIntegrationRetry.test.mjs",
+    "src/binance/recoveryIntegrationScope.test.mjs",
+    "src/binance/recoveryReleaseInvariant.mjs",
+    "src/binance/recoveryReleaseInvariant.test.mjs",
+    "src/binance/recoveryRuntime.mjs",
+    "src/binance/recoverySafetyRegression.test.mjs",
+    "src/binance/researchAccountBalanceReader.mjs",
+    "src/binance/researchAccountEvidenceReader.mjs",
+    "src/binance/researchAccountEvidenceReader.test.mjs",
+    "src/binance/researchAccountPreviewRuntime.mjs",
+    "src/binance/researchAccountPreviewRuntime.test.mjs",
+    "src/binance/researchAccountScopeReader.mjs",
+    "src/binance/researchAccountValuation.mjs",
+    "src/binance/researchPreviewPolicy.mjs",
+    "src/binance/sharedRecovery.mjs",
+    "src/binance/sharedRecovery.test.mjs",
+    "src/routes/authorStore.routes.js",
+    "src/services/socialMedia/facebookOAuth.service.js",
+    "src/services/socialMedia/socialOAuthAdmin.service.js",
+    "src/services/telegramPromotion/khmerCaptionsV2.service.js",
+    "src/services/withdrawalTelegramReport.service.js",
+    "src/telegramWithdrawal/miniAppShell.routes.js",
+    "src/telegramWithdrawal/paymentView.js",
+    "tests/binance-protection-postgres-check.sh",
+    "tests/binance-protection-postgres-fixture.sql",
+    "tests/binance-protection-postgres-permissions.sql",
+    "tests/binance-protection-postgres-snapshot.sql",
+    "tests/binance-protection-postgres-trailing.sql",
+    "tests/demoRiskEvidenceStaging.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}
