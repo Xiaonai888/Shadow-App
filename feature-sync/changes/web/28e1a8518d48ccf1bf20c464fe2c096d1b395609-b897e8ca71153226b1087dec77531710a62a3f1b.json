@@ -1,0 +1,81 @@
+{
+  "repository": "Xiaonai888/Web-React-2",
+  "base": "28e1a8518d48ccf1bf20c464fe2c096d1b395609",
+  "head": "b897e8ca71153226b1087dec77531710a62a3f1b",
+  "commits": [
+    {
+      "commit": "76d4ccf4aee0a275ef8e8518f434433209a44486",
+      "paths": [
+        "feature-sync/feature-changes.json"
+      ]
+    },
+    {
+      "commit": "07d55481ccb25a44038a5c2d2e123d9caed80088",
+      "paths": [
+        "src/utils/authorCharacterSaveQueue.js",
+        "src/utils/characterSaveDiagnostics.mjs"
+      ]
+    },
+    {
+      "commit": "e2a7cc56e7eed5051bf52324bf84a39318c9728a",
+      "paths": [
+        "src/pages/Author/AuthorCharacterRegistrationPage.jsx"
+      ]
+    },
+    {
+      "commit": "612aa626c691663b4e24bc4f3077aa24c8c22cd5",
+      "paths": [
+        "tests/characterSaveDiagnostics.test.mjs"
+      ]
+    },
+    {
+      "commit": "723e0d0512fc30c97be9f6c68d91947e027238ac",
+      "paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "commit": "2e4c0cf7a33e3760cda0c682b9686d1ebda5bd31",
+      "paths": [
+        "src/pages/Author/AuthorStoreManagerPage.jsx"
+      ]
+    },
+    {
+      "commit": "2bead37150248f1db4eb71c68516af4437a6c662",
+      "paths": [
+        "src/pages/Author/AuthorStoreAvailableWithdrawalCard.jsx"
+      ]
+    },
+    {
+      "commit": "b897e8ca71153226b1087dec77531710a62a3f1b",
+      "paths": [
+        "src/pages/Author/AuthorCharacterRegistrationPage.jsx"
+      ]
+    }
+  ],
+  "declarations": [
+    {
+      "changeId": "character-registration-save-diagnostics-20261226",
+      "featureId": "AUTHOR_CHARACTER_REGISTRATION",
+      "kind": "bugfix",
+      "appImpact": "review",
+      "summary": "Expose safe local Character save diagnostics and retain bounded last-failure metadata in the existing local queue. Direct upload, private media policy, save API and drafts remain unchanged. Native route is unmapped in the legacy registry; proposed feature ID requires reconciliation.",
+      "paths": [
+        "src/utils/authorCharacterSaveQueue.js",
+        "src/utils/characterSaveDiagnostics.mjs",
+        "src/pages/Author/AuthorCharacterRegistrationPage.jsx",
+        "tests/characterSaveDiagnostics.test.mjs"
+      ],
+      "tests": "node --test tests/characterSaveDiagnostics.test.mjs; manually verify existing pending job, Retry, report copy on mobile and normal Author Post upload; full build and live verification pending",
+      "status": "needs_review"
+    }
+  ],
+  "unclassifiedPaths": [
+    "AGENTS.md",
+    "feature-sync/feature-changes.json",
+    "src/pages/Author/AuthorStoreAvailableWithdrawalCard.jsx",
+    "src/pages/Author/AuthorStoreManagerPage.jsx"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}

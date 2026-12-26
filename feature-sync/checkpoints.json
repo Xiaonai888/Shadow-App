@@ -3,7 +3,7 @@
   "repositories": {
     "web": {
       "observedTree": "c39af235541cef399c72d87fbb637fcab23c1162",
-      "lastAnalyzedCommit": "28e1a8518d48ccf1bf20c464fe2c096d1b395609",
+      "lastAnalyzedCommit": "b897e8ca71153226b1087dec77531710a62a3f1b",
       "baselineStatus": "legacy_inventory_unverified",
       "baselineTree": "862162bdc3f245d566776663cbbbfb3323da0639"
     },
@@ -13,7 +13,7 @@
     },
     "backend": {
       "observedTree": "5c54bbbdf35ebee6794878d6b1d4238ac2eb704d",
-      "lastAnalyzedCommit": "2c70937c1241aa2257611338fb3946fddee6f694",
+      "lastAnalyzedCommit": "b8f82cacb76b625b7fe4e11202bce07c048da7a3",
       "baselineStatus": "legacy_inventory_unverified",
       "baselineTree": "f5317c7e39536376b6e5598559d5b9b405475045"
     }

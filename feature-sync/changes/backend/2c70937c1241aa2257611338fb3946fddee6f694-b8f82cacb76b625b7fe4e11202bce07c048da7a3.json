@@ -1,0 +1,665 @@
+{
+  "repository": "Xiaonai888/Shadow-Backend",
+  "base": "2c70937c1241aa2257611338fb3946fddee6f694",
+  "head": "b8f82cacb76b625b7fe4e11202bce07c048da7a3",
+  "commits": [
+    {
+      "commit": "d4c058d2dd6be2c55d92584b9811d14e9894b23e",
+      "paths": [
+        "sql/20261225_binance_read_research_policy.sql",
+        "sql/20261225_binance_research_policy_storage.sql",
+        "sql/20261225_verify_binance_research_policy.sql"
+      ]
+    },
+    {
+      "commit": "5493e98920659d4a54e6417fe64dac241051c0df",
+      "paths": [
+        "src/binance/DEMO_DATABASE_POLICY_STORAGE.md",
+        "src/binance/demoDatabasePolicyContract.test.mjs"
+      ]
+    },
+    {
+      "commit": "35833349057fb2f7138bcf1f090521047bc7f33b",
+      "paths": [
+        "sql/151_demo_limit_writer_STAGING.sql",
+        "sql/152_verify_demo_limit_writer_READ_ONLY.sql",
+        "sql/153_verify_demo_limit_writer_dependencies_READ_ONLY.sql",
+        "sql/154_verify_demo_limit_writer_denial_STAGING.sql",
+        "sql/155_verify_demo_limit_writer_integrity_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "b27a361849c9bbfd009640a373155a837e6f4d7f",
+      "paths": [
+        "src/binance/decisionEngine/market/scannerDiagnosticAssembly.mjs",
+        "src/binance/decisionEngine/market/scannerDiagnosticAssembly.test.mjs",
+        "src/binance/decisionEngine/market/scannerDiagnosticBuffer.mjs",
+        "src/binance/decisionEngine/market/scannerDiagnosticBuffer.test.mjs",
+        "src/binance/decisionEngine/market/scannerDiagnosticLoader.mjs"
+      ]
+    },
+    {
+      "commit": "8827488715b06f5708ef377c71e2a3d5400cbf87",
+      "paths": [
+        "src/binance/DEMO_RESEARCH_POLICY_DRAFT.md",
+        "src/binance/demoResearchPolicyDraftAssembly.mjs",
+        "src/binance/demoResearchPolicyDraftFailure.test.mjs",
+        "src/binance/demoResearchPolicyDraftWriter.mjs",
+        "src/binance/demoResearchPolicyDraftWriter.test.mjs"
+      ]
+    },
+    {
+      "commit": "3ac3263c17fcf024d3dc25bd596a9048fd191b50",
+      "paths": []
+    },
+    {
+      "commit": "39fb89da616e9b8a348c518e19454e25f3106f0d",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_WIRE_CONTRACT.md",
+        "src/binance/demoRiskLimitWireContract.mjs",
+        "src/binance/demoRiskLimitWireContract.test.mjs",
+        "src/binance/demoRiskLimitWireGuard.mjs",
+        "src/binance/demoRiskLimitWireGuard.test.mjs"
+      ]
+    },
+    {
+      "commit": "0046df5a27de927bab70f946da126e55aae826e2",
+      "paths": [
+        "src/binance/decisionEngine/runtime/quoteBoundDiagnosticFixtures.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.integration.test.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.isolation.test.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.mjs",
+        "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.safety.test.mjs"
+      ]
+    },
+    {
+      "commit": "2c7cfd1e8dc125a27aefce15b279c4080e0965be",
+      "paths": [
+        "src/binance/DEMO_DATABASE_WORKER_ENTRYPOINT.md",
+        "src/binance/demoDatabaseWorkerEntrypoint.mjs",
+        "src/binance/demoDatabaseWorkerEntrypoint.test.mjs",
+        "src/binance/demoDatabaseWorkerEntrypointAssembly.mjs",
+        "src/binance/demoDatabaseWorkerEntrypointSafety.test.mjs"
+      ]
+    },
+    {
+      "commit": "c8081d90768f4da50058568f7e39c4051ab98170",
+      "paths": [
+        "src/binance/DEMO_RISK_LIMIT_STAGING_FLOW.md",
+        "src/binance/demoRiskLimitStagingFlow.mjs",
+        "src/binance/demoRiskLimitStagingFlow.test.mjs",
+        "src/binance/demoRiskLimitStagingWriter.mjs",
+        "src/binance/demoRiskLimitStagingWriter.test.mjs"
+      ]
+    },
+    {
+      "commit": "e811b019ecfceee468c08213ab3008c2128c2f80",
+      "paths": [
+        "src/binance/researchAccountPreviewRuntime.mjs"
+      ]
+    },
+    {
+      "commit": "a1d3a3143e73271c9c0cf7770a81f8fa6f9e7051",
+      "paths": [
+        "sql/156_demo_risk_attestation_STAGING.sql",
+        "sql/157_demo_risk_inventory_match_STAGING.sql",
+        "sql/158_demo_risk_attestation_status_STAGING.sql",
+        "sql/159_verify_demo_attestation_READ_ONLY.sql",
+        "sql/160_verify_demo_attestation_denial_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "645bf9823e6ac6b0bd2f214bac7fdf6b03ee6089",
+      "paths": [
+        "src/binance/demoResearchWorkerHost.mjs"
+      ]
+    },
+    {
+      "commit": "42857bf1e7ed6ee7c9a52950ce25491863cd2106",
+      "paths": [
+        "src/binance/DEMO_DATABASE_WORKER_MAIN.md",
+        "src/binance/demoDatabaseWorkerLauncher.mjs",
+        "src/binance/demoDatabaseWorkerLauncher.test.mjs",
+        "src/binance/demoDatabaseWorkerLauncherSafety.test.mjs",
+        "src/binance/demoDatabaseWorkerMain.mjs"
+      ]
+    },
+    {
+      "commit": "b78e78026bc6deec6fa9be259926a226c5c69608",
+      "paths": [
+        "src/services/telegramPromotion/schedulerDiagnostics.service.js"
+      ]
+    },
+    {
+      "commit": "4bfe3c4b834d18f6859b9b95583ab27aaf5f5df9",
+      "paths": [
+        "tests/telegramPromotionSchedulerDiagnostics.test.mjs"
+      ]
+    },
+    {
+      "commit": "036dd91f5ccf8ca7d6dfe4b69f783f967b263552",
+      "paths": [
+        "src/services/telegramPromotion/scheduler.service.js",
+        "src/services/telegramPromotion/schedulerDiagnostics.service.js"
+      ]
+    },
+    {
+      "commit": "4d15a3c2f5b73bd9ae0326f80adf83c08bb6928b",
+      "paths": [
+        "src/services/systemUsagePersistence.service.js"
+      ]
+    },
+    {
+      "commit": "1426e96d28063519a2f339370a1e07acb515206c",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "59d6d61315b72ba3fe48a2ad2b280fa21f259138",
+      "paths": [
+        "src/binance/DEMO_WORKER_LIFECYCLE_VERIFICATION.md",
+        "src/binance/demoWorkerLifecycleFailureVerification.test.mjs",
+        "src/binance/demoWorkerLifecycleVerification.test.mjs",
+        "src/binance/demoWorkerLifecycleVerificationFixture.mjs",
+        "src/binance/demoWorkerMain.disabled.test.mjs"
+      ]
+    },
+    {
+      "commit": "6f4fa95ec02d94bc7b5e9214acaaebf6625f9667",
+      "paths": [
+        "src/binance/demoRiskAttestationBalance.mjs",
+        "src/binance/demoRiskAttestationInventory.mjs",
+        "src/binance/demoRiskAttestationInventory.test.mjs",
+        "src/binance/demoRiskAttestationReader.mjs",
+        "src/binance/demoRiskAttestationReader.test.mjs"
+      ]
+    },
+    {
+      "commit": "ac7798d4c7fe3f92fb7bd61533e218f50c343262",
+      "paths": [
+        "src/binance/demoWorkerDatabasePreflight.mjs",
+        "src/binance/demoWorkerDatabasePreflight.test.mjs",
+        "src/binance/demoWorkerDatabasePreflightCli.mjs",
+        "src/binance/demoWorkerDatabasePreflightCli.test.mjs",
+        "src/binance/demoWorkerDatabasePreflightFixture.mjs"
+      ]
+    },
+    {
+      "commit": "48feb376f3a36139dd1a18c3c989eca30a67c554",
+      "paths": [
+        "sql/161_demo_attestation_owner_write_STAGING.sql",
+        "sql/162_demo_attestation_owner_clear_STAGING.sql",
+        "sql/163_verify_demo_attestation_writer_READ_ONLY.sql",
+        "sql/164_verify_demo_attestation_writer_permissions_READ_ONLY.sql",
+        "sql/165_verify_demo_attestation_writer_denial_STAGING.sql"
+      ]
+    },
+    {
+      "commit": "3f094c87e60ae8c777baf8abf8a65af3df291eb4",
+      "paths": [
+        "src/binance/demoResearchWorkerDiagnostics.test.mjs"
+      ]
+    },
+    {
+      "commit": "a196370b2b88d4e00d2c783628a841c1fa7aa0ee",
+      "paths": [
+        "sql/166_demo_attestation_diagnostics_STAGING.sql",
+        "sql/167_verify_demo_attestation_diagnostics_READ_ONLY.sql",
+        "sql/168_verify_demo_attestation_diagnostics_permissions_READ_ONLY.sql",
+        "sql/169_verify_demo_attestation_diagnostics_denial_READ_ONLY.sql",
+        "sql/170_demo_attestation_active_report_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "e9957788a7749054d0a0fb9781d4dfd0e1cc99bc",
+      "paths": [
+        "src/services/adminMediaJobApi.service.js",
+        "src/services/adminMediaJobRuntime.service.js",
+        "src/services/adminMediaRequestDiagnostics.service.js"
+      ]
+    },
+    {
+      "commit": "15a1b360fa6558f6a42871b0ea50e2e62689ace7",
+      "paths": [
+        "tests/adminMediaRequestDiagnostics.test.mjs",
+        "tests/adminMediaSchedulerDiagnostics.test.mjs"
+      ]
+    },
+    {
+      "commit": "68b7bf3c5ccc61edbc96d8b69ff2c3be47723890",
+      "paths": [
+        "sql/171_demo_quote_owner_write_STAGING.sql",
+        "sql/172_demo_quote_coverage_STAGING.sql",
+        "sql/173_verify_demo_quote_permissions_READ_ONLY.sql",
+        "sql/174_verify_demo_quote_denial_STAGING.sql",
+        "sql/175_demo_quote_active_report_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "c1c1a436d8d15b8ade4e624e2559d3cf910bfa94",
+      "paths": [
+        "src/services/adminAutoPost/diagnostics.service.js",
+        "src/services/adminAutoPost/polling.service.js",
+        "src/services/adminAutoPost/worker.service.js"
+      ]
+    },
+    {
+      "commit": "20a278acbed714db5fe03663d902670b7ba41bf3",
+      "paths": [
+        "tests/adminAutoPostDiagnostics.test.mjs"
+      ]
+    },
+    {
+      "commit": "ac23e16b9aaff43d23192059f2770aea59724b4d",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "bd3b3f150b8402b942508f1ad3b445d3ad7a0c2d",
+      "paths": [
+        "sql/176_demo_portfolio_review_STAGING.sql",
+        "sql/177_demo_portfolio_candidate_review_STAGING.sql",
+        "sql/178_verify_demo_portfolio_review_READ_ONLY.sql",
+        "sql/179_verify_demo_portfolio_denial_READ_ONLY.sql",
+        "sql/180_demo_portfolio_active_report_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "5165dd846f2c773b4f830c0b583d9bfa3e76252a",
+      "paths": [
+        "src/binance/researchAccountPreviewRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "67caf5e7eafcd61b672466e41fe5bc91b34b3e1c",
+      "paths": [
+        "sql/181_demo_reserved_metadata_review_STAGING.sql",
+        "sql/182_demo_reserved_protection_review_STAGING.sql",
+        "sql/183_verify_demo_reserved_review_READ_ONLY.sql",
+        "sql/184_verify_demo_reserved_review_denial_READ_ONLY.sql",
+        "sql/185_demo_reserved_review_active_READ_ONLY.sql"
+      ]
+    },
+    {
+      "commit": "dfdd76f8fb2a4f7f3a697d313b77b8dfaeff701a",
+      "paths": [
+        "src/binance/demoPolicyBoundScheduledResearch.test.mjs",
+        "src/binance/demoScheduledResearchIntegrationFixture.mjs"
+      ]
+    },
+    {
+      "commit": "9a07545d6c22fdcdcd00113417e31b85f7aeea50",
+      "paths": [
+        "sql/181_demo_reserved_metadata_review_STAGING.sql"
+      ]
+    },
+    {
+      "commit": "aec3feceb2003be8e7b9122054715cf5021d2b2b",
+      "paths": [
+        "src/binance/DEMO_RESERVED_STAGING_RUNTIME.md",
+        "src/binance/demoReservedOwnerReview.mjs",
+        "src/binance/demoReservedOwnerReview.test.mjs",
+        "src/binance/demoReservedStagingRuntime.mjs",
+        "src/binance/demoReservedStagingRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "2fb37f4bdc8d1b32412b1eed9137ceefb0e67a12",
+      "paths": [
+        "src/binance/DEMO_STAGING_RECOVERY_COORDINATOR.md",
+        "src/binance/demoStagingRecoveryCoordinator.mjs",
+        "src/binance/demoStagingRecoveryCoordinator.test.mjs",
+        "src/binance/demoStagingRecoveryGate.mjs",
+        "src/binance/demoStagingRecoveryGate.test.mjs"
+      ]
+    },
+    {
+      "commit": "3c14bbf03f18e02f223118fea80e5e717a0a7da0",
+      "paths": [
+        "src/services/taskCenterOverviewIntegrity.service.js"
+      ]
+    },
+    {
+      "commit": "e9ade47f5bbc3175da4b3203c08c9215e74f6f15",
+      "paths": [
+        "tests/taskCenterOverviewIntegrity.test.mjs",
+        "tests/taskCenterOverviewRouteContract.test.mjs"
+      ]
+    },
+    {
+      "commit": "9c17955a02ce46cbe9c6cc15c8f2f8597767811e",
+      "paths": [
+        "scripts/applyTaskCenterStage4.mjs"
+      ]
+    },
+    {
+      "commit": "0687efe91969e67f5b525f792ecb7ef9b53fb7df",
+      "paths": [
+        "src/binance/DEMO_DURABLE_STAGING_RUNTIME.md",
+        "src/binance/demoDurablePendingReader.mjs",
+        "src/binance/demoDurablePendingReader.test.mjs",
+        "src/binance/demoDurableStagingRuntime.mjs",
+        "src/binance/demoDurableStagingRuntime.test.mjs"
+      ]
+    },
+    {
+      "commit": "f7169dd737d4c47164cadb31784bc490b53cac45",
+      "paths": [
+        "src/services/socialMedia/facebookOAuth.service.js"
+      ]
+    },
+    {
+      "commit": "6c9db8ec3a39a52bdb3fb690bf1f02bdb30a66bc",
+      "paths": [
+        "src/binance/demoStagingTimeoutMatch.mjs",
+        "src/binance/demoStagingTimeoutMatch.test.mjs",
+        "src/binance/demoStagingTimeoutQuery.mjs",
+        "src/binance/demoStagingTimeoutRecovery.mjs",
+        "src/binance/demoStagingTimeoutRecovery.test.mjs"
+      ]
+    },
+    {
+      "commit": "e869cdc7db611dbd0da96b08c7681be0bb5023b0",
+      "paths": [
+        "src/binance/DEMO_TIMEOUT_STAGING_ASSEMBLY.md",
+        "src/binance/demoTimeoutRuntimeBridge.mjs",
+        "src/binance/demoTimeoutRuntimeBridge.test.mjs",
+        "src/binance/demoTimeoutStagingAssembly.mjs",
+        "src/binance/demoTimeoutStagingAssembly.test.mjs"
+      ]
+    },
+    {
+      "commit": "dcf53dad0e1ff525b0b652df46ececd3a3d31bdc",
+      "paths": [
+        "sql/186_demo_recovery_draft_journal_STAGING.sql",
+        "sql/187_demo_recovery_draft_save_STAGING.sql",
+        "sql/188_demo_recovery_draft_read_STAGING.sql",
+        "sql/189_verify_demo_recovery_draft_permissions_READ_ONLY.sql",
+        "sql/190_verify_demo_recovery_draft_denial_STAGING.sql"
+      ]
+    },
+    {
+      "commit": "3da6f4e4fa0ba47c7c6b4f67240d6b37628fa8b8",
+      "paths": [
+        "scripts/binance-testnet-market-check.mjs"
+      ]
+    },
+    {
+      "commit": "c49ad988d9fb6b22fad9c8686011e5bfaa080a81",
+      "paths": [
+        "feature-sync/feature-changes.json"
+      ]
+    },
+    {
+      "commit": "a02a909d26eed2b7eed563ad3ddebebd7b00a1bf",
+      "paths": [
+        "src/utils/authorCharacterSaveQueue.js",
+        "src/utils/characterSaveDiagnostics.mjs"
+      ]
+    },
+    {
+      "commit": "c91fd353d31b54c9f3003fe2b2906b0fb7d75073",
+      "paths": [
+        "src/utils/characterSaveDiagnostics.mjs"
+      ]
+    },
+    {
+      "commit": "c195edec284c88836eca2f13e5a6f1b3d805e585",
+      "paths": [
+        "feature-sync/feature-changes.json"
+      ]
+    },
+    {
+      "commit": "963b3d865270e7228a7734a027dd098393b6582f",
+      "paths": [
+        "src/services/protectionReport.service.js",
+        "src/services/protectionReportRules.service.js",
+        "src/services/trafficDiagnostic.service.js"
+      ]
+    },
+    {
+      "commit": "eea96f0260920e5237cd0028be9000e00f548ac0",
+      "paths": [
+        "src/routes/adminSearchInsights.routes.js"
+      ]
+    },
+    {
+      "commit": "1168c061ed7b4e3ef0418d4bbf80bd661a084bd9",
+      "paths": [
+        "tests/protectionReport.test.mjs"
+      ]
+    },
+    {
+      "commit": "7b3ce53b844e23afdb33bcfcd7b472a0f25fae0a",
+      "paths": [
+        "src/controllers/tasks.controller.js"
+      ]
+    },
+    {
+      "commit": "b1b7d47cce66385d10d0c8aa80cc592c4fd92e45",
+      "paths": [
+        "src/services/authorCharacter.service.js"
+      ]
+    },
+    {
+      "commit": "41b5e91755afeba671fbf68293524b9707f9d8b4",
+      "paths": [
+        "feature-sync/api-changes.json"
+      ]
+    },
+    {
+      "commit": "6eb347b7d41d5a659df122864ee810594b96b244",
+      "paths": [
+        "src/services/authorCharacter.service.js"
+      ]
+    },
+    {
+      "commit": "b8f82cacb76b625b7fe4e11202bce07c048da7a3",
+      "paths": [
+        "AGENTS.md"
+      ]
+    }
+  ],
+  "declarations": [
+    {
+      "changeId": "SYSTEM_CONTROL_TELEGRAM_PROMOTION_REQUEST_DIAGNOSTICS_01",
+      "featureId": "SYSTEM_CONTROL_TELEGRAM_PROMOTION_DIAGNOSTICS",
+      "kind": "internal",
+      "appImpact": "review",
+      "summary": "Diagnostic-only instrumentation for Telegram Promotion scheduler settings reads/cache, V1/V2 due invocations and refresh reasons, due-state repetition, edit due and empty-cache outcomes, stage progress, trigger, selected deadline and actual timer delay, and observed process/scheduler instances. Existing scheduler deadlines, retries, feature flags, delivery business logic, RPCs, Admin routes, authorization, rate limits and existing report fields are preserved. Adds an optional telegram_promotion_scheduler field to existing 15-minute system_usage_snapshots payload and System Control history / full ZIP Evidence.json usage; existing totals are unchanged. Diagnostic counters use bounded in-memory windows and existing snapshot writes/reads, with no new database operations, timers, tables, credentials or environment variables. Coverage notes distinguish absent and overlapping windows; process instances are observed only, not a deployed-worker census. No Reader or App consumer changes; reconcile feature ID/consumer impact before rollout.",
+      "paths": [
+        "src/services/telegramPromotion/schedulerDiagnostics.service.js",
+        "src/services/telegramPromotion/scheduler.service.js",
+        "src/services/systemUsagePersistence.service.js",
+        "tests/telegramPromotionSchedulerDiagnostics.test.mjs",
+        "feature-sync/api-changes.json"
+      ],
+      "tests": "Base main commit 42857bf1e7ed6ee7c9a52950ce25491863cd2106; original scheduler test 12/12 passed before changes. Node 24.24.0 focused tests 60/60 passed (existing scheduler, V2 reliability, history cache, report bundle and 12 new diagnostic checks). Separate offline before/after parity: 51/51 combinations across legacy, modern fallback and reliable modes, 3 cycles each, same dependency invocation order and returned delays/errors. Syntax and feature-sync ledger validation checked. Persistence/report wiring checked via source and real bundle builder with mocked history; no real Supabase snapshot write, authenticated route, full integration/build, live Render deployment, CodeQL or production request-volume comparison performed. Controlled staging and 24-hour report review pending.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "SYSTEM_CONTROL_ADMIN_AUTO_POST_REQUEST_DIAGNOSTICS_03",
+      "featureId": "SYSTEM_CONTROL_ADMIN_AUTO_POST_DIAGNOSTICS",
+      "kind": "internal",
+      "appImpact": "review",
+      "summary": "Stage 3 diagnostics only: count the existing Auto Post worker tick, skipped ticks, expiry sweep calls/results/cache hits, claimed/empty/error claims, credential and publisher invocations, classified outcome and finish acknowledgement/stale/error, poller start/stop/wake and selected timer schedules. Fixed labels under all.admin_auto_post.* reuse Stage 1 bounded telegram_promotion_scheduler counts in the existing 15-minute System Control snapshot and history/Evidence.json; no database client, new requests, timers, dependencies, migrations, routes, payment changes or flags. Counts are method attempts, not billed HTTP totals; scheduling counts include later cancelled timers. Shared scheduler instance IDs include non-Telegram collectors and are not a worker census; dropped updates, missing windows and multi-process coverage limit interpretation. Existing 30/60-second idle, 1-second active, immediate wake, serial execution, 120-second empty-expiry cache, claim-before-send, finish semantics, API contracts, permissions and payment logic unchanged. No consumer changes; reconcile internal feature ID before rollout.",
+      "paths": [
+        "src/services/adminAutoPost/diagnostics.service.js",
+        "src/services/adminAutoPost/polling.service.js",
+        "src/services/adminAutoPost/worker.service.js",
+        "tests/adminAutoPostDiagnostics.test.mjs",
+        "feature-sync/api-changes.json"
+      ],
+      "tests": "Latest pinned main 15a1b360fa6558f6a42871b0ea50e2e62689ace7 (rollback source for worker/poller). Node 24.24.0 baseline 34/34 existing Auto Post tests; after change 77/77 focused tests (34 existing Auto Post, 11 new diagnostics including actual store with mocked RPC, 15 report bundle, 12 Telegram scheduler diagnostics, 5 Admin Media diagnostics). Syntax and ledger validation checked; actual persistence/report source wiring inspected and stored/live history dedup tested. No actual Supabase, provider publish, authenticated HTTP, full backend build, CI/CodeQL, Render resource comparison, or deployment performed; controlled runtime evidence and before/after request comparison pending.",
+      "status": "needs_review"
+    },
+    {
+      "changeId": "TASK_CENTER_OVERVIEW_REQUIRED_READ_INTEGRITY_STAGE4",
+      "featureId": "TASK_CENTER_OVERVIEW",
+      "kind": "bugfix",
+      "appImpact": "review",
+      "summary": "Activate the already-uploaded required-read integrity guard in GET /api/tasks/overview. Six required failure stages now use the existing HTTP 500 response instead of misleading success (including false zero wallet or unclaimed reward) that could be cached for two seconds. Legitimate null check-in and daily vote claim remain valid. Set standard existing System Control diagnostic stage/feature/error_code plus bounded Task Center markers with no raw error details and no additional database call. Successful API envelope, RPC and fallback sequence, mission selection, assignment handling, cache TTL/invalidation/authentication/rate limits and reward/payment rules are unchanged. Existing guard and patch script are not replaced; script is idempotent once this controller and ledger are installed. No new deployment configuration or SQL.",
+      "paths": [
+        "src/controllers/tasks.controller.js",
+        "tests/fixtures/taskOverviewRuntimeFixture.mjs",
+        "tests/taskOverviewRuntime.integration.test.mjs",
+        "feature-sync/api-changes.json"
+      ],
+      "tests": "Pinned main 3da6f4e4fa0ba47c7c6b4f67240d6b37628fa8b8 (controller blob b3001bdbd5f37c1a2e54e6f64a63cdd3e873e3d2). Existing integrity tests 14/14 passed; uploaded route-contract tests 2/3 failed before wiring. Real full controller and read RPC service with mocked boundary dependencies and actual route cache middleware (registration captured without real Express): 5/14 baseline runtime checks passed, nine failed on original HTTP 200, after fix 31/31 total focused tests passed (14 guard, 3 contract, 14 runtime). Snapshot and fallback same mocked query counts (2 and 8), all six failure stages, transport rejection, missing user, error not retained in cache, recovery/warm cache, auth and optional mission/assignment behavior checked. Web TaskCenterPage.jsx existing non-2xx handling reviewed; App search inconclusive. Syntax and ledger validation checked. No live Supabase, full backend build, actual HTTP middleware/auth/rate-limit integration, CodeQL, staging or production deploy; request-volume impact not established. Stage 4 incident attribution remains pending actual post-deployment evidence.",
+      "status": "needs_review"
+    }
+  ],
+  "unclassifiedPaths": [
+    "AGENTS.md",
+    "feature-sync/feature-changes.json",
+    "scripts/applyTaskCenterStage4.mjs",
+    "scripts/binance-testnet-market-check.mjs",
+    "sql/151_demo_limit_writer_STAGING.sql",
+    "sql/152_verify_demo_limit_writer_READ_ONLY.sql",
+    "sql/153_verify_demo_limit_writer_dependencies_READ_ONLY.sql",
+    "sql/154_verify_demo_limit_writer_denial_STAGING.sql",
+    "sql/155_verify_demo_limit_writer_integrity_READ_ONLY.sql",
+    "sql/156_demo_risk_attestation_STAGING.sql",
+    "sql/157_demo_risk_inventory_match_STAGING.sql",
+    "sql/158_demo_risk_attestation_status_STAGING.sql",
+    "sql/159_verify_demo_attestation_READ_ONLY.sql",
+    "sql/160_verify_demo_attestation_denial_READ_ONLY.sql",
+    "sql/161_demo_attestation_owner_write_STAGING.sql",
+    "sql/162_demo_attestation_owner_clear_STAGING.sql",
+    "sql/163_verify_demo_attestation_writer_READ_ONLY.sql",
+    "sql/164_verify_demo_attestation_writer_permissions_READ_ONLY.sql",
+    "sql/165_verify_demo_attestation_writer_denial_STAGING.sql",
+    "sql/166_demo_attestation_diagnostics_STAGING.sql",
+    "sql/167_verify_demo_attestation_diagnostics_READ_ONLY.sql",
+    "sql/168_verify_demo_attestation_diagnostics_permissions_READ_ONLY.sql",
+    "sql/169_verify_demo_attestation_diagnostics_denial_READ_ONLY.sql",
+    "sql/170_demo_attestation_active_report_READ_ONLY.sql",
+    "sql/171_demo_quote_owner_write_STAGING.sql",
+    "sql/172_demo_quote_coverage_STAGING.sql",
+    "sql/173_verify_demo_quote_permissions_READ_ONLY.sql",
+    "sql/174_verify_demo_quote_denial_STAGING.sql",
+    "sql/175_demo_quote_active_report_READ_ONLY.sql",
+    "sql/176_demo_portfolio_review_STAGING.sql",
+    "sql/177_demo_portfolio_candidate_review_STAGING.sql",
+    "sql/178_verify_demo_portfolio_review_READ_ONLY.sql",
+    "sql/179_verify_demo_portfolio_denial_READ_ONLY.sql",
+    "sql/180_demo_portfolio_active_report_READ_ONLY.sql",
+    "sql/181_demo_reserved_metadata_review_STAGING.sql",
+    "sql/182_demo_reserved_protection_review_STAGING.sql",
+    "sql/183_verify_demo_reserved_review_READ_ONLY.sql",
+    "sql/184_verify_demo_reserved_review_denial_READ_ONLY.sql",
+    "sql/185_demo_reserved_review_active_READ_ONLY.sql",
+    "sql/186_demo_recovery_draft_journal_STAGING.sql",
+    "sql/187_demo_recovery_draft_save_STAGING.sql",
+    "sql/188_demo_recovery_draft_read_STAGING.sql",
+    "sql/189_verify_demo_recovery_draft_permissions_READ_ONLY.sql",
+    "sql/190_verify_demo_recovery_draft_denial_STAGING.sql",
+    "sql/20261225_binance_read_research_policy.sql",
+    "sql/20261225_binance_research_policy_storage.sql",
+    "sql/20261225_verify_binance_research_policy.sql",
+    "src/binance/DEMO_DATABASE_POLICY_STORAGE.md",
+    "src/binance/DEMO_DATABASE_WORKER_ENTRYPOINT.md",
+    "src/binance/DEMO_DATABASE_WORKER_MAIN.md",
+    "src/binance/DEMO_DURABLE_STAGING_RUNTIME.md",
+    "src/binance/DEMO_RESEARCH_POLICY_DRAFT.md",
+    "src/binance/DEMO_RESERVED_STAGING_RUNTIME.md",
+    "src/binance/DEMO_RISK_LIMIT_STAGING_FLOW.md",
+    "src/binance/DEMO_RISK_LIMIT_WIRE_CONTRACT.md",
+    "src/binance/DEMO_STAGING_RECOVERY_COORDINATOR.md",
+    "src/binance/DEMO_TIMEOUT_STAGING_ASSEMBLY.md",
+    "src/binance/DEMO_WORKER_LIFECYCLE_VERIFICATION.md",
+    "src/binance/decisionEngine/market/scannerDiagnosticAssembly.mjs",
+    "src/binance/decisionEngine/market/scannerDiagnosticAssembly.test.mjs",
+    "src/binance/decisionEngine/market/scannerDiagnosticBuffer.mjs",
+    "src/binance/decisionEngine/market/scannerDiagnosticBuffer.test.mjs",
+    "src/binance/decisionEngine/market/scannerDiagnosticLoader.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundDiagnosticFixtures.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.integration.test.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.isolation.test.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.mjs",
+    "src/binance/decisionEngine/runtime/quoteBoundDiagnosticRuntime.safety.test.mjs",
+    "src/binance/demoDatabasePolicyContract.test.mjs",
+    "src/binance/demoDatabaseWorkerEntrypoint.mjs",
+    "src/binance/demoDatabaseWorkerEntrypoint.test.mjs",
+    "src/binance/demoDatabaseWorkerEntrypointAssembly.mjs",
+    "src/binance/demoDatabaseWorkerEntrypointSafety.test.mjs",
+    "src/binance/demoDatabaseWorkerLauncher.mjs",
+    "src/binance/demoDatabaseWorkerLauncher.test.mjs",
+    "src/binance/demoDatabaseWorkerLauncherSafety.test.mjs",
+    "src/binance/demoDatabaseWorkerMain.mjs",
+    "src/binance/demoDurablePendingReader.mjs",
+    "src/binance/demoDurablePendingReader.test.mjs",
+    "src/binance/demoDurableStagingRuntime.mjs",
+    "src/binance/demoDurableStagingRuntime.test.mjs",
+    "src/binance/demoPolicyBoundScheduledResearch.test.mjs",
+    "src/binance/demoResearchPolicyDraftAssembly.mjs",
+    "src/binance/demoResearchPolicyDraftFailure.test.mjs",
+    "src/binance/demoResearchPolicyDraftWriter.mjs",
+    "src/binance/demoResearchPolicyDraftWriter.test.mjs",
+    "src/binance/demoResearchWorkerDiagnostics.test.mjs",
+    "src/binance/demoResearchWorkerHost.mjs",
+    "src/binance/demoReservedOwnerReview.mjs",
+    "src/binance/demoReservedOwnerReview.test.mjs",
+    "src/binance/demoReservedStagingRuntime.mjs",
+    "src/binance/demoReservedStagingRuntime.test.mjs",
+    "src/binance/demoRiskAttestationBalance.mjs",
+    "src/binance/demoRiskAttestationInventory.mjs",
+    "src/binance/demoRiskAttestationInventory.test.mjs",
+    "src/binance/demoRiskAttestationReader.mjs",
+    "src/binance/demoRiskAttestationReader.test.mjs",
+    "src/binance/demoRiskLimitStagingFlow.mjs",
+    "src/binance/demoRiskLimitStagingFlow.test.mjs",
+    "src/binance/demoRiskLimitStagingWriter.mjs",
+    "src/binance/demoRiskLimitStagingWriter.test.mjs",
+    "src/binance/demoRiskLimitWireContract.mjs",
+    "src/binance/demoRiskLimitWireContract.test.mjs",
+    "src/binance/demoRiskLimitWireGuard.mjs",
+    "src/binance/demoRiskLimitWireGuard.test.mjs",
+    "src/binance/demoScheduledResearchIntegrationFixture.mjs",
+    "src/binance/demoStagingRecoveryCoordinator.mjs",
+    "src/binance/demoStagingRecoveryCoordinator.test.mjs",
+    "src/binance/demoStagingRecoveryGate.mjs",
+    "src/binance/demoStagingRecoveryGate.test.mjs",
+    "src/binance/demoStagingTimeoutMatch.mjs",
+    "src/binance/demoStagingTimeoutMatch.test.mjs",
+    "src/binance/demoStagingTimeoutQuery.mjs",
+    "src/binance/demoStagingTimeoutRecovery.mjs",
+    "src/binance/demoStagingTimeoutRecovery.test.mjs",
+    "src/binance/demoTimeoutRuntimeBridge.mjs",
+    "src/binance/demoTimeoutRuntimeBridge.test.mjs",
+    "src/binance/demoTimeoutStagingAssembly.mjs",
+    "src/binance/demoTimeoutStagingAssembly.test.mjs",
+    "src/binance/demoWorkerDatabasePreflight.mjs",
+    "src/binance/demoWorkerDatabasePreflight.test.mjs",
+    "src/binance/demoWorkerDatabasePreflightCli.mjs",
+    "src/binance/demoWorkerDatabasePreflightCli.test.mjs",
+    "src/binance/demoWorkerDatabasePreflightFixture.mjs",
+    "src/binance/demoWorkerLifecycleFailureVerification.test.mjs",
+    "src/binance/demoWorkerLifecycleVerification.test.mjs",
+    "src/binance/demoWorkerLifecycleVerificationFixture.mjs",
+    "src/binance/demoWorkerMain.disabled.test.mjs",
+    "src/binance/researchAccountPreviewRuntime.mjs",
+    "src/binance/researchAccountPreviewRuntime.test.mjs",
+    "src/routes/adminSearchInsights.routes.js",
+    "src/services/adminMediaJobApi.service.js",
+    "src/services/adminMediaJobRuntime.service.js",
+    "src/services/adminMediaRequestDiagnostics.service.js",
+    "src/services/authorCharacter.service.js",
+    "src/services/protectionReport.service.js",
+    "src/services/protectionReportRules.service.js",
+    "src/services/socialMedia/facebookOAuth.service.js",
+    "src/services/taskCenterOverviewIntegrity.service.js",
+    "src/services/trafficDiagnostic.service.js",
+    "src/utils/authorCharacterSaveQueue.js",
+    "src/utils/characterSaveDiagnostics.mjs",
+    "tests/adminMediaRequestDiagnostics.test.mjs",
+    "tests/adminMediaSchedulerDiagnostics.test.mjs",
+    "tests/protectionReport.test.mjs",
+    "tests/taskCenterOverviewIntegrity.test.mjs",
+    "tests/taskCenterOverviewRouteContract.test.mjs"
+  ],
+  "status": "needs_review",
+  "checkpointAdvanced": false
+}
